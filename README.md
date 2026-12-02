@@ -75,6 +75,17 @@ Everything renders with emoji right now. Any card, enemy, relic, drink, event, c
 
 Suggested sizes: cards ~400×200 (wide crop), enemies/characters ~512×512 with transparent background, relics/drinks ~256×256, events ~800×500, eras ~1920×1080 (used as the page backdrop).
 
+### From contact sheets
+
+The current art came from two contact sheets (16 card motifs and 24 icons) plus era backgrounds, generated from the prompts in `docs/art-prompts.md`. `tools/slice_sheets.py` cuts the sheets along their gutters and `assets/art-map.json` decides which card, character, event, relic or drink uses which slice:
+
+```bash
+python3 tools/slice_sheets.py --cards card_sheet.webp --icons icon_sheet.webp --bg bebop=bebop.webp
+python3 tools/slice_sheets.py --map-only   # after editing assets/art-map.json
+```
+
+Era backgrounds are matched by era id (`dixie`, `swing`, `bebop`, `hardbop`, `cool`). Anything without an image keeps its emoji.
+
 ## Dev tools
 
 - `node tools/sim.mjs 300` checks all data references, then plays 300 bot runs per instrument and reports how far they get and what killed them. The bot is deliberately naive, so a human should do much better than it does.

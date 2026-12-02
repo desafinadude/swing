@@ -1,67 +1,310 @@
 [
   {
-    "id": "dixie", "name": "Dixieland", "subtitle": "New Orleans · 1920s", "key": -2,
-    "colors": { "bg1": "#2a1a0e", "bg2": "#6b3d1a", "accent": "#f2b544", "ink": "#fff3dc" },
+    "id": "dixie",
+    "name": "Dixieland",
+    "subtitle": "New Orleans · 1920s",
+    "key": -2,
+    "colors": {
+      "bg1": "#2a1a0e",
+      "bg2": "#6b3d1a",
+      "accent": "#f2b544",
+      "ink": "#fff3dc"
+    },
     "intro": "Gas lamps flicker over Storyville. Brass bands march the streets, riverboats paddle up the Mississippi, and every corner has a cornet player itching for a cutting contest. You've got a horn, a borrowed suit and a dream. Time to earn your name.",
     "encounters": {
-      "easy": [["drunk_heckler"], ["mosquito", "mosquito", "mosquito"], ["brass_rival"]],
-      "normal": [["riverboat_gambler"], ["parade_marshal"], ["swamp_gator"], ["brass_rival", "mosquito"], ["drunk_heckler", "mosquito"], ["mosquito", "mosquito", "mosquito", "mosquito"]],
-      "elite": [["cutting_cornetist"], ["krewe_captain", "masked_reveler"]]
+      "easy": [
+        [
+          "drunk_heckler"
+        ],
+        [
+          "mosquito",
+          "mosquito",
+          "mosquito"
+        ],
+        [
+          "brass_rival"
+        ]
+      ],
+      "normal": [
+        [
+          "riverboat_gambler"
+        ],
+        [
+          "parade_marshal"
+        ],
+        [
+          "swamp_gator"
+        ],
+        [
+          "brass_rival",
+          "mosquito"
+        ],
+        [
+          "drunk_heckler",
+          "mosquito"
+        ],
+        [
+          "mosquito",
+          "mosquito",
+          "mosquito",
+          "mosquito"
+        ]
+      ],
+      "elite": [
+        [
+          "cutting_cornetist"
+        ],
+        [
+          "krewe_captain",
+          "masked_reveler"
+        ]
+      ]
     },
-    "boss": ["storyville_king"],
+    "boss": [
+      "storyville_king"
+    ],
     "art": "",
     "artPrompt": "1920s New Orleans street at dusk, wrought iron balconies, gas lamps, brass band parade, warm sepia and gold, painterly"
   },
   {
-    "id": "swing", "name": "The Swing Era", "subtitle": "Big Band Ballrooms · 1930s", "key": 3,
-    "colors": { "bg1": "#1c0f1e", "bg2": "#5a1f2e", "accent": "#e7c76a", "ink": "#fff6e0" },
+    "id": "swing",
+    "name": "The Swing Era",
+    "subtitle": "Big Band Ballrooms · 1930s",
+    "key": 3,
+    "colors": {
+      "bg1": "#1c0f1e",
+      "bg2": "#5a1f2e",
+      "accent": "#e7c76a",
+      "ink": "#fff6e0"
+    },
     "intro": "Chicago, Kansas City, Harlem. The ballrooms are packed wall to wall with dancers and the big bands are kings. Sit in the section, take your sixteen bars, and show the whole country you can swing.",
     "encounters": {
-      "easy": [["jitterbug", "jitterbug_b"], ["rival_sideman"], ["radio_static"]],
-      "normal": [["stuffy_critic"], ["ballroom_bouncer"], ["radio_static", "jitterbug"], ["rival_sideman", "jitterbug"], ["stuffy_critic", "jitterbug_b"]],
-      "elite": [["drum_champ"], ["the_crooner"]]
+      "easy": [
+        [
+          "jitterbug",
+          "jitterbug_b"
+        ],
+        [
+          "rival_sideman"
+        ],
+        [
+          "radio_static"
+        ]
+      ],
+      "normal": [
+        [
+          "stuffy_critic"
+        ],
+        [
+          "ballroom_bouncer"
+        ],
+        [
+          "radio_static",
+          "jitterbug"
+        ],
+        [
+          "rival_sideman",
+          "jitterbug"
+        ],
+        [
+          "stuffy_critic",
+          "jitterbug_b"
+        ]
+      ],
+      "elite": [
+        [
+          "drum_champ"
+        ],
+        [
+          "the_crooner"
+        ]
+      ]
     },
-    "boss": ["the_bandleader"],
+    "boss": [
+      "the_bandleader"
+    ],
     "art": "",
     "artPrompt": "grand art deco ballroom in the 1930s, tiered big band bandstand, couples swing dancing, burgundy and gold, painterly"
   },
   {
-    "id": "bebop", "name": "Bebop", "subtitle": "52nd Street · 1940s", "key": 5,
-    "colors": { "bg1": "#0c0a1f", "bg2": "#2d1757", "accent": "#ff5fa2", "ink": "#f3eaff" },
+    "id": "bebop",
+    "name": "Bebop",
+    "subtitle": "52nd Street · 1940s",
+    "key": 5,
+    "colors": {
+      "bg1": "#0c0a1f",
+      "bg2": "#2d1757",
+      "accent": "#ff5fa2",
+      "ink": "#f3eaff"
+    },
     "intro": "After hours, the real musicians gather in cramped basement clubs. The tempos are insane, the changes are fiendish, and the old guard says it isn't even jazz. Keep up or get cut.",
     "encounters": {
-      "easy": [["hep_cat"], ["insomniac"], ["moldy_fig"]],
-      "normal": [["club_owner"], ["moldy_fig", "hep_cat"], ["insomniac", "hep_cat"], ["club_owner", "insomniac"], ["moldy_fig", "insomniac"]],
-      "elite": [["jam_shark"], ["gatekeeper"]]
+      "easy": [
+        [
+          "hep_cat"
+        ],
+        [
+          "insomniac"
+        ],
+        [
+          "moldy_fig"
+        ]
+      ],
+      "normal": [
+        [
+          "club_owner"
+        ],
+        [
+          "moldy_fig",
+          "hep_cat"
+        ],
+        [
+          "insomniac",
+          "hep_cat"
+        ],
+        [
+          "club_owner",
+          "insomniac"
+        ],
+        [
+          "moldy_fig",
+          "insomniac"
+        ]
+      ],
+      "elite": [
+        [
+          "jam_shark"
+        ],
+        [
+          "gatekeeper"
+        ]
+      ]
     },
-    "boss": ["speed_demon"],
-    "art": "",
+    "boss": [
+      "speed_demon"
+    ],
+    "art": "assets/eras/bebop.webp",
     "artPrompt": "cramped smoky basement jazz club on 52nd Street at 3am, neon signs, purple and magenta haze, painterly"
   },
   {
-    "id": "hardbop", "name": "Hard Bop", "subtitle": "New York · Late 1950s", "key": -4,
-    "colors": { "bg1": "#06141f", "bg2": "#0f3c5c", "accent": "#ff8a2a", "ink": "#eaf6ff" },
+    "id": "hardbop",
+    "name": "Hard Bop",
+    "subtitle": "New York · Late 1950s",
+    "key": -4,
+    "colors": {
+      "bg1": "#06141f",
+      "bg2": "#0f3c5c",
+      "accent": "#ff8a2a",
+      "ink": "#eaf6ff"
+    },
     "intro": "Gospel fire meets bebop brains. Drummers drop bombs, tenors preach, and the record labels are watching. Get in the studio, get on wax, and keep it hard.",
     "encounters": {
-      "easy": [["hard_drummer"], ["record_exec"], ["choir_singer", "choir_singer"]],
-      "normal": [["funk_bassist"], ["church_organist", "choir_singer"], ["record_exec", "choir_singer"], ["hard_drummer", "choir_singer"], ["funk_bassist", "choir_singer"]],
-      "elite": [["tenor_titan"], ["the_producer", "session_player", "session_player"]]
+      "easy": [
+        [
+          "hard_drummer"
+        ],
+        [
+          "record_exec"
+        ],
+        [
+          "choir_singer",
+          "choir_singer"
+        ]
+      ],
+      "normal": [
+        [
+          "funk_bassist"
+        ],
+        [
+          "church_organist",
+          "choir_singer"
+        ],
+        [
+          "record_exec",
+          "choir_singer"
+        ],
+        [
+          "hard_drummer",
+          "choir_singer"
+        ],
+        [
+          "funk_bassist",
+          "choir_singer"
+        ]
+      ],
+      "elite": [
+        [
+          "tenor_titan"
+        ],
+        [
+          "the_producer",
+          "session_player",
+          "session_player"
+        ]
+      ]
     },
-    "boss": ["the_messenger"],
-    "art": "",
+    "boss": [
+      "the_messenger"
+    ],
+    "art": "assets/eras/hardbop.webp",
     "artPrompt": "late 1950s New York recording studio and city skyline, bold blue and orange geometric graphic style"
   },
   {
-    "id": "cool", "name": "Cool Jazz", "subtitle": "West Coast · 1950s", "key": 2,
-    "colors": { "bg1": "#0d1a24", "bg2": "#2f5a6e", "accent": "#9fe6ff", "ink": "#f0fbff" },
+    "id": "cool",
+    "name": "Cool Jazz",
+    "subtitle": "West Coast · 1950s",
+    "key": 2,
+    "colors": {
+      "bg1": "#0d1a24",
+      "bg2": "#2f5a6e",
+      "accent": "#9fe6ff",
+      "ink": "#f0fbff"
+    },
     "intro": "Out west the sound gets soft, spacious and sly. Pastel sunsets over the Pacific, coffeehouses full of poets, and somewhere in the fog the coolest player who ever lived waits for you.",
     "encounters": {
-      "easy": [["beat_poet"], ["sea_fog"], ["hipster_shades"]],
-      "normal": [["coast_critic"], ["hipster_shades", "sea_fog"], ["beat_poet", "sea_fog"], ["coast_critic", "beat_poet"]],
-      "elite": [["modal_sphinx"], ["cool_drummer", "cool_bassist", "cool_pianist"]]
+      "easy": [
+        [
+          "beat_poet"
+        ],
+        [
+          "sea_fog"
+        ],
+        [
+          "hipster_shades"
+        ]
+      ],
+      "normal": [
+        [
+          "coast_critic"
+        ],
+        [
+          "hipster_shades",
+          "sea_fog"
+        ],
+        [
+          "beat_poet",
+          "sea_fog"
+        ],
+        [
+          "coast_critic",
+          "beat_poet"
+        ]
+      ],
+      "elite": [
+        [
+          "modal_sphinx"
+        ],
+        [
+          "cool_drummer",
+          "cool_bassist",
+          "cool_pianist"
+        ]
+      ]
     },
-    "boss": ["blue_ghost"],
-    "art": "",
+    "boss": [
+      "blue_ghost"
+    ],
+    "art": "assets/eras/cool.webp",
     "artPrompt": "1950s California beach pier at twilight, pastel teal and coral sky, sea fog, coffeehouse lights, cool and spacious, painterly"
   }
 ]

@@ -39,7 +39,8 @@ function setTheme(eraIdx) {
   root.setProperty('--accent', era.colors.accent);
   root.setProperty('--ink', era.colors.ink);
   document.body.dataset.era = era.id;
-  document.body.style.backgroundImage = era.art ? `url("${era.art}")` : '';
+  // resolve against the page: url() inside a CSS variable would resolve relative to css/
+  root.setProperty('--bg-img', era.art ? `url("${new URL(era.art, location.href).href}")` : 'none');
   setKey(era.key);
 }
 
@@ -298,7 +299,6 @@ function showEraIntro() {
   const era = D.eras[run.era];
   app().innerHTML = `<div class="screen era-intro">
     <div class="era-num">Era ${run.era + 1} of ${D.eras.length}</div>
-    <div class="era-art">${era.art ? `<img class="art-img" src="${esc(era.art)}" alt="" data-fallback="🎺">` : ''}</div>
     <h1 class="era-title">${esc(era.name)}</h1>
     <h2 class="era-sub">${esc(era.subtitle)}</h2>
     <p class="era-text">${esc(era.intro)}</p>

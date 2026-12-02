@@ -7,9 +7,20 @@
     "hp": 75,
     "gold": 99,
     "relic": "brass_mouthpiece",
-    "deck": ["riff", "riff", "riff", "riff", "riff", "layback", "layback", "layback", "layback", "shout_chorus"],
+    "deck": [
+      "riff",
+      "riff",
+      "riff",
+      "riff",
+      "riff",
+      "layback",
+      "layback",
+      "layback",
+      "layback",
+      "shout_chorus"
+    ],
     "description": "Loud, proud and swinging. Stacks Swing and knocks rivals Off-Beat with brassy aggression.",
-    "art": "",
+    "art": "assets/cards/motifs/trumpet.webp",
     "artPrompt": "1920s jazz trumpeter in a sharp suit, cheeks puffed, gleaming brass trumpet, warm stage light, painterly art deco poster style"
   },
   "sax": {
@@ -20,9 +31,20 @@
     "hp": 70,
     "gold": 99,
     "relic": "lucky_reed",
-    "deck": ["riff", "riff", "riff", "riff", "layback", "layback", "layback", "layback", "honk", "wail"],
+    "deck": [
+      "riff",
+      "riff",
+      "riff",
+      "riff",
+      "layback",
+      "layback",
+      "layback",
+      "layback",
+      "honk",
+      "wail"
+    ],
     "description": "Builds Tension phrase by phrase, then lets it all out in one screaming Release.",
-    "art": "",
+    "art": "assets/cards/motifs/sax.webp",
     "artPrompt": "tenor saxophonist leaning back mid-wail, smoke curling, red and amber club lights, painterly jazz poster style"
   },
   "piano": {
@@ -33,9 +55,21 @@
     "hp": 68,
     "gold": 99,
     "relic": "fake_book",
-    "deck": ["riff", "riff", "riff", "riff", "layback", "layback", "layback", "layback", "dm7", "g7", "cmaj7"],
+    "deck": [
+      "riff",
+      "riff",
+      "riff",
+      "riff",
+      "layback",
+      "layback",
+      "layback",
+      "layback",
+      "dm7",
+      "g7",
+      "cmaj7"
+    ],
     "description": "Master of changes. Chains ii → V → I chord cards into devastating Turnarounds.",
-    "art": "",
+    "art": "assets/cards/motifs/piano.webp",
     "artPrompt": "jazz pianist in a fedora hunched over a grand piano, hands blurred over the keys, cool blue spotlight, painterly jazz poster style"
   }
 }

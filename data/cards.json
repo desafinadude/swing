@@ -20,7 +20,8 @@
         }
       ]
     },
-    "flavor": "The bread and butter of every gig."
+    "flavor": "The bread and butter of every gig.",
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "layback": {
     "name": "Lay Back",
@@ -43,7 +44,8 @@
         }
       ]
     },
-    "flavor": "Sit behind the beat. Let it come to you."
+    "flavor": "Sit behind the beat. Let it come to you.",
+    "art": "assets/cards/motifs/layback.webp"
   },
   "shout_chorus": {
     "name": "Shout Chorus",
@@ -77,7 +79,8 @@
           "target": "enemy"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "honk": {
     "name": "Honk",
@@ -107,7 +110,8 @@
           "value": 6
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "wail": {
     "name": "Wail",
@@ -131,7 +135,8 @@
           "per": 4
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "dm7": {
     "name": "Dm7",
@@ -154,7 +159,8 @@
           "value": 7
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "g7": {
     "name": "G7",
@@ -185,7 +191,8 @@
           "value": 2
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "cmaj7": {
     "name": "Cmaj7",
@@ -216,7 +223,8 @@
           "value": 1
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "ghost_note": {
     "name": "Ghost Note",
@@ -246,7 +254,8 @@
           "value": 1
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "syncopate": {
     "name": "Syncopate",
@@ -280,7 +289,8 @@
           "target": "enemy"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/drums.webp"
   },
   "double_time": {
     "name": "Double Time",
@@ -304,7 +314,8 @@
           "times": 2
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/drums.webp"
   },
   "stop_time": {
     "name": "Stop Time",
@@ -326,7 +337,8 @@
           "value": 11
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/layback.webp"
   },
   "breath_control": {
     "name": "Breath Control",
@@ -356,7 +368,8 @@
           "value": 1
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "call_out": {
     "name": "Call Out",
@@ -390,7 +403,8 @@
           "target": "enemy"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/singer.webp"
   },
   "blue_note": {
     "name": "Blue Note",
@@ -424,7 +438,8 @@
           "target": "enemy"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/singer.webp"
   },
   "rimshot": {
     "name": "Rimshot",
@@ -448,7 +463,8 @@
           "target": "all"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/drums.webp"
   },
   "vamp": {
     "name": "Vamp",
@@ -478,7 +494,8 @@
           "value": 3
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "catch_breath": {
     "name": "Catch a Breath",
@@ -501,7 +518,8 @@
           "value": 2
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "crowd_work": {
     "name": "Crowd Work",
@@ -535,7 +553,8 @@
           "value": 6
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/singer.webp"
   },
   "scat": {
     "name": "Scat",
@@ -562,7 +581,8 @@
         }
       ]
     },
-    "flavor": "Skee-bop-doo-wah!"
+    "flavor": "Skee-bop-doo-wah!",
+    "art": "assets/cards/motifs/singer.webp"
   },
   "minor_seventh": {
     "name": "Minor Seventh",
@@ -585,7 +605,8 @@
           "value": 5
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "dominant_seventh": {
     "name": "Dominant Seventh",
@@ -616,7 +637,8 @@
           "value": 1
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "major_seventh": {
     "name": "Major Seventh",
@@ -639,7 +661,8 @@
           "value": 10
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "pickup_note": {
     "name": "Pickup Note",
@@ -657,7 +680,8 @@
     ],
     "upgrade": {
       "fade": false
-    }
+    },
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "drum_fill": {
     "name": "Drum Fill",
@@ -703,7 +727,8 @@
           ]
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/drums.webp"
   },
   "trading_fours": {
     "name": "Trading Fours",
@@ -727,7 +752,8 @@
           "times": 4
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/duel.webp"
   },
   "swing_feel": {
     "name": "Swing Feel",
@@ -753,7 +779,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/dancers.webp"
   },
   "cool_demeanor": {
     "name": "Cool Demeanor",
@@ -779,7 +806,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/cool.webp"
   },
   "walking_bassline": {
     "name": "Walking Bassline",
@@ -805,7 +833,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/bass.webp"
   },
   "call_and_response": {
     "name": "Call & Response",
@@ -831,7 +860,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/duel.webp"
   },
   "solo_break": {
     "name": "Solo Break",
@@ -853,7 +883,8 @@
           "value": 21
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/spotlight.webp"
   },
   "warm_up": {
     "name": "Warm Up",
@@ -880,7 +911,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/layback.webp"
   },
   "let_it_out": {
     "name": "Let It Out",
@@ -904,7 +936,8 @@
           "per": 5
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "wall_of_sound": {
     "name": "Wall of Sound",
@@ -928,7 +961,8 @@
           "target": "all"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "body_rhythm": {
     "name": "Body Rhythm",
@@ -949,7 +983,8 @@
     ],
     "upgrade": {
       "cost": 0
-    }
+    },
+    "art": "assets/cards/motifs/bass.webp"
   },
   "hold_the_note": {
     "name": "Hold the Note",
@@ -972,7 +1007,8 @@
           "value": 10
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/layback.webp"
   },
   "breakdown": {
     "name": "Breakdown",
@@ -1010,7 +1046,8 @@
           "target": "enemy"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/duel.webp"
   },
   "bridge": {
     "name": "The Bridge",
@@ -1027,7 +1064,8 @@
     ],
     "upgrade": {
       "cost": 0
-    }
+    },
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "tag_ending": {
     "name": "Tag Ending",
@@ -1069,7 +1107,8 @@
           ]
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/spotlight.webp"
   },
   "hype_crowd": {
     "name": "Hype the Crowd",
@@ -1090,7 +1129,8 @@
     ],
     "upgrade": {
       "cost": 0
-    }
+    },
+    "art": "assets/cards/motifs/applause.webp"
   },
   "big_finish": {
     "name": "Big Finish",
@@ -1112,7 +1152,8 @@
           "value": 36
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/spotlight.webp"
   },
   "encore": {
     "name": "Encore",
@@ -1131,7 +1172,8 @@
     ],
     "upgrade": {
       "cost": 1
-    }
+    },
+    "art": "assets/cards/motifs/applause.webp"
   },
   "modal_shift": {
     "name": "Modal Shift",
@@ -1150,7 +1192,8 @@
     ],
     "upgrade": {
       "cost": 0
-    }
+    },
+    "art": "assets/cards/motifs/cool.webp"
   },
   "standing_ovation": {
     "name": "Standing Ovation",
@@ -1189,7 +1232,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/applause.webp"
   },
   "cool_head": {
     "name": "Cool Head",
@@ -1208,7 +1252,8 @@
     ],
     "upgrade": {
       "cost": 1
-    }
+    },
+    "art": "assets/cards/motifs/cool.webp"
   },
   "showstopper": {
     "name": "Showstopper",
@@ -1254,7 +1299,8 @@
           "target": "enemy"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/spotlight.webp"
   },
   "in_the_zone": {
     "name": "In the Zone",
@@ -1281,7 +1327,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/spotlight.webp"
   },
   "tailgate": {
     "name": "Tailgate Slide",
@@ -1313,7 +1360,8 @@
         }
       ]
     },
-    "flavor": "Trombone out the back of the wagon."
+    "flavor": "Trombone out the back of the wagon.",
+    "art": "assets/cards/motifs/parade.webp"
   },
   "hot_lick": {
     "name": "Hot Lick",
@@ -1337,7 +1385,8 @@
           "value": 16
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "washboard": {
     "name": "Washboard",
@@ -1364,7 +1413,8 @@
           "times": 4
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/drums.webp"
   },
   "second_line": {
     "name": "Second Line",
@@ -1400,7 +1450,8 @@
         }
       ]
     },
-    "flavor": "Parasols up! Follow the brass band."
+    "flavor": "Parasols up! Follow the brass band.",
+    "art": "assets/cards/motifs/parade.webp"
   },
   "collective_improv": {
     "name": "Collective Improv",
@@ -1427,7 +1478,8 @@
           "times": 2
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/parade.webp"
   },
   "dirge": {
     "name": "Funeral Dirge",
@@ -1455,7 +1507,8 @@
         }
       ]
     },
-    "flavor": "Slow on the way there. Hot on the way back."
+    "flavor": "Slow on the way there. Hot on the way back.",
+    "art": "assets/cards/motifs/parade.webp"
   },
   "riff_section": {
     "name": "Riff Section",
@@ -1489,7 +1542,8 @@
           "up": true
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "lindy_hop": {
     "name": "Lindy Hop",
@@ -1520,7 +1574,8 @@
           "value": 6
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/dancers.webp"
   },
   "drum_battle": {
     "name": "Drum Battle",
@@ -1545,7 +1600,8 @@
           "times": 6
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/drums.webp"
   },
   "rhythm_section": {
     "name": "Rhythm Section",
@@ -1584,7 +1640,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/bass.webp"
   },
   "jump_blues": {
     "name": "Jump Blues",
@@ -1609,7 +1666,8 @@
           "swingMult": 4
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/dancers.webp"
   },
   "big_band_hit": {
     "name": "Big Band Hit",
@@ -1646,7 +1704,8 @@
           "target": "all"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/applause.webp"
   },
   "flatted_fifth": {
     "name": "Flatted Fifth",
@@ -1681,7 +1740,8 @@
           "target": "enemy"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "chromatic_run": {
     "name": "Chromatic Run",
@@ -1706,7 +1766,8 @@
           "times": 2
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "tritone_sub": {
     "name": "Tritone Sub",
@@ -1738,7 +1799,8 @@
           "value": 2
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "quote": {
     "name": "Quote",
@@ -1762,7 +1824,8 @@
         }
       ]
     },
-    "flavor": "Slip a nursery rhyme into the solo."
+    "flavor": "Slip a nursery rhyme into the solo.",
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "up_tempo": {
     "name": "Up-Tempo",
@@ -1782,7 +1845,8 @@
     ],
     "upgrade": {
       "cost": 0
-    }
+    },
+    "art": "assets/cards/motifs/street.webp"
   },
   "rhythm_changes": {
     "name": "Rhythm Changes",
@@ -1812,7 +1876,8 @@
     ],
     "upgrade": {
       "cost": 0
-    }
+    },
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "bebop_head": {
     "name": "Bebop Head",
@@ -1839,7 +1904,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/street.webp"
   },
   "hard_driving": {
     "name": "Hard Driving",
@@ -1870,7 +1936,8 @@
           "value": 2
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/drums.webp"
   },
   "funky_groove": {
     "name": "Funky Groove",
@@ -1905,7 +1972,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/bass.webp"
   },
   "amen_cadence": {
     "name": "Amen Cadence",
@@ -1937,7 +2005,8 @@
           "value": 3
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/church.webp"
   },
   "press_roll": {
     "name": "Press Roll",
@@ -1970,7 +2039,8 @@
           }
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/drums.webp"
   },
   "blowing_session": {
     "name": "Blowing Session",
@@ -1995,7 +2065,8 @@
           "times": 3
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "soul_shout": {
     "name": "Soul Shout",
@@ -2022,7 +2093,8 @@
           "target": "all"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/church.webp"
   },
   "cool_tone": {
     "name": "Cool Tone",
@@ -2053,7 +2125,8 @@
           "value": 5
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/cool.webp"
   },
   "leave_space": {
     "name": "Leave Space",
@@ -2084,7 +2157,8 @@
           "value": 1
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/layback.webp"
   },
   "restraint": {
     "name": "Restraint",
@@ -2119,7 +2193,8 @@
           "target": "all"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/layback.webp"
   },
   "modal_drone": {
     "name": "Modal Drone",
@@ -2156,7 +2231,8 @@
           "target": "all"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/cool.webp"
   },
   "third_stream": {
     "name": "Third Stream",
@@ -2176,7 +2252,8 @@
     ],
     "upgrade": {
       "cost": 2
-    }
+    },
+    "art": "assets/cards/motifs/cool.webp"
   },
   "high_c": {
     "name": "High C",
@@ -2198,7 +2275,8 @@
           "value": 20
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "plunger_growl": {
     "name": "Plunger Growl",
@@ -2232,7 +2310,8 @@
           "target": "enemy"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "lip_trill": {
     "name": "Lip Trill",
@@ -2256,7 +2335,8 @@
           "times": 4
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "cutting_contest": {
     "name": "Cutting Contest",
@@ -2310,7 +2390,8 @@
           "value": 12
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/duel.webp"
   },
   "muted_solo": {
     "name": "Muted Solo",
@@ -2344,7 +2425,8 @@
           "target": "enemy"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "fanfare": {
     "name": "Fanfare",
@@ -2380,7 +2462,8 @@
           "target": "all"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "stratosphere": {
     "name": "Stratosphere",
@@ -2404,7 +2487,8 @@
           "swingMult": 5
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "showboat": {
     "name": "Showboat",
@@ -2442,7 +2526,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/duel.webp"
   },
   "hot_chops": {
     "name": "Hot Chops",
@@ -2461,7 +2546,8 @@
     ],
     "upgrade": {
       "cost": 1
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "altissimo": {
     "name": "Altissimo",
@@ -2491,7 +2577,8 @@
           "value": 3
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "squeal": {
     "name": "Squeal",
@@ -2521,7 +2608,8 @@
           "value": 2
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "earworm_melody": {
     "name": "Earworm Melody",
@@ -2555,7 +2643,8 @@
           "value": 2
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "smooth_phrase": {
     "name": "Smooth Phrase",
@@ -2585,7 +2674,8 @@
           }
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "circular_breathing": {
     "name": "Circular Breathing",
@@ -2611,7 +2701,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "sheets_of_sound": {
     "name": "Sheets of Sound",
@@ -2637,7 +2728,8 @@
           "timesPer": "tension"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "overblow": {
     "name": "Overblow",
@@ -2653,7 +2745,8 @@
     ],
     "upgrade": {
       "cost": 0
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "honk_fest": {
     "name": "Honk Fest",
@@ -2679,7 +2772,8 @@
           "target": "all"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "walk_the_bar": {
     "name": "Walk the Bar",
@@ -2704,7 +2798,8 @@
         }
       ]
     },
-    "flavor": "Strut down the bar top, honking all the way."
+    "flavor": "Strut down the bar top, honking all the way.",
+    "art": "assets/cards/motifs/sax.webp"
   },
   "wailing_power": {
     "name": "Wailing Power",
@@ -2730,7 +2825,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/sax.webp"
   },
   "shell_voicing": {
     "name": "Shell Voicing",
@@ -2761,7 +2857,8 @@
           "value": 1
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "altered_dominant": {
     "name": "Altered Dominant",
@@ -2792,7 +2889,8 @@
           "value": 2
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "resolution": {
     "name": "Resolution",
@@ -2817,7 +2915,8 @@
           "per": 5
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "block_chords": {
     "name": "Block Chords",
@@ -2840,7 +2939,8 @@
           "value": 12
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "stride_piano": {
     "name": "Stride Piano",
@@ -2870,7 +2970,8 @@
           "value": 7
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "two_five_lick": {
     "name": "Two-Five Lick",
@@ -2896,7 +2997,8 @@
           "value": 9
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "comping": {
     "name": "Comping",
@@ -2922,7 +3024,8 @@
           "target": "self"
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "locked_hands": {
     "name": "Locked Hands",
@@ -2954,7 +3057,8 @@
           "value": 1
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "reharmonize": {
     "name": "Reharmonize",
@@ -2973,7 +3077,8 @@
     ],
     "upgrade": {
       "cost": 1
-    }
+    },
+    "art": "assets/cards/motifs/piano.webp"
   },
   "echo_riff": {
     "name": "Echo Riff",
@@ -2996,7 +3101,8 @@
           "value": 6
         }
       ]
-    }
+    },
+    "art": "assets/cards/motifs/trumpet.webp"
   },
   "passing_ii": {
     "name": "Passing ii",
@@ -3012,7 +3118,8 @@
         "type": "block",
         "value": 2
       }
-    ]
+    ],
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "passing_v": {
     "name": "Passing V",
@@ -3028,7 +3135,8 @@
         "type": "damage",
         "value": 3
       }
-    ]
+    ],
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "passing_i": {
     "name": "Passing I",
@@ -3044,7 +3152,8 @@
         "type": "block",
         "value": 2
       }
-    ]
+    ],
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "clam": {
     "name": "Clam",
@@ -3055,7 +3164,8 @@
     "icon": "🦪",
     "unplayable": true,
     "effects": [],
-    "flavor": "A wrong note. Everyone heard it."
+    "flavor": "A wrong note. Everyone heard it.",
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "sour_note": {
     "name": "Sour Note",
@@ -3066,7 +3176,8 @@
     "icon": "🍋",
     "fade": true,
     "effects": [],
-    "flavor": "Play it to get it out of your system."
+    "flavor": "Play it to get it out of your system.",
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "stage_fright": {
     "name": "Stage Fright",
@@ -3077,7 +3188,8 @@
     "icon": "😰",
     "unplayable": true,
     "fleeting": true,
-    "effects": []
+    "effects": [],
+    "art": "assets/cards/motifs/spotlight.webp"
   },
   "writers_block": {
     "name": "Writer's Block",
@@ -3088,7 +3200,8 @@
     "icon": "🧱",
     "unplayable": true,
     "effects": [],
-    "flavor": "Nothing comes."
+    "flavor": "Nothing comes.",
+    "art": "assets/cards/motifs/sheet.webp"
   },
   "bad_rep": {
     "name": "Bad Rep",
@@ -3100,6 +3213,7 @@
     "unplayable": true,
     "endTurnLoseHp": 2,
     "effects": [],
-    "flavor": "Word gets around."
+    "flavor": "Word gets around.",
+    "art": "assets/cards/motifs/street.webp"
   }
 }

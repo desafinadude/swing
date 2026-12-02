@@ -1,0 +1,44 @@
+{
+  "_comment": "Which sliced image each entity uses. Edit freely, then run: python3 tools/slice_sheets.py --map-only",
+  "cardSheet": {
+    "grid": [4, 4],
+    "cells": ["trumpet", "sax", "piano", "drums", "bass", "layback", "sheet", "dancers", "parade", "applause", "spotlight", "duel", "street", "singer", "cool", "church"]
+  },
+  "iconSheet": {
+    "grid": [6, 4],
+    "cells": ["mouthpiece", "reed", "notebook", "porkpie", "coffee", "tipjar", "suit", "oilcan", "sheetmusic", "smoke", "card", "flask", "metronome", "redbook", "tuningfork", "mute", "cymbal", "brushes", "charmbag", "lamp", "vinyl", "goldvinyl", "cocktail", "fedora"]
+  },
+  "cards": {
+    "trumpet": ["riff", "shout_chorus", "high_c", "plunger_growl", "lip_trill", "fanfare", "stratosphere", "hot_chops", "echo_riff", "riff_section", "hot_lick", "muted_solo", "wall_of_sound"],
+    "sax": ["honk", "wail", "altissimo", "squeal", "earworm_melody", "smooth_phrase", "circular_breathing", "sheets_of_sound", "overblow", "honk_fest", "walk_the_bar", "wailing_power", "let_it_out", "vamp", "breath_control", "catch_breath", "blowing_session"],
+    "piano": ["dm7", "g7", "cmaj7", "shell_voicing", "altered_dominant", "resolution", "block_chords", "stride_piano", "two_five_lick", "comping", "locked_hands", "reharmonize", "ghost_note", "chromatic_run"],
+    "drums": ["syncopate", "double_time", "drum_fill", "rimshot", "washboard", "drum_battle", "press_roll", "hard_driving"],
+    "bass": ["walking_bassline", "rhythm_section", "body_rhythm", "funky_groove"],
+    "layback": ["layback", "stop_time", "hold_the_note", "leave_space", "restraint", "warm_up"],
+    "sheet": ["minor_seventh", "dominant_seventh", "major_seventh", "passing_ii", "passing_v", "passing_i", "rhythm_changes", "tritone_sub", "quote", "pickup_note", "flatted_fifth", "bridge", "clam", "sour_note", "writers_block"],
+    "dancers": ["lindy_hop", "swing_feel", "jump_blues"],
+    "parade": ["second_line", "collective_improv", "dirge", "tailgate"],
+    "applause": ["hype_crowd", "standing_ovation", "encore", "big_band_hit"],
+    "spotlight": ["solo_break", "big_finish", "showstopper", "in_the_zone", "tag_ending", "stage_fright"],
+    "duel": ["trading_fours", "cutting_contest", "call_and_response", "showboat", "breakdown"],
+    "street": ["up_tempo", "bebop_head", "bad_rep"],
+    "singer": ["scat", "call_out", "crowd_work", "blue_note"],
+    "cool": ["cool_demeanor", "cool_head", "cool_tone", "modal_drone", "third_stream", "modal_shift"],
+    "church": ["amen_cadence", "soul_shout"]
+  },
+  "characters": { "trumpet": "trumpet", "sax": "sax", "piano": "piano" },
+  "events": {
+    "second_line": "parade", "gospel_church": "church", "after_hours": "street", "crossroads": "street",
+    "radio_broadcast": "singer", "recording_date": "singer", "dance_marathon": "dancers", "woodshed": "layback",
+    "street_busker": "duel", "superfan": "applause", "beach_gig": "cool", "lost_chord": "piano", "pawn_shop": "street"
+  },
+  "relics": {
+    "brass_mouthpiece": "mouthpiece", "lucky_reed": "reed", "fake_book": "notebook", "porkpie_hat": "porkpie",
+    "diner_coffee": "coffee", "tip_jar": "tipjar", "sharp_suit": "suit", "valve_oil": "oilcan", "sheet_music": "sheetmusic",
+    "smoke_machine": "smoke", "union_card": "card", "hip_flask": "flask", "metronome": "metronome", "real_book": "redbook",
+    "tuning_fork": "tuningfork", "wah_mute": "mute", "ride_cymbal": "cymbal", "brushes": "brushes", "gris_gris": "charmbag",
+    "stage_lamp": "lamp", "record_deal": "vinyl", "gold_record": "goldvinyl", "fedora": "fedora"
+  },
+  "drinks": { "black_coffee": "coffee", "espresso": "coffee", "mint_julep": "cocktail", "gin_fizz": "cocktail" },
+  "eras": { "bebop": "bebop", "hardbop": "hardbop", "cool": "cool" }
+}
