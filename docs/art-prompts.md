@@ -60,3 +60,51 @@ These sit behind the whole interface, so composition matters more than detail. A
 6. **Cool Jazz (West Coast, 1950s):** a Pacific pier at twilight, sea fog rolling in, a lone horn player at the rail. Pale teal, dusty coral and soft grey-blue.
 
 [STYLE BLOCK]
+
+---
+
+## Sheet 3: Enemy portraits (6 × 4 contact sheet)
+
+Covers the 5 bosses, the 9 elites and the 10 most common regular enemies. Everything else keeps its emoji for now. In the game each portrait is shown as a tilted, framed paper scrap, so a plain background per cell is fine.
+
+> A contact sheet of 24 separate character portraits arranged in a precise grid of 6 columns × 4 rows, every cell exactly square and the same size, separated by thin uniform black gutters, no outer border. Each cell is one character, head and shoulders or three-quarter figure, centred, filling most of the cell, on a plain flat background that alternates between deep blue and warm cream paper. All characters are fictional, not likenesses of any real person. Expressive and a little exaggerated, like characters in a storybook, each instantly recognisable at small size. Same style across all 24. Reading left to right, top to bottom:
+>
+> Row 1 (cells 1–5 are headliners, so make them the grandest and most imposing): (1) a larger-than-life New Orleans jazz king in a gold paper crown and purple cape, holding a gleaming cornet like a sceptre. (2) a commanding big-band leader in a white tuxedo, baton raised high. (3) a demonic bebop alto saxophonist, horn blurred with speed, notes streaming off it like sparks of fire. (4) a thunderous drummer-preacher behind a drum kit, sticks raised, mouth open mid-sermon. (5) a translucent ghostly trumpeter wreathed in pale blue smoke, back half turned, playing a muted horn. (6) a towering cornet player with puffed cheeks, sweat flying, glaring.
+>
+> Row 2 (rivals): (7) a Mardi Gras krewe captain in a feathered mask and gold cape. (8) a flamboyant swing drummer behind a giant bass drum, sticks a blur. (9) a velvet-voiced crooner at a ribbon microphone, slicked hair, eyes half closed. (10) a predatory after-hours saxophonist with a shark-like grin and sharp suit. (11) an enormous doorman in a long coat, arms folded, blocking a basement door. (12) a colossal tenor saxophonist, monumental like a statue, a huge wave of sound pouring from the horn.
+>
+> Row 3: (13) a record producer in a control booth with big headphones, hand on a mixing desk. (14) a mystical sphinx made of sheet music and smoke, eyes half closed. (15) a sloppy drunk heckler in a rumpled suit waving a bottle. (16) a slick riverboat gambler with a waxed moustache fanning playing cards. (17) an alligator in a tiny bowler hat, grinning, half in bayou water. (18) a stuffy newspaper critic with a monocle and notepad, unimpressed.
+>
+> Row 4: (19) a huge ballroom bouncer in a tuxedo beside a velvet rope. (20) a grumpy old traditional-jazz fan covering his ears. (21) a shady nightclub owner in pinstripes counting cash, cigar smoke curling. (22) a slick record executive holding out a contract and fountain pen. (23) a beatnik poet in a black turtleneck and beret, snapping fingers. (24) an ultra-cool hipster in dark sunglasses, deadpan, leaning back.
+>
+> [STYLE BLOCK]
+
+Slice it in with:
+
+```bash
+python3 tools/slice_sheets.py --enemies enemy_sheet.webp
+```
+
+---
+
+## Missing backgrounds: Title, Dixieland, Swing
+
+Paste the shared style block where it says [STYLE BLOCK]. Same layout rules as the three you already made: big collage figures and detail along the top and the far left and right, with a calm, dark centre and bottom third for the interface.
+
+**Title screen** (the game logo and menu buttons sit in the centre, so that area needs to be the darkest and emptiest of all):
+
+> Wide landscape scene, full-bleed, no border. A jazz club bandstand seen from the audience: empty instruments waiting on stands (an upright bass, a drum kit with cymbals, a saxophone, a trumpet on a chair) under one hard spotlight. Collaged silhouettes of an audience at small round tables frame the far left and right, with big halftone faces in profile cut from magazine paper at the edges. The centre of the image is a wide, calm pool of deep blue-black darkness with almost no detail, because a title and menu will sit there. Palette: deep cobalt and midnight blue, black, warm cream, with burnt orange and mustard accents in the spotlight and lamps. Slightly muted overall. [STYLE BLOCK]
+
+**Dixieland (New Orleans, 1920s):**
+
+> Wide landscape scene, full-bleed, no border. A New Orleans French Quarter street at dusk: wrought-iron balconies and hanging ferns along the top, gas lamps, a brass band parade with raised parasols, a tuba and a trombone in the far distance. Large collaged figures frame the edges: a cornet player in a straw boater on the left, a woman with a parasol on the right. The centre and bottom third are a calm, dark, low-detail cobblestone street in shadow, because game interface will sit on top. Palette: warm ochre, burnt orange, brick red and brown, with deep blue evening shadows and cream paper. Slightly muted overall. [STYLE BLOCK]
+
+**The Swing Era (1930s ballrooms):**
+
+> Wide landscape scene, full-bleed, no border. A grand art deco ballroom: tall geometric deco columns and sunburst ornaments along the top, a tiered big-band bandstand with rows of horn players behind music stands in the distance. Large collaged figures frame the far left and right: a couple caught mid-swing-dance on one side, a trombonist with slide extended on the other. The centre and bottom third are a calm, dark, low-detail polished dance floor in shadow, because game interface will sit on top. Palette: deep burgundy, mustard gold, black and cream, with touches of cobalt blue. Slightly muted overall. [STYLE BLOCK]
+
+Slice them in with:
+
+```bash
+python3 tools/slice_sheets.py --bg title=title.webp --bg dixie=dixie.webp --bg swing=swing.webp
+```

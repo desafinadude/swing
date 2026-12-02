@@ -2,13 +2,13 @@
 """Slice image-generator contact sheets into game assets and wire them into data/*.json.
 
 Usage:
-  python3 tools/slice_sheets.py --cards cards_sheet.webp --icons icon_sheet.webp \
+  python3 tools/slice_sheets.py --cards cards_sheet.webp --icons icon_sheet.webp --enemies enemy_sheet.webp \
       --bg bebop=bebop.webp --bg hardbop=hardbop.webp --bg cool=cool.webp
   python3 tools/slice_sheets.py --map-only      # just re-apply assets/art-map.json
 
 Gutters are detected automatically (dark lines across the whole sheet); if none are found the
 sheet is split evenly. Outputs go to assets/cards/motifs, assets/icons and assets/eras as .webp.
-Requires Pillow and numpy.
+Use --bg title=path for the title screen. Requires Pillow and numpy.
 """
 import argparse
 import json
@@ -110,6 +110,19 @@ def apply_map(m):
                 data[eid]['art'] = path_fn(name)
         save(kind, data)
 
+    enemies = load('enemies')
+    for eid in m.get('enemySheet', {}).get('cells', []):
+        if eid not in enemies:
+            sys.exit(f'art-map: unknown enemy {eid}')
+        if exists(f'assets/enemies/{eid}.webp'):
+            enemies[eid]['art'] = f'assets/enemies/{eid}.webp'
+    save('enemies', enemies)
+
+    theme = load('theme')
+    if exists('assets/eras/title.webp'):
+        theme['title']['art'] = 'assets/eras/title.webp'
+    save('theme', theme)
+
     eras = load('eras')
     for era in eras:
         name = m.get('eras', {}).get(era['id'])
@@ -123,6 +136,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--cards')
     ap.add_argument('--icons')
+    ap.add_argument('--enemies')
     ap.add_argument('--bg', action='append', default=[], help='era_id=path (era backgrounds), or title=path')
     ap.add_argument('--map-only', action='store_true')
     a = ap.parse_args()
@@ -136,6 +150,9 @@ def main():
         if a.icons:
             cols, rows = m['iconSheet']['grid']
             slice_sheet(a.icons, cols, rows, m['iconSheet']['cells'], os.path.join(ROOT, 'assets', 'icons'), inset=2, size=(192, 192))
+        if a.enemies:
+            cols, rows = m['enemySheet']['grid']
+            slice_sheet(a.enemies, cols, rows, m['enemySheet']['cells'], os.path.join(ROOT, 'assets', 'enemies'), inset=2, size=(256, 256))
         for spec in a.bg:
             name, path = spec.split('=', 1)
             os.makedirs(os.path.join(ROOT, 'assets', 'eras'), exist_ok=True)

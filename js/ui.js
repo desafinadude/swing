@@ -31,7 +31,7 @@ export function art(obj, cls = '') {
   return `<span class="emoji ${cls}">${icon}</span>`;
 }
 
-function setTheme(eraIdx) {
+function setTheme(eraIdx, artOverride) {
   const era = D.eras[Math.min(eraIdx, D.eras.length - 1)];
   const root = document.documentElement.style;
   root.setProperty('--bg1', era.colors.bg1);
@@ -40,7 +40,8 @@ function setTheme(eraIdx) {
   root.setProperty('--ink', era.colors.ink);
   document.body.dataset.era = era.id;
   // resolve against the page: url() inside a CSS variable would resolve relative to css/
-  root.setProperty('--bg-img', era.art ? `url("${new URL(era.art, location.href).href}")` : 'none');
+  const art = artOverride !== undefined ? artOverride : era.art;
+  root.setProperty('--bg-img', art ? `url("${new URL(art, location.href).href}")` : 'none');
   setKey(era.key);
 }
 
@@ -248,7 +249,7 @@ export function init(data) {
 function showTitle() {
   currentScreen = showTitle;
   combat = null;
-  setTheme(0);
+  setTheme(0, D.theme?.title?.art || null);
   const saved = R.loadRun();
   const valid = saved && D.characters[saved.character] && saved.map;
   app().innerHTML = `<div class="title-screen">
@@ -269,6 +270,7 @@ function showTitle() {
 
 function showCharSelect() {
   currentScreen = showCharSelect;
+  setTheme(0, D.theme?.title?.art || null);
   const chars = Object.entries(D.characters);
   app().innerHTML = `<div class="screen char-select">
     <h1>Choose Your Instrument</h1>
