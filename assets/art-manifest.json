@@ -1,0 +1,1802 @@
+[
+  {
+    "kind": "cards",
+    "id": "riff",
+    "name": "Riff",
+    "target": "assets/cards/riff.png",
+    "current": null,
+    "prompt": "Riff: jazz-themed card illustration — The bread and butter of every gig.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "layback",
+    "name": "Lay Back",
+    "target": "assets/cards/layback.png",
+    "current": null,
+    "prompt": "Lay Back: jazz-themed card illustration — Sit behind the beat. Let it come to you.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "shout_chorus",
+    "name": "Shout Chorus",
+    "target": "assets/cards/shout_chorus.png",
+    "current": null,
+    "prompt": "Shout Chorus: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "honk",
+    "name": "Honk",
+    "target": "assets/cards/honk.png",
+    "current": null,
+    "prompt": "Honk: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "wail",
+    "name": "Wail",
+    "target": "assets/cards/wail.png",
+    "current": null,
+    "prompt": "Wail: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "dm7",
+    "name": "Dm7",
+    "target": "assets/cards/dm7.png",
+    "current": null,
+    "prompt": "Dm7: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "g7",
+    "name": "G7",
+    "target": "assets/cards/g7.png",
+    "current": null,
+    "prompt": "G7: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "cmaj7",
+    "name": "Cmaj7",
+    "target": "assets/cards/cmaj7.png",
+    "current": null,
+    "prompt": "Cmaj7: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "ghost_note",
+    "name": "Ghost Note",
+    "target": "assets/cards/ghost_note.png",
+    "current": null,
+    "prompt": "Ghost Note: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "syncopate",
+    "name": "Syncopate",
+    "target": "assets/cards/syncopate.png",
+    "current": null,
+    "prompt": "Syncopate: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "double_time",
+    "name": "Double Time",
+    "target": "assets/cards/double_time.png",
+    "current": null,
+    "prompt": "Double Time: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "stop_time",
+    "name": "Stop Time",
+    "target": "assets/cards/stop_time.png",
+    "current": null,
+    "prompt": "Stop Time: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "breath_control",
+    "name": "Breath Control",
+    "target": "assets/cards/breath_control.png",
+    "current": null,
+    "prompt": "Breath Control: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "call_out",
+    "name": "Call Out",
+    "target": "assets/cards/call_out.png",
+    "current": null,
+    "prompt": "Call Out: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "blue_note",
+    "name": "Blue Note",
+    "target": "assets/cards/blue_note.png",
+    "current": null,
+    "prompt": "Blue Note: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "rimshot",
+    "name": "Rimshot",
+    "target": "assets/cards/rimshot.png",
+    "current": null,
+    "prompt": "Rimshot: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "vamp",
+    "name": "Vamp",
+    "target": "assets/cards/vamp.png",
+    "current": null,
+    "prompt": "Vamp: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "catch_breath",
+    "name": "Catch a Breath",
+    "target": "assets/cards/catch_breath.png",
+    "current": null,
+    "prompt": "Catch a Breath: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "crowd_work",
+    "name": "Crowd Work",
+    "target": "assets/cards/crowd_work.png",
+    "current": null,
+    "prompt": "Crowd Work: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "scat",
+    "name": "Scat",
+    "target": "assets/cards/scat.png",
+    "current": null,
+    "prompt": "Scat: jazz-themed card illustration — Skee-bop-doo-wah!. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "minor_seventh",
+    "name": "Minor Seventh",
+    "target": "assets/cards/minor_seventh.png",
+    "current": null,
+    "prompt": "Minor Seventh: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "dominant_seventh",
+    "name": "Dominant Seventh",
+    "target": "assets/cards/dominant_seventh.png",
+    "current": null,
+    "prompt": "Dominant Seventh: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "major_seventh",
+    "name": "Major Seventh",
+    "target": "assets/cards/major_seventh.png",
+    "current": null,
+    "prompt": "Major Seventh: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "pickup_note",
+    "name": "Pickup Note",
+    "target": "assets/cards/pickup_note.png",
+    "current": null,
+    "prompt": "Pickup Note: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "drum_fill",
+    "name": "Drum Fill",
+    "target": "assets/cards/drum_fill.png",
+    "current": null,
+    "prompt": "Drum Fill: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "trading_fours",
+    "name": "Trading Fours",
+    "target": "assets/cards/trading_fours.png",
+    "current": null,
+    "prompt": "Trading Fours: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "swing_feel",
+    "name": "Swing Feel",
+    "target": "assets/cards/swing_feel.png",
+    "current": null,
+    "prompt": "Swing Feel: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "cool_demeanor",
+    "name": "Cool Demeanor",
+    "target": "assets/cards/cool_demeanor.png",
+    "current": null,
+    "prompt": "Cool Demeanor: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "walking_bassline",
+    "name": "Walking Bassline",
+    "target": "assets/cards/walking_bassline.png",
+    "current": null,
+    "prompt": "Walking Bassline: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "call_and_response",
+    "name": "Call & Response",
+    "target": "assets/cards/call_and_response.png",
+    "current": null,
+    "prompt": "Call & Response: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "solo_break",
+    "name": "Solo Break",
+    "target": "assets/cards/solo_break.png",
+    "current": null,
+    "prompt": "Solo Break: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "warm_up",
+    "name": "Warm Up",
+    "target": "assets/cards/warm_up.png",
+    "current": null,
+    "prompt": "Warm Up: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "let_it_out",
+    "name": "Let It Out",
+    "target": "assets/cards/let_it_out.png",
+    "current": null,
+    "prompt": "Let It Out: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "wall_of_sound",
+    "name": "Wall of Sound",
+    "target": "assets/cards/wall_of_sound.png",
+    "current": null,
+    "prompt": "Wall of Sound: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "body_rhythm",
+    "name": "Body Rhythm",
+    "target": "assets/cards/body_rhythm.png",
+    "current": null,
+    "prompt": "Body Rhythm: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "hold_the_note",
+    "name": "Hold the Note",
+    "target": "assets/cards/hold_the_note.png",
+    "current": null,
+    "prompt": "Hold the Note: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "breakdown",
+    "name": "Breakdown",
+    "target": "assets/cards/breakdown.png",
+    "current": null,
+    "prompt": "Breakdown: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "bridge",
+    "name": "The Bridge",
+    "target": "assets/cards/bridge.png",
+    "current": null,
+    "prompt": "The Bridge: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "tag_ending",
+    "name": "Tag Ending",
+    "target": "assets/cards/tag_ending.png",
+    "current": null,
+    "prompt": "Tag Ending: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "hype_crowd",
+    "name": "Hype the Crowd",
+    "target": "assets/cards/hype_crowd.png",
+    "current": null,
+    "prompt": "Hype the Crowd: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "big_finish",
+    "name": "Big Finish",
+    "target": "assets/cards/big_finish.png",
+    "current": null,
+    "prompt": "Big Finish: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "encore",
+    "name": "Encore",
+    "target": "assets/cards/encore.png",
+    "current": null,
+    "prompt": "Encore: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "modal_shift",
+    "name": "Modal Shift",
+    "target": "assets/cards/modal_shift.png",
+    "current": null,
+    "prompt": "Modal Shift: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "standing_ovation",
+    "name": "Standing Ovation",
+    "target": "assets/cards/standing_ovation.png",
+    "current": null,
+    "prompt": "Standing Ovation: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "cool_head",
+    "name": "Cool Head",
+    "target": "assets/cards/cool_head.png",
+    "current": null,
+    "prompt": "Cool Head: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "showstopper",
+    "name": "Showstopper",
+    "target": "assets/cards/showstopper.png",
+    "current": null,
+    "prompt": "Showstopper: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "in_the_zone",
+    "name": "In the Zone",
+    "target": "assets/cards/in_the_zone.png",
+    "current": null,
+    "prompt": "In the Zone: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "tailgate",
+    "name": "Tailgate Slide",
+    "target": "assets/cards/tailgate.png",
+    "current": null,
+    "prompt": "Tailgate Slide: jazz-themed card illustration — Trombone out the back of the wagon.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "hot_lick",
+    "name": "Hot Lick",
+    "target": "assets/cards/hot_lick.png",
+    "current": null,
+    "prompt": "Hot Lick: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "washboard",
+    "name": "Washboard",
+    "target": "assets/cards/washboard.png",
+    "current": null,
+    "prompt": "Washboard: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "second_line",
+    "name": "Second Line",
+    "target": "assets/cards/second_line.png",
+    "current": null,
+    "prompt": "Second Line: jazz-themed card illustration — Parasols up! Follow the brass band.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "collective_improv",
+    "name": "Collective Improv",
+    "target": "assets/cards/collective_improv.png",
+    "current": null,
+    "prompt": "Collective Improv: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "dirge",
+    "name": "Funeral Dirge",
+    "target": "assets/cards/dirge.png",
+    "current": null,
+    "prompt": "Funeral Dirge: jazz-themed card illustration — Slow on the way there. Hot on the way back.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "riff_section",
+    "name": "Riff Section",
+    "target": "assets/cards/riff_section.png",
+    "current": null,
+    "prompt": "Riff Section: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "lindy_hop",
+    "name": "Lindy Hop",
+    "target": "assets/cards/lindy_hop.png",
+    "current": null,
+    "prompt": "Lindy Hop: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "drum_battle",
+    "name": "Drum Battle",
+    "target": "assets/cards/drum_battle.png",
+    "current": null,
+    "prompt": "Drum Battle: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "rhythm_section",
+    "name": "Rhythm Section",
+    "target": "assets/cards/rhythm_section.png",
+    "current": null,
+    "prompt": "Rhythm Section: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "jump_blues",
+    "name": "Jump Blues",
+    "target": "assets/cards/jump_blues.png",
+    "current": null,
+    "prompt": "Jump Blues: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "big_band_hit",
+    "name": "Big Band Hit",
+    "target": "assets/cards/big_band_hit.png",
+    "current": null,
+    "prompt": "Big Band Hit: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "flatted_fifth",
+    "name": "Flatted Fifth",
+    "target": "assets/cards/flatted_fifth.png",
+    "current": null,
+    "prompt": "Flatted Fifth: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "chromatic_run",
+    "name": "Chromatic Run",
+    "target": "assets/cards/chromatic_run.png",
+    "current": null,
+    "prompt": "Chromatic Run: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "tritone_sub",
+    "name": "Tritone Sub",
+    "target": "assets/cards/tritone_sub.png",
+    "current": null,
+    "prompt": "Tritone Sub: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "quote",
+    "name": "Quote",
+    "target": "assets/cards/quote.png",
+    "current": null,
+    "prompt": "Quote: jazz-themed card illustration — Slip a nursery rhyme into the solo.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "up_tempo",
+    "name": "Up-Tempo",
+    "target": "assets/cards/up_tempo.png",
+    "current": null,
+    "prompt": "Up-Tempo: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "rhythm_changes",
+    "name": "Rhythm Changes",
+    "target": "assets/cards/rhythm_changes.png",
+    "current": null,
+    "prompt": "Rhythm Changes: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "bebop_head",
+    "name": "Bebop Head",
+    "target": "assets/cards/bebop_head.png",
+    "current": null,
+    "prompt": "Bebop Head: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "hard_driving",
+    "name": "Hard Driving",
+    "target": "assets/cards/hard_driving.png",
+    "current": null,
+    "prompt": "Hard Driving: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "funky_groove",
+    "name": "Funky Groove",
+    "target": "assets/cards/funky_groove.png",
+    "current": null,
+    "prompt": "Funky Groove: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "amen_cadence",
+    "name": "Amen Cadence",
+    "target": "assets/cards/amen_cadence.png",
+    "current": null,
+    "prompt": "Amen Cadence: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "press_roll",
+    "name": "Press Roll",
+    "target": "assets/cards/press_roll.png",
+    "current": null,
+    "prompt": "Press Roll: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "blowing_session",
+    "name": "Blowing Session",
+    "target": "assets/cards/blowing_session.png",
+    "current": null,
+    "prompt": "Blowing Session: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "soul_shout",
+    "name": "Soul Shout",
+    "target": "assets/cards/soul_shout.png",
+    "current": null,
+    "prompt": "Soul Shout: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "cool_tone",
+    "name": "Cool Tone",
+    "target": "assets/cards/cool_tone.png",
+    "current": null,
+    "prompt": "Cool Tone: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "leave_space",
+    "name": "Leave Space",
+    "target": "assets/cards/leave_space.png",
+    "current": null,
+    "prompt": "Leave Space: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "restraint",
+    "name": "Restraint",
+    "target": "assets/cards/restraint.png",
+    "current": null,
+    "prompt": "Restraint: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "modal_drone",
+    "name": "Modal Drone",
+    "target": "assets/cards/modal_drone.png",
+    "current": null,
+    "prompt": "Modal Drone: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "third_stream",
+    "name": "Third Stream",
+    "target": "assets/cards/third_stream.png",
+    "current": null,
+    "prompt": "Third Stream: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "high_c",
+    "name": "High C",
+    "target": "assets/cards/high_c.png",
+    "current": null,
+    "prompt": "High C: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "plunger_growl",
+    "name": "Plunger Growl",
+    "target": "assets/cards/plunger_growl.png",
+    "current": null,
+    "prompt": "Plunger Growl: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "lip_trill",
+    "name": "Lip Trill",
+    "target": "assets/cards/lip_trill.png",
+    "current": null,
+    "prompt": "Lip Trill: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "cutting_contest",
+    "name": "Cutting Contest",
+    "target": "assets/cards/cutting_contest.png",
+    "current": null,
+    "prompt": "Cutting Contest: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "muted_solo",
+    "name": "Muted Solo",
+    "target": "assets/cards/muted_solo.png",
+    "current": null,
+    "prompt": "Muted Solo: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "fanfare",
+    "name": "Fanfare",
+    "target": "assets/cards/fanfare.png",
+    "current": null,
+    "prompt": "Fanfare: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "stratosphere",
+    "name": "Stratosphere",
+    "target": "assets/cards/stratosphere.png",
+    "current": null,
+    "prompt": "Stratosphere: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "showboat",
+    "name": "Showboat",
+    "target": "assets/cards/showboat.png",
+    "current": null,
+    "prompt": "Showboat: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "hot_chops",
+    "name": "Hot Chops",
+    "target": "assets/cards/hot_chops.png",
+    "current": null,
+    "prompt": "Hot Chops: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "altissimo",
+    "name": "Altissimo",
+    "target": "assets/cards/altissimo.png",
+    "current": null,
+    "prompt": "Altissimo: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "squeal",
+    "name": "Squeal",
+    "target": "assets/cards/squeal.png",
+    "current": null,
+    "prompt": "Squeal: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "earworm_melody",
+    "name": "Earworm Melody",
+    "target": "assets/cards/earworm_melody.png",
+    "current": null,
+    "prompt": "Earworm Melody: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "smooth_phrase",
+    "name": "Smooth Phrase",
+    "target": "assets/cards/smooth_phrase.png",
+    "current": null,
+    "prompt": "Smooth Phrase: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "circular_breathing",
+    "name": "Circular Breathing",
+    "target": "assets/cards/circular_breathing.png",
+    "current": null,
+    "prompt": "Circular Breathing: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "sheets_of_sound",
+    "name": "Sheets of Sound",
+    "target": "assets/cards/sheets_of_sound.png",
+    "current": null,
+    "prompt": "Sheets of Sound: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "overblow",
+    "name": "Overblow",
+    "target": "assets/cards/overblow.png",
+    "current": null,
+    "prompt": "Overblow: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "honk_fest",
+    "name": "Honk Fest",
+    "target": "assets/cards/honk_fest.png",
+    "current": null,
+    "prompt": "Honk Fest: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "walk_the_bar",
+    "name": "Walk the Bar",
+    "target": "assets/cards/walk_the_bar.png",
+    "current": null,
+    "prompt": "Walk the Bar: jazz-themed card illustration — Strut down the bar top, honking all the way.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "wailing_power",
+    "name": "Wailing Power",
+    "target": "assets/cards/wailing_power.png",
+    "current": null,
+    "prompt": "Wailing Power: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "shell_voicing",
+    "name": "Shell Voicing",
+    "target": "assets/cards/shell_voicing.png",
+    "current": null,
+    "prompt": "Shell Voicing: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "altered_dominant",
+    "name": "Altered Dominant",
+    "target": "assets/cards/altered_dominant.png",
+    "current": null,
+    "prompt": "Altered Dominant: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "resolution",
+    "name": "Resolution",
+    "target": "assets/cards/resolution.png",
+    "current": null,
+    "prompt": "Resolution: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "block_chords",
+    "name": "Block Chords",
+    "target": "assets/cards/block_chords.png",
+    "current": null,
+    "prompt": "Block Chords: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "stride_piano",
+    "name": "Stride Piano",
+    "target": "assets/cards/stride_piano.png",
+    "current": null,
+    "prompt": "Stride Piano: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "two_five_lick",
+    "name": "Two-Five Lick",
+    "target": "assets/cards/two_five_lick.png",
+    "current": null,
+    "prompt": "Two-Five Lick: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "comping",
+    "name": "Comping",
+    "target": "assets/cards/comping.png",
+    "current": null,
+    "prompt": "Comping: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "locked_hands",
+    "name": "Locked Hands",
+    "target": "assets/cards/locked_hands.png",
+    "current": null,
+    "prompt": "Locked Hands: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "reharmonize",
+    "name": "Reharmonize",
+    "target": "assets/cards/reharmonize.png",
+    "current": null,
+    "prompt": "Reharmonize: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "echo_riff",
+    "name": "Echo Riff",
+    "target": "assets/cards/echo_riff.png",
+    "current": null,
+    "prompt": "Echo Riff: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "passing_ii",
+    "name": "Passing ii",
+    "target": "assets/cards/passing_ii.png",
+    "current": null,
+    "prompt": "Passing ii: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "passing_v",
+    "name": "Passing V",
+    "target": "assets/cards/passing_v.png",
+    "current": null,
+    "prompt": "Passing V: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "passing_i",
+    "name": "Passing I",
+    "target": "assets/cards/passing_i.png",
+    "current": null,
+    "prompt": "Passing I: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "clam",
+    "name": "Clam",
+    "target": "assets/cards/clam.png",
+    "current": null,
+    "prompt": "Clam: jazz-themed card illustration — A wrong note. Everyone heard it.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "sour_note",
+    "name": "Sour Note",
+    "target": "assets/cards/sour_note.png",
+    "current": null,
+    "prompt": "Sour Note: jazz-themed card illustration — Play it to get it out of your system.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "stage_fright",
+    "name": "Stage Fright",
+    "target": "assets/cards/stage_fright.png",
+    "current": null,
+    "prompt": "Stage Fright: jazz-themed card illustration. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "writers_block",
+    "name": "Writer's Block",
+    "target": "assets/cards/writers_block.png",
+    "current": null,
+    "prompt": "Writer's Block: jazz-themed card illustration — Nothing comes.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "cards",
+    "id": "bad_rep",
+    "name": "Bad Rep",
+    "target": "assets/cards/bad_rep.png",
+    "current": null,
+    "prompt": "Bad Rep: jazz-themed card illustration — Word gets around.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "drunk_heckler",
+    "name": "Drunk Heckler",
+    "target": "assets/enemies/drunk_heckler.png",
+    "current": null,
+    "prompt": "sloppy drunk heckler in a rumpled 1920s suit waving a bottle, cartoonish, warm speakeasy light. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "riverboat_gambler",
+    "name": "Riverboat Gambler",
+    "target": "assets/enemies/riverboat_gambler.png",
+    "current": null,
+    "prompt": "slick riverboat gambler with a waxed moustache shuffling cards, paddle steamer at night. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "mosquito",
+    "name": "Bayou Mosquito",
+    "target": "assets/enemies/mosquito.png",
+    "current": null,
+    "prompt": "comically oversized bayou mosquito, humid swamp night, fireflies. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "parade_marshal",
+    "name": "Parade Marshal",
+    "target": "assets/enemies/parade_marshal.png",
+    "current": null,
+    "prompt": "pompous New Orleans parade grand marshal with sash and plumed hat, twirling a baton. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "brass_rival",
+    "name": "Brass Band Rival",
+    "target": "assets/enemies/brass_rival.png",
+    "current": null,
+    "prompt": "cocky street brass band cornet player in a white cap, mid-strut, sunlit New Orleans street. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "swamp_gator",
+    "name": "Swamp Gator",
+    "target": "assets/enemies/swamp_gator.png",
+    "current": null,
+    "prompt": "alligator in a tiny bowler hat lurking in bayou water, moonlight, whimsical. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "cutting_cornetist",
+    "name": "Cutting Cornetist",
+    "target": "assets/enemies/cutting_cornetist.png",
+    "current": null,
+    "prompt": "towering legendary cornet player blowing a fiery solo, sweat flying, red spotlight, intimidating. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "krewe_captain",
+    "name": "Krewe Captain",
+    "target": "assets/enemies/krewe_captain.png",
+    "current": null,
+    "prompt": "Mardi Gras krewe captain on a float in a feathered mask and gold cape, purple green and gold. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "masked_reveler",
+    "name": "Masked Reveler",
+    "target": "assets/enemies/masked_reveler.png",
+    "current": null,
+    "prompt": "Mardi Gras reveler in a sequined mask dancing wildly. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "masked_reveler_b",
+    "name": "Feathered Reveler",
+    "target": "assets/enemies/masked_reveler_b.png",
+    "current": null,
+    "prompt": "Mardi Gras reveler in a giant feathered headdress. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "storyville_king",
+    "name": "The Storyville King",
+    "target": "assets/enemies/storyville_king.png",
+    "current": null,
+    "prompt": "larger-than-life New Orleans jazz king in a gold crown and purple cape, holding a gleaming cornet like a scepter, Storyville neon, boss portrait. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "jitterbug",
+    "name": "Jitterbug",
+    "target": "assets/enemies/jitterbug.png",
+    "current": null,
+    "prompt": "energetic 1930s jitterbug dancer mid-swingout, polka dot dress, ballroom. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "jitterbug_b",
+    "name": "Jitterbug Partner",
+    "target": "assets/enemies/jitterbug_b.png",
+    "current": null,
+    "prompt": "dapper 1930s lindy hopper in suspenders and two-tone shoes, ballroom. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "stuffy_critic",
+    "name": "Stuffy Critic",
+    "target": "assets/enemies/stuffy_critic.png",
+    "current": null,
+    "prompt": "stuffy newspaper music critic with monocle and notepad, unimpressed, art deco. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "ballroom_bouncer",
+    "name": "Ballroom Bouncer",
+    "target": "assets/enemies/ballroom_bouncer.png",
+    "current": null,
+    "prompt": "huge ballroom bouncer in a tuxedo with arms crossed, velvet rope, art deco ballroom. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "radio_static",
+    "name": "Radio Static",
+    "target": "assets/enemies/radio_static.png",
+    "current": null,
+    "prompt": "living 1930s cathedral radio crackling with angry static lightning, cartoonish. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "rival_sideman",
+    "name": "Rival Sideman",
+    "target": "assets/enemies/rival_sideman.png",
+    "current": null,
+    "prompt": "smug big band sideman in a matching band jacket standing up for a solo. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "drum_champ",
+    "name": "Drum Battle Champ",
+    "target": "assets/enemies/drum_champ.png",
+    "current": null,
+    "prompt": "flamboyant swing era drummer behind a giant drum kit, sticks a blur, spotlight. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "the_crooner",
+    "name": "The Crooner",
+    "target": "assets/enemies/the_crooner.png",
+    "current": null,
+    "prompt": "velvet-voiced crooner at a vintage ribbon microphone, slicked hair, adoring spotlight. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "sax_section",
+    "name": "Sax Section",
+    "target": "assets/enemies/sax_section.png",
+    "current": null,
+    "prompt": "row of five big band saxophonists behind matching music stands. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "brass_section",
+    "name": "Brass Section",
+    "target": "assets/enemies/brass_section.png",
+    "current": null,
+    "prompt": "row of big band trumpets and trombones raised high. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "the_bandleader",
+    "name": "The Bandleader",
+    "target": "assets/enemies/the_bandleader.png",
+    "current": null,
+    "prompt": "imposing big band leader in white tuxedo raising a baton, full orchestra behind on tiered bandstand, art deco ballroom, boss portrait. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "moldy_fig",
+    "name": "Moldy Fig",
+    "target": "assets/enemies/moldy_fig.png",
+    "current": null,
+    "prompt": "grumpy old-school traditional jazz fan covering his ears at a bebop club, 1940s. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "club_owner",
+    "name": "Club Owner",
+    "target": "assets/enemies/club_owner.png",
+    "current": null,
+    "prompt": "shady 52nd Street nightclub owner in pinstripes counting cash, cigar smoke. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "insomniac",
+    "name": "Insomniac",
+    "target": "assets/enemies/insomniac.png",
+    "current": null,
+    "prompt": "bleary-eyed 4am jazz club regular clutching coffee, dark circles, neon. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "hep_cat",
+    "name": "Hep Cat",
+    "target": "assets/enemies/hep_cat.png",
+    "current": null,
+    "prompt": "anthropomorphic hep cat in a beret and goatee snapping fingers, 1940s nightclub. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "jam_shark",
+    "name": "Minton's Jam Shark",
+    "target": "assets/enemies/jam_shark.png",
+    "current": null,
+    "prompt": "predatory after-hours jam session shark-like musician with gleaming saxophone, Harlem club 1940s. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "gatekeeper",
+    "name": "The Gatekeeper",
+    "target": "assets/enemies/gatekeeper.png",
+    "current": null,
+    "prompt": "enormous doorman blocking a basement club entrance on 52nd Street, neon sign, night. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "speed_demon",
+    "name": "The Speed Demon",
+    "target": "assets/enemies/speed_demon.png",
+    "current": null,
+    "prompt": "blurred demonic bebop virtuoso playing alto sax at impossible speed, notes streaming like fire, smoky 1940s club, boss portrait. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "record_exec",
+    "name": "Record Exec",
+    "target": "assets/enemies/record_exec.png",
+    "current": null,
+    "prompt": "slick 1950s record executive behind a desk with a contract and fountain pen. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "hard_drummer",
+    "name": "Hard-Swinging Drummer",
+    "target": "assets/enemies/hard_drummer.png",
+    "current": null,
+    "prompt": "intense hard bop drummer sweating over a ride cymbal, bold 1950s graphic style. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "church_organist",
+    "name": "Church Organist",
+    "target": "assets/enemies/church_organist.png",
+    "current": null,
+    "prompt": "soulful gospel organist at a Hammond organ in a small church, stained glass. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "choir_singer",
+    "name": "Choir Singer",
+    "target": "assets/enemies/choir_singer.png",
+    "current": null,
+    "prompt": "gospel choir singer in robes clapping and singing joyfully. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "funk_bassist",
+    "name": "Funk Bassist",
+    "target": "assets/enemies/funk_bassist.png",
+    "current": null,
+    "prompt": "cool soul jazz bassist with an upright bass and dark sunglasses, 1950s bold graphic style. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "tenor_titan",
+    "name": "Tenor Titan",
+    "target": "assets/enemies/tenor_titan.png",
+    "current": null,
+    "prompt": "colossal tenor saxophone titan with a massive sound wave, monumental, bold 1950s graphic style. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "the_producer",
+    "name": "The Producer",
+    "target": "assets/enemies/the_producer.png",
+    "current": null,
+    "prompt": "record producer in a studio control booth with headphones and mixing console. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "session_player",
+    "name": "Session Player",
+    "target": "assets/enemies/session_player.png",
+    "current": null,
+    "prompt": "professional studio session musician with headphones and a guitar. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "the_messenger",
+    "name": "The Messenger",
+    "target": "assets/enemies/the_messenger.png",
+    "current": null,
+    "prompt": "thunderous hard bop drummer preacher figure behind a drum kit, delivering a fiery sermon of rhythm, bold blue and orange 1950s graphic style, boss portrait. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "beat_poet",
+    "name": "Beat Poet",
+    "target": "assets/enemies/beat_poet.png",
+    "current": null,
+    "prompt": "beatnik poet in a black turtleneck and beret reading on a coffeehouse stool, bongos. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "hipster_shades",
+    "name": "Hipster in Shades",
+    "target": "assets/enemies/hipster_shades.png",
+    "current": null,
+    "prompt": "ultra-cool 1950s hipster in dark sunglasses leaning against a wall, deadpan, pastel west coast palette. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "coast_critic",
+    "name": "West Coast Critic",
+    "target": "assets/enemies/coast_critic.png",
+    "current": null,
+    "prompt": "bespectacled intellectual jazz critic with a pipe and typewriter, pastel west coast palette. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "sea_fog",
+    "name": "Sea Fog",
+    "target": "assets/enemies/sea_fog.png",
+    "current": null,
+    "prompt": "living bank of pacific sea fog with glowing eyes rolling over a beach pier at dusk. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "modal_sphinx",
+    "name": "The Modal Sphinx",
+    "target": "assets/enemies/modal_sphinx.png",
+    "current": null,
+    "prompt": "mystical sphinx made of sheet music and smoke, half-closed eyes, cool blue desert night. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "cool_drummer",
+    "name": "Brushes Drummer",
+    "target": "assets/enemies/cool_drummer.png",
+    "current": null,
+    "prompt": "relaxed cool jazz drummer playing with brushes, pastel palette. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "cool_bassist",
+    "name": "Cool Bassist",
+    "target": "assets/enemies/cool_bassist.png",
+    "current": null,
+    "prompt": "laid-back west coast upright bassist, eyes closed, pastel palette. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "cool_pianist",
+    "name": "Cool Pianist",
+    "target": "assets/enemies/cool_pianist.png",
+    "current": null,
+    "prompt": "cerebral cool jazz pianist in horn-rimmed glasses, pastel palette. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "enemies",
+    "id": "blue_ghost",
+    "name": "The Blue Ghost",
+    "target": "assets/enemies/blue_ghost.png",
+    "current": null,
+    "prompt": "translucent spectral jazz trumpeter wreathed in cool blue smoke, playing a muted horn, back half-turned to the audience, haunting, boss portrait. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "brass_mouthpiece",
+    "name": "Brass Mouthpiece",
+    "target": "assets/relics/brass_mouthpiece.png",
+    "current": null,
+    "prompt": "Brass Mouthpiece, a single object on a dark background, Start each gig with 1 Swing.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "lucky_reed",
+    "name": "Lucky Reed",
+    "target": "assets/relics/lucky_reed.png",
+    "current": null,
+    "prompt": "Lucky Reed, a single object on a dark background, Start each gig with 3 Tension.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "fake_book",
+    "name": "Fake Book",
+    "target": "assets/relics/fake_book.png",
+    "current": null,
+    "prompt": "Fake Book, a single object on a dark background, Turnarounds also grant 6 Groove.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "porkpie_hat",
+    "name": "Porkpie Hat",
+    "target": "assets/relics/porkpie_hat.png",
+    "current": null,
+    "prompt": "Porkpie Hat, a single object on a dark background, Raise your max Soul by 8.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "diner_coffee",
+    "name": "Late-Night Coffee",
+    "target": "assets/relics/diner_coffee.png",
+    "current": null,
+    "prompt": "Late-Night Coffee, a single object on a dark background, Heal 6 Soul after each gig.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "tip_jar",
+    "name": "Tip Jar",
+    "target": "assets/relics/tip_jar.png",
+    "current": null,
+    "prompt": "Tip Jar, a single object on a dark background, Gain 12 extra Tips after each gig.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "sharp_suit",
+    "name": "Sharp Suit",
+    "target": "assets/relics/sharp_suit.png",
+    "current": null,
+    "prompt": "Sharp Suit, a single object on a dark background, Start each gig by applying 1 Off-Beat to ALL enemies.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "valve_oil",
+    "name": "Valve Oil",
+    "target": "assets/relics/valve_oil.png",
+    "current": null,
+    "prompt": "Valve Oil, a single object on a dark background, Start each gig with 10 Groove.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "sheet_music",
+    "name": "Sheet Music",
+    "target": "assets/relics/sheet_music.png",
+    "current": null,
+    "prompt": "Sheet Music, a single object on a dark background, Draw 2 extra cards on your first turn.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "smoke_machine",
+    "name": "Smoke Machine",
+    "target": "assets/relics/smoke_machine.png",
+    "current": null,
+    "prompt": "Smoke Machine, a single object on a dark background, Start each gig by applying 1 Flat to ALL enemies.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "union_card",
+    "name": "Musicians' Union Card",
+    "target": "assets/relics/union_card.png",
+    "current": null,
+    "prompt": "Musicians' Union Card, a single object on a dark background, Everything in the Record Shop is 20% cheaper.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "hip_flask",
+    "name": "Hip Flask",
+    "target": "assets/relics/hip_flask.png",
+    "current": null,
+    "prompt": "Hip Flask, a single object on a dark background, Gain 1 extra Drink slot.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "metronome",
+    "name": "Metronome",
+    "target": "assets/relics/metronome.png",
+    "current": null,
+    "prompt": "Metronome, a single object on a dark background, Every 3rd turn, gain 1 extra Breath.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "real_book",
+    "name": "The Real Book",
+    "target": "assets/relics/real_book.png",
+    "current": null,
+    "prompt": "The Real Book, a single object on a dark background, Turnarounds deal 8 additional damage.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "tuning_fork",
+    "name": "Tuning Fork",
+    "target": "assets/relics/tuning_fork.png",
+    "current": null,
+    "prompt": "Tuning Fork, a single object on a dark background, At the start of each turn, gain 1 Tension.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "wah_mute",
+    "name": "Wah-Wah Mute",
+    "target": "assets/relics/wah_mute.png",
+    "current": null,
+    "prompt": "Wah-Wah Mute, a single object on a dark background, The first Attack you play each turn applies 1 Flat.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "ride_cymbal",
+    "name": "Ride Cymbal",
+    "target": "assets/relics/ride_cymbal.png",
+    "current": null,
+    "prompt": "Ride Cymbal, a single object on a dark background, Every 3rd Attack you play in a turn grants 1 Swing.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "brushes",
+    "name": "Brushes",
+    "target": "assets/relics/brushes.png",
+    "current": null,
+    "prompt": "Brushes, a single object on a dark background, Every 3rd Skill you play in a turn grants 1 Cool.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "gris_gris",
+    "name": "Gris-Gris Bag",
+    "target": "assets/relics/gris_gris.png",
+    "current": null,
+    "prompt": "Gris-Gris Bag, a single object on a dark background, Start each gig at or below half Soul with 2 Swing.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "stage_lamp",
+    "name": "Stage Lamp",
+    "target": "assets/relics/stage_lamp.png",
+    "current": null,
+    "prompt": "Stage Lamp, a single object on a dark background, Resting at a Jam Session heals 15 more Soul.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "second_wind",
+    "name": "Second Wind",
+    "target": "assets/relics/second_wind.png",
+    "current": null,
+    "prompt": "Second Wind, a single object on a dark background, The first time your Soul would hit 0, heal to half instead. (Once per run.). painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "signed_photo",
+    "name": "Signed Photo",
+    "target": "assets/relics/signed_photo.png",
+    "current": null,
+    "prompt": "Signed Photo, a single object on a dark background, Card rewards offer 1 extra choice.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "diamond_needle",
+    "name": "Diamond Needle",
+    "target": "assets/relics/diamond_needle.png",
+    "current": null,
+    "prompt": "Diamond Needle, a single object on a dark background, Whenever a card Fades, gain 3 Groove.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "fedora",
+    "name": "Fedora of Legend",
+    "target": "assets/relics/fedora.png",
+    "current": null,
+    "prompt": "Fedora of Legend, a single object on a dark background, Start each gig with 2 Cool.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "golden_reed",
+    "name": "Golden Reed",
+    "target": "assets/relics/golden_reed.png",
+    "current": null,
+    "prompt": "Golden Reed, a single object on a dark background, Release effects deal 2 extra damage per Tension.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "record_deal",
+    "name": "Record Deal",
+    "target": "assets/relics/record_deal.png",
+    "current": null,
+    "prompt": "Record Deal, a single object on a dark background, +1 Breath each turn. Gigs pay half Tips.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "gold_record",
+    "name": "Gold Record",
+    "target": "assets/relics/gold_record.png",
+    "current": null,
+    "prompt": "Gold Record, a single object on a dark background, +1 Breath each turn. Start each gig with 2 Sour Notes in your draw pile.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "steinway",
+    "name": "Concert Grand",
+    "target": "assets/relics/steinway.png",
+    "current": null,
+    "prompt": "Concert Grand, a single object on a dark background, +1 Breath each turn. You can no longer Rest at Jam Sessions.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "hammond",
+    "name": "Hammond Organ",
+    "target": "assets/relics/hammond.png",
+    "current": null,
+    "prompt": "Hammond Organ, a single object on a dark background, +1 Breath each turn. Lose 4 Soul at the start of each gig.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "arranger",
+    "name": "Staff Arranger",
+    "target": "assets/relics/arranger.png",
+    "current": null,
+    "prompt": "Staff Arranger, a single object on a dark background, Draw 1 extra card each turn.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "relics",
+    "id": "tour_bus",
+    "name": "Tour Bus",
+    "target": "assets/relics/tour_bus.png",
+    "current": null,
+    "prompt": "Tour Bus, a single object on a dark background, On pickup, upgrade 4 random cards and heal 20 Soul.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "drinks",
+    "id": "black_coffee",
+    "name": "Black Coffee",
+    "target": "assets/drinks/black_coffee.png",
+    "current": null,
+    "prompt": "Black Coffee, a vintage glass or cup on a bar top. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "drinks",
+    "id": "sweet_tea",
+    "name": "Sweet Tea",
+    "target": "assets/drinks/sweet_tea.png",
+    "current": null,
+    "prompt": "Sweet Tea, a vintage glass or cup on a bar top. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "drinks",
+    "id": "mint_julep",
+    "name": "Mint Julep",
+    "target": "assets/drinks/mint_julep.png",
+    "current": null,
+    "prompt": "Mint Julep, a vintage glass or cup on a bar top. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "drinks",
+    "id": "hurricane",
+    "name": "Hurricane",
+    "target": "assets/drinks/hurricane.png",
+    "current": null,
+    "prompt": "Hurricane, a vintage glass or cup on a bar top. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "drinks",
+    "id": "espresso",
+    "name": "Espresso",
+    "target": "assets/drinks/espresso.png",
+    "current": null,
+    "prompt": "Espresso, a vintage glass or cup on a bar top. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "drinks",
+    "id": "iced_tea",
+    "name": "Iced Tea",
+    "target": "assets/drinks/iced_tea.png",
+    "current": null,
+    "prompt": "Iced Tea, a vintage glass or cup on a bar top. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "drinks",
+    "id": "gin_fizz",
+    "name": "Gin Fizz",
+    "target": "assets/drinks/gin_fizz.png",
+    "current": null,
+    "prompt": "Gin Fizz, a vintage glass or cup on a bar top. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "drinks",
+    "id": "snake_oil",
+    "name": "Snake Oil",
+    "target": "assets/drinks/snake_oil.png",
+    "current": null,
+    "prompt": "Snake Oil, a vintage glass or cup on a bar top. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "drinks",
+    "id": "honey_lemon",
+    "name": "Honey & Lemon",
+    "target": "assets/drinks/honey_lemon.png",
+    "current": null,
+    "prompt": "Honey & Lemon, a vintage glass or cup on a bar top. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "drinks",
+    "id": "chicory",
+    "name": "Chicory Brew",
+    "target": "assets/drinks/chicory.png",
+    "current": null,
+    "prompt": "Chicory Brew, a vintage glass or cup on a bar top. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "crossroads",
+    "name": "The Crossroads",
+    "target": "assets/events/crossroads.png",
+    "current": null,
+    "prompt": "The Crossroads: Midnight. A dusty crossroads outside town. A tall man in an immaculate black suit leans on the signpost, tuning a guitar that has no strings. \"I can teach you to play like nobody alive,\" he smiles. \"Small fee.\". painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "second_line",
+    "name": "Second Line Parade",
+    "target": "assets/events/second_line.png",
+    "current": null,
+    "prompt": "Second Line Parade: A brass band rounds the corner, a sea of dancers and twirling parasols behind them. The tuba player waves you in.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "riverboat",
+    "name": "Riverboat Card Game",
+    "target": "assets/events/riverboat.png",
+    "current": null,
+    "prompt": "Riverboat Card Game: Below decks of a paddle steamer, a card game is in full swing. The dealer slides an empty chair your way.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "voodoo_shop",
+    "name": "Voodoo Shop",
+    "target": "assets/events/voodoo_shop.png",
+    "current": null,
+    "prompt": "Voodoo Shop: Candles, bones, bottles of strange powder. The proprietor eyes your instrument case. \"Want some luck for that thing?\". painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "radio_broadcast",
+    "name": "Live Radio Broadcast",
+    "target": "assets/events/radio_broadcast.png",
+    "current": null,
+    "prompt": "Live Radio Broadcast: The station's regular band is stuck in a snowstorm. The producer grabs your sleeve: \"You're on in thirty seconds. Coast to coast.\". painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "dance_marathon",
+    "name": "Dance Marathon",
+    "target": "assets/events/dance_marathon.png",
+    "current": null,
+    "prompt": "Dance Marathon: Hour 41 of the dance marathon. The band is falling asleep on their feet. The promoter offers double pay to anyone who can keep going.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "woodshed",
+    "name": "The Woodshed",
+    "target": "assets/events/woodshed.png",
+    "current": null,
+    "prompt": "The Woodshed: A quiet room, a metronome and nobody to bother you. Hours of practice could pay off.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "pawn_shop",
+    "name": "Pawn Shop",
+    "target": "assets/events/pawn_shop.png",
+    "current": null,
+    "prompt": "Pawn Shop: Rent's due. The pawnbroker drums his fingers on the counter, eyeing your possessions.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "after_hours",
+    "name": "After-Hours Jam",
+    "target": "assets/events/after_hours.png",
+    "current": null,
+    "prompt": "After-Hours Jam: 4am at a Harlem club. The house band is calling up players one by one, and the tempo is climbing. A shark in a sharp suit is already on the bandstand, waiting for you.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "recording_date",
+    "name": "Recording Date",
+    "target": "assets/events/recording_date.png",
+    "current": null,
+    "prompt": "Recording Date: A small label has studio time and a hole in the schedule. The engineer is tapping his watch.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "gospel_church",
+    "name": "Sunday Service",
+    "target": "assets/events/gospel_church.png",
+    "current": null,
+    "prompt": "Sunday Service: You wander into a little church. The organ is roaring, the choir is swaying, and the whole room is clapping on two and four.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "beach_gig",
+    "name": "Beach Party",
+    "target": "assets/events/beach_gig.png",
+    "current": null,
+    "prompt": "Beach Party: Bonfires on the sand and a crowd of surfers who want something mellow. The sun is going down pink over the Pacific.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "lost_chord",
+    "name": "The Lost Chord",
+    "target": "assets/events/lost_chord.png",
+    "current": null,
+    "prompt": "The Lost Chord: In a coffeehouse at dawn, you hear it: a chord so strange and beautiful it stops your heart. The pianist leaves before you can ask what it was.. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "street_busker",
+    "name": "Street Busker",
+    "target": "assets/events/street_busker.png",
+    "current": null,
+    "prompt": "Street Busker: An old busker plays on a corner with a hat full of pennies. He nods at your case. \"Swap a few licks, youngster?\". painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "events",
+    "id": "superfan",
+    "name": "Superfan",
+    "target": "assets/events/superfan.png",
+    "current": null,
+    "prompt": "Superfan: A breathless fan clutching a stack of your flyers rushes up. \"I've been to every show! Can I give you something?\". painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "characters",
+    "id": "trumpet",
+    "name": "The Hot Horn",
+    "target": "assets/characters/trumpet.png",
+    "current": null,
+    "prompt": "1920s jazz trumpeter in a sharp suit, cheeks puffed, gleaming brass trumpet, warm stage light, painterly art deco poster style. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "characters",
+    "id": "sax",
+    "name": "The Honker",
+    "target": "assets/characters/sax.png",
+    "current": null,
+    "prompt": "tenor saxophonist leaning back mid-wail, smoke curling, red and amber club lights, painterly jazz poster style. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "characters",
+    "id": "piano",
+    "name": "The Comper",
+    "target": "assets/characters/piano.png",
+    "current": null,
+    "prompt": "jazz pianist in a fedora hunched over a grand piano, hands blurred over the keys, cool blue spotlight, painterly jazz poster style. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "eras",
+    "id": "dixie",
+    "name": "Dixieland",
+    "target": "assets/eras/dixie.png",
+    "current": null,
+    "prompt": "1920s New Orleans street at dusk, wrought iron balconies, gas lamps, brass band parade, warm sepia and gold, painterly. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "eras",
+    "id": "swing",
+    "name": "The Swing Era",
+    "target": "assets/eras/swing.png",
+    "current": null,
+    "prompt": "grand art deco ballroom in the 1930s, tiered big band bandstand, couples swing dancing, burgundy and gold, painterly. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "eras",
+    "id": "bebop",
+    "name": "Bebop",
+    "target": "assets/eras/bebop.png",
+    "current": null,
+    "prompt": "cramped smoky basement jazz club on 52nd Street at 3am, neon signs, purple and magenta haze, painterly. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "eras",
+    "id": "hardbop",
+    "name": "Hard Bop",
+    "target": "assets/eras/hardbop.png",
+    "current": null,
+    "prompt": "late 1950s New York recording studio and city skyline, bold blue and orange geometric graphic style. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  },
+  {
+    "kind": "eras",
+    "id": "cool",
+    "name": "Cool Jazz",
+    "target": "assets/eras/cool.png",
+    "current": null,
+    "prompt": "1950s California beach pier at twilight, pastel teal and coral sky, sea fog, coffeehouse lights, cool and spacious, painterly. painterly vintage jazz poster illustration, rich warm colors, bold shapes, no text"
+  }
+]

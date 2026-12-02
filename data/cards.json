@@ -1,0 +1,3105 @@
+{
+  "riff": {
+    "name": "Riff",
+    "type": "attack",
+    "rarity": "starter",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🎵",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 9
+        }
+      ]
+    },
+    "flavor": "The bread and butter of every gig."
+  },
+  "layback": {
+    "name": "Lay Back",
+    "type": "skill",
+    "rarity": "starter",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🛋️",
+    "effects": [
+      {
+        "type": "block",
+        "value": 5
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 8
+        }
+      ]
+    },
+    "flavor": "Sit behind the beat. Let it come to you."
+  },
+  "shout_chorus": {
+    "name": "Shout Chorus",
+    "type": "attack",
+    "rarity": "starter",
+    "cost": 2,
+    "pool": "trumpet",
+    "icon": "📯",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 8
+      },
+      {
+        "type": "apply",
+        "status": "offbeat",
+        "value": 2,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 10
+        },
+        {
+          "type": "apply",
+          "status": "offbeat",
+          "value": 3,
+          "target": "enemy"
+        }
+      ]
+    }
+  },
+  "honk": {
+    "name": "Honk",
+    "type": "skill",
+    "rarity": "starter",
+    "cost": 1,
+    "pool": "sax",
+    "icon": "🦆",
+    "effects": [
+      {
+        "type": "tension",
+        "value": 3
+      },
+      {
+        "type": "block",
+        "value": 4
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "tension",
+          "value": 4
+        },
+        {
+          "type": "block",
+          "value": 6
+        }
+      ]
+    }
+  },
+  "wail": {
+    "name": "Wail",
+    "type": "attack",
+    "rarity": "starter",
+    "cost": 1,
+    "pool": "sax",
+    "icon": "😱",
+    "effects": [
+      {
+        "type": "release",
+        "base": 5,
+        "per": 3
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "release",
+          "base": 7,
+          "per": 4
+        }
+      ]
+    }
+  },
+  "dm7": {
+    "name": "Dm7",
+    "type": "skill",
+    "rarity": "starter",
+    "cost": 0,
+    "pool": "piano",
+    "chord": "ii",
+    "icon": "🎼",
+    "effects": [
+      {
+        "type": "block",
+        "value": 4
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 7
+        }
+      ]
+    }
+  },
+  "g7": {
+    "name": "G7",
+    "type": "attack",
+    "rarity": "starter",
+    "cost": 0,
+    "pool": "piano",
+    "chord": "V",
+    "icon": "🎼",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 4
+      },
+      {
+        "type": "tension",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 6
+        },
+        {
+          "type": "tension",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "cmaj7": {
+    "name": "Cmaj7",
+    "type": "skill",
+    "rarity": "starter",
+    "cost": 1,
+    "pool": "piano",
+    "chord": "I",
+    "icon": "🎼",
+    "effects": [
+      {
+        "type": "block",
+        "value": 6
+      },
+      {
+        "type": "draw",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 9
+        },
+        {
+          "type": "draw",
+          "value": 1
+        }
+      ]
+    }
+  },
+  "ghost_note": {
+    "name": "Ghost Note",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 0,
+    "pool": "shared",
+    "icon": "👻",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 3
+      },
+      {
+        "type": "draw",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 5
+        },
+        {
+          "type": "draw",
+          "value": 1
+        }
+      ]
+    }
+  },
+  "syncopate": {
+    "name": "Syncopate",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🥁",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 5
+      },
+      {
+        "type": "apply",
+        "status": "offbeat",
+        "value": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 7
+        },
+        {
+          "type": "apply",
+          "status": "offbeat",
+          "value": 2,
+          "target": "enemy"
+        }
+      ]
+    }
+  },
+  "double_time": {
+    "name": "Double Time",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "⏩",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 4,
+        "times": 2
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 6,
+          "times": 2
+        }
+      ]
+    }
+  },
+  "stop_time": {
+    "name": "Stop Time",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "✋",
+    "effects": [
+      {
+        "type": "block",
+        "value": 8
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 11
+        }
+      ]
+    }
+  },
+  "breath_control": {
+    "name": "Breath Control",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🫁",
+    "effects": [
+      {
+        "type": "block",
+        "value": 5
+      },
+      {
+        "type": "draw",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 8
+        },
+        {
+          "type": "draw",
+          "value": 1
+        }
+      ]
+    }
+  },
+  "call_out": {
+    "name": "Call Out",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 2,
+    "pool": "shared",
+    "icon": "🗣️",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 13
+      },
+      {
+        "type": "apply",
+        "status": "flat",
+        "value": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 17
+        },
+        {
+          "type": "apply",
+          "status": "flat",
+          "value": 2,
+          "target": "enemy"
+        }
+      ]
+    }
+  },
+  "blue_note": {
+    "name": "Blue Note",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🔵",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 7
+      },
+      {
+        "type": "apply",
+        "status": "flat",
+        "value": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 9
+        },
+        {
+          "type": "apply",
+          "status": "flat",
+          "value": 2,
+          "target": "enemy"
+        }
+      ]
+    }
+  },
+  "rimshot": {
+    "name": "Rimshot",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 0,
+    "pool": "shared",
+    "icon": "💥",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 3,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 5,
+          "target": "all"
+        }
+      ]
+    }
+  },
+  "vamp": {
+    "name": "Vamp",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🔁",
+    "effects": [
+      {
+        "type": "block",
+        "value": 6
+      },
+      {
+        "type": "tension",
+        "value": 2
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 9
+        },
+        {
+          "type": "tension",
+          "value": 3
+        }
+      ]
+    }
+  },
+  "catch_breath": {
+    "name": "Catch a Breath",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 0,
+    "pool": "shared",
+    "icon": "💨",
+    "fade": true,
+    "effects": [
+      {
+        "type": "energy",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "energy",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "crowd_work": {
+    "name": "Crowd Work",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🎤",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "flat",
+        "value": 1,
+        "target": "all"
+      },
+      {
+        "type": "block",
+        "value": 4
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "flat",
+          "value": 2,
+          "target": "all"
+        },
+        {
+          "type": "block",
+          "value": 6
+        }
+      ]
+    }
+  },
+  "scat": {
+    "name": "Scat",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🗯️",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 3,
+        "target": "random",
+        "times": 3
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 4,
+          "target": "random",
+          "times": 3
+        }
+      ]
+    },
+    "flavor": "Skee-bop-doo-wah!"
+  },
+  "minor_seventh": {
+    "name": "Minor Seventh",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 0,
+    "pool": "shared",
+    "chord": "ii",
+    "icon": "🎼",
+    "effects": [
+      {
+        "type": "block",
+        "value": 3
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 5
+        }
+      ]
+    }
+  },
+  "dominant_seventh": {
+    "name": "Dominant Seventh",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "chord": "V",
+    "icon": "🎼",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      },
+      {
+        "type": "tension",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 9
+        },
+        {
+          "type": "tension",
+          "value": 1
+        }
+      ]
+    }
+  },
+  "major_seventh": {
+    "name": "Major Seventh",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "chord": "I",
+    "icon": "🎼",
+    "effects": [
+      {
+        "type": "block",
+        "value": 7
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 10
+        }
+      ]
+    }
+  },
+  "pickup_note": {
+    "name": "Pickup Note",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 0,
+    "pool": "shared",
+    "icon": "🎶",
+    "fade": true,
+    "effects": [
+      {
+        "type": "draw",
+        "value": 2
+      }
+    ],
+    "upgrade": {
+      "fade": false
+    }
+  },
+  "drum_fill": {
+    "name": "Drum Fill",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🪘",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      },
+      {
+        "type": "cond",
+        "if": {
+          "targetHas": "offbeat"
+        },
+        "then": [
+          {
+            "type": "damage",
+            "value": 6
+          }
+        ]
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 8
+        },
+        {
+          "type": "cond",
+          "if": {
+            "targetHas": "offbeat"
+          },
+          "then": [
+            {
+              "type": "damage",
+              "value": 8
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "trading_fours": {
+    "name": "Trading Fours",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 2,
+    "pool": "shared",
+    "icon": "4️⃣",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 3,
+        "times": 4
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 4,
+          "times": 4
+        }
+      ]
+    }
+  },
+  "swing_feel": {
+    "name": "Swing Feel",
+    "type": "power",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🕺",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "swing",
+        "value": 2,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "swing",
+          "value": 3,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "cool_demeanor": {
+    "name": "Cool Demeanor",
+    "type": "power",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "😎",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "cool",
+        "value": 2,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "cool",
+          "value": 3,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "walking_bassline": {
+    "name": "Walking Bassline",
+    "type": "power",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🚶",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "walking",
+        "value": 3,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "walking",
+          "value": 4,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "call_and_response": {
+    "name": "Call & Response",
+    "type": "power",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "📣",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "callresponse",
+        "value": 2,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "callresponse",
+          "value": 3,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "solo_break": {
+    "name": "Solo Break",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 2,
+    "pool": "shared",
+    "icon": "🌟",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 16
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 21
+        }
+      ]
+    }
+  },
+  "warm_up": {
+    "name": "Warm Up",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 0,
+    "pool": "shared",
+    "icon": "🔥",
+    "fade": true,
+    "effects": [
+      {
+        "type": "apply",
+        "status": "swing",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "swing",
+          "value": 2,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "let_it_out": {
+    "name": "Let It Out",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "😤",
+    "effects": [
+      {
+        "type": "release",
+        "base": 5,
+        "per": 4
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "release",
+          "base": 8,
+          "per": 5
+        }
+      ]
+    }
+  },
+  "wall_of_sound": {
+    "name": "Wall of Sound",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 2,
+    "pool": "shared",
+    "icon": "🔊",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 9,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 13,
+          "target": "all"
+        }
+      ]
+    }
+  },
+  "body_rhythm": {
+    "name": "Body Rhythm",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🦵",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 0,
+        "bonusPer": {
+          "stat": "groove",
+          "value": 1
+        }
+      }
+    ],
+    "upgrade": {
+      "cost": 0
+    }
+  },
+  "hold_the_note": {
+    "name": "Hold the Note",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "⏸️",
+    "sustain": true,
+    "effects": [
+      {
+        "type": "block",
+        "value": 7
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 10
+        }
+      ]
+    }
+  },
+  "breakdown": {
+    "name": "Breakdown",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🔧",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "offbeat",
+        "value": 2,
+        "target": "enemy"
+      },
+      {
+        "type": "apply",
+        "status": "flat",
+        "value": 2,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "offbeat",
+          "value": 3,
+          "target": "enemy"
+        },
+        {
+          "type": "apply",
+          "status": "flat",
+          "value": 3,
+          "target": "enemy"
+        }
+      ]
+    }
+  },
+  "bridge": {
+    "name": "The Bridge",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🌉",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 3
+      }
+    ],
+    "upgrade": {
+      "cost": 0
+    }
+  },
+  "tag_ending": {
+    "name": "Tag Ending",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🏁",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 8,
+        "onKill": [
+          {
+            "type": "energy",
+            "value": 1
+          },
+          {
+            "type": "draw",
+            "value": 2
+          }
+        ]
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 11,
+          "onKill": [
+            {
+              "type": "energy",
+              "value": 1
+            },
+            {
+              "type": "draw",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "hype_crowd": {
+    "name": "Hype the Crowd",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🙌",
+    "effects": [
+      {
+        "type": "nextEnergy",
+        "value": 2
+      },
+      {
+        "type": "block",
+        "value": 4
+      }
+    ],
+    "upgrade": {
+      "cost": 0
+    }
+  },
+  "big_finish": {
+    "name": "Big Finish",
+    "type": "attack",
+    "rarity": "rare",
+    "cost": 3,
+    "pool": "shared",
+    "icon": "🎆",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 28
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 36
+        }
+      ]
+    }
+  },
+  "encore": {
+    "name": "Encore",
+    "type": "power",
+    "rarity": "rare",
+    "cost": 2,
+    "pool": "shared",
+    "icon": "👏",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "encore",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "cost": 1
+    }
+  },
+  "modal_shift": {
+    "name": "Modal Shift",
+    "type": "power",
+    "rarity": "rare",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🌀",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "modal",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "cost": 0
+    }
+  },
+  "standing_ovation": {
+    "name": "Standing Ovation",
+    "type": "skill",
+    "rarity": "rare",
+    "cost": 2,
+    "pool": "shared",
+    "icon": "🧍",
+    "fade": true,
+    "effects": [
+      {
+        "type": "apply",
+        "status": "swing",
+        "value": 2,
+        "target": "self"
+      },
+      {
+        "type": "apply",
+        "status": "cool",
+        "value": 2,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "swing",
+          "value": 3,
+          "target": "self"
+        },
+        {
+          "type": "apply",
+          "status": "cool",
+          "value": 3,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "cool_head": {
+    "name": "Cool Head",
+    "type": "power",
+    "rarity": "rare",
+    "cost": 2,
+    "pool": "shared",
+    "icon": "🕶️",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "coolhead",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "cost": 1
+    }
+  },
+  "showstopper": {
+    "name": "Showstopper",
+    "type": "attack",
+    "rarity": "rare",
+    "cost": 2,
+    "pool": "shared",
+    "icon": "🎭",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 12
+      },
+      {
+        "type": "apply",
+        "status": "offbeat",
+        "value": 3,
+        "target": "enemy"
+      },
+      {
+        "type": "apply",
+        "status": "flat",
+        "value": 2,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 17
+        },
+        {
+          "type": "apply",
+          "status": "offbeat",
+          "value": 3,
+          "target": "enemy"
+        },
+        {
+          "type": "apply",
+          "status": "flat",
+          "value": 3,
+          "target": "enemy"
+        }
+      ]
+    }
+  },
+  "in_the_zone": {
+    "name": "In the Zone",
+    "type": "skill",
+    "rarity": "rare",
+    "cost": 1,
+    "pool": "shared",
+    "icon": "🎯",
+    "fade": true,
+    "effects": [
+      {
+        "type": "apply",
+        "status": "focus",
+        "value": 2,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "focus",
+          "value": 3,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "tailgate": {
+    "name": "Tailgate Slide",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "era": "dixie",
+    "icon": "🎚️",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 7
+      },
+      {
+        "type": "block",
+        "value": 3
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 9
+        },
+        {
+          "type": "block",
+          "value": 5
+        }
+      ]
+    },
+    "flavor": "Trombone out the back of the wagon."
+  },
+  "hot_lick": {
+    "name": "Hot Lick",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "era": "dixie",
+    "icon": "🌶️",
+    "fade": true,
+    "effects": [
+      {
+        "type": "damage",
+        "value": 12
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 16
+        }
+      ]
+    }
+  },
+  "washboard": {
+    "name": "Washboard",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "era": "dixie",
+    "icon": "🧺",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 2,
+        "target": "random",
+        "times": 4
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 3,
+          "target": "random",
+          "times": 4
+        }
+      ]
+    }
+  },
+  "second_line": {
+    "name": "Second Line",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 2,
+    "pool": "shared",
+    "era": "dixie",
+    "icon": "☂️",
+    "effects": [
+      {
+        "type": "block",
+        "value": 12
+      },
+      {
+        "type": "apply",
+        "status": "inspired",
+        "value": 2,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 15
+        },
+        {
+          "type": "apply",
+          "status": "inspired",
+          "value": 3,
+          "target": "self"
+        }
+      ]
+    },
+    "flavor": "Parasols up! Follow the brass band."
+  },
+  "collective_improv": {
+    "name": "Collective Improv",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 2,
+    "pool": "shared",
+    "era": "dixie",
+    "icon": "👥",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 5,
+        "target": "all",
+        "times": 2
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 7,
+          "target": "all",
+          "times": 2
+        }
+      ]
+    }
+  },
+  "dirge": {
+    "name": "Funeral Dirge",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "era": "dixie",
+    "icon": "⚰️",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "earworm",
+        "value": 6,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "earworm",
+          "value": 9,
+          "target": "enemy"
+        }
+      ]
+    },
+    "flavor": "Slow on the way there. Hot on the way back."
+  },
+  "riff_section": {
+    "name": "Riff Section",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "era": "swing",
+    "icon": "📢",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 5
+      },
+      {
+        "type": "addCard",
+        "card": "echo_riff",
+        "to": "hand"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 7
+        },
+        {
+          "type": "addCard",
+          "card": "echo_riff",
+          "to": "hand",
+          "up": true
+        }
+      ]
+    }
+  },
+  "lindy_hop": {
+    "name": "Lindy Hop",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "era": "swing",
+    "icon": "💃",
+    "effects": [
+      {
+        "type": "draw",
+        "value": 2
+      },
+      {
+        "type": "block",
+        "value": 3
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "draw",
+          "value": 2
+        },
+        {
+          "type": "block",
+          "value": 6
+        }
+      ]
+    }
+  },
+  "drum_battle": {
+    "name": "Drum Battle",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 2,
+    "pool": "shared",
+    "era": "swing",
+    "icon": "🥁",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 3,
+        "times": 5
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 3,
+          "times": 6
+        }
+      ]
+    }
+  },
+  "rhythm_section": {
+    "name": "Rhythm Section",
+    "type": "power",
+    "rarity": "uncommon",
+    "cost": 2,
+    "pool": "shared",
+    "era": "swing",
+    "icon": "🎻",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "walking",
+        "value": 2,
+        "target": "self"
+      },
+      {
+        "type": "apply",
+        "status": "swing",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "walking",
+          "value": 3,
+          "target": "self"
+        },
+        {
+          "type": "apply",
+          "status": "swing",
+          "value": 2,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "jump_blues": {
+    "name": "Jump Blues",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "era": "swing",
+    "icon": "🦘",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6,
+        "swingMult": 3
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 8,
+          "swingMult": 4
+        }
+      ]
+    }
+  },
+  "big_band_hit": {
+    "name": "Big Band Hit",
+    "type": "attack",
+    "rarity": "rare",
+    "cost": 2,
+    "pool": "shared",
+    "era": "swing",
+    "icon": "🎇",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 10,
+        "target": "all"
+      },
+      {
+        "type": "apply",
+        "status": "offbeat",
+        "value": 2,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 14,
+          "target": "all"
+        },
+        {
+          "type": "apply",
+          "status": "offbeat",
+          "value": 2,
+          "target": "all"
+        }
+      ]
+    }
+  },
+  "flatted_fifth": {
+    "name": "Flatted Fifth",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 0,
+    "pool": "shared",
+    "era": "bebop",
+    "icon": "😵",
+    "effects": [
+      {
+        "type": "tension",
+        "value": 2
+      },
+      {
+        "type": "apply",
+        "status": "offbeat",
+        "value": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "tension",
+          "value": 3
+        },
+        {
+          "type": "apply",
+          "status": "offbeat",
+          "value": 2,
+          "target": "enemy"
+        }
+      ]
+    }
+  },
+  "chromatic_run": {
+    "name": "Chromatic Run",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 0,
+    "pool": "shared",
+    "era": "bebop",
+    "icon": "🎢",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 2,
+        "times": 2
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 3,
+          "times": 2
+        }
+      ]
+    }
+  },
+  "tritone_sub": {
+    "name": "Tritone Sub",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 0,
+    "pool": "shared",
+    "era": "bebop",
+    "chord": "V",
+    "icon": "🔀",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 4
+      },
+      {
+        "type": "tension",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 6
+        },
+        {
+          "type": "tension",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "quote": {
+    "name": "Quote",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 0,
+    "pool": "shared",
+    "era": "bebop",
+    "icon": "💬",
+    "fade": true,
+    "effects": [
+      {
+        "type": "copyLast"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "copyLast",
+          "upgrade": true
+        }
+      ]
+    },
+    "flavor": "Slip a nursery rhyme into the solo."
+  },
+  "up_tempo": {
+    "name": "Up-Tempo",
+    "type": "power",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "era": "bebop",
+    "icon": "⏱️",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "uptempo",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "cost": 0
+    }
+  },
+  "rhythm_changes": {
+    "name": "Rhythm Changes",
+    "type": "skill",
+    "rarity": "rare",
+    "cost": 1,
+    "pool": "shared",
+    "era": "bebop",
+    "icon": "🎰",
+    "fade": true,
+    "effects": [
+      {
+        "type": "addCard",
+        "card": "passing_ii",
+        "to": "hand"
+      },
+      {
+        "type": "addCard",
+        "card": "passing_v",
+        "to": "hand"
+      },
+      {
+        "type": "addCard",
+        "card": "passing_i",
+        "to": "hand"
+      }
+    ],
+    "upgrade": {
+      "cost": 0
+    }
+  },
+  "bebop_head": {
+    "name": "Bebop Head",
+    "type": "power",
+    "rarity": "rare",
+    "cost": 2,
+    "pool": "shared",
+    "era": "bebop",
+    "icon": "⚡",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "bebop",
+        "value": 2,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "bebop",
+          "value": 3,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "hard_driving": {
+    "name": "Hard Driving",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "era": "hardbop",
+    "icon": "🚂",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 7
+      },
+      {
+        "type": "tension",
+        "value": 2
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 10
+        },
+        {
+          "type": "tension",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "funky_groove": {
+    "name": "Funky Groove",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "era": "hardbop",
+    "icon": "🪩",
+    "effects": [
+      {
+        "type": "block",
+        "value": 7
+      },
+      {
+        "type": "apply",
+        "status": "cool",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 10
+        },
+        {
+          "type": "apply",
+          "status": "cool",
+          "value": 1,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "amen_cadence": {
+    "name": "Amen Cadence",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "era": "hardbop",
+    "chord": "I",
+    "icon": "⛪",
+    "effects": [
+      {
+        "type": "block",
+        "value": 8
+      },
+      {
+        "type": "heal",
+        "value": 2
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 11
+        },
+        {
+          "type": "heal",
+          "value": 3
+        }
+      ]
+    }
+  },
+  "press_roll": {
+    "name": "Press Roll",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "era": "hardbop",
+    "icon": "🥢",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 0,
+        "target": "all",
+        "bonusPer": {
+          "stat": "cardsPlayed",
+          "value": 2
+        }
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 0,
+          "target": "all",
+          "bonusPer": {
+            "stat": "cardsPlayed",
+            "value": 3
+          }
+        }
+      ]
+    }
+  },
+  "blowing_session": {
+    "name": "Blowing Session",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 3,
+    "pool": "shared",
+    "era": "hardbop",
+    "icon": "🌬️",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 8,
+        "times": 3
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 11,
+          "times": 3
+        }
+      ]
+    }
+  },
+  "soul_shout": {
+    "name": "Soul Shout",
+    "type": "attack",
+    "rarity": "rare",
+    "cost": 2,
+    "pool": "shared",
+    "era": "hardbop",
+    "icon": "🙏",
+    "effects": [
+      {
+        "type": "release",
+        "base": 8,
+        "per": 4,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "release",
+          "base": 10,
+          "per": 5,
+          "target": "all"
+        }
+      ]
+    }
+  },
+  "cool_tone": {
+    "name": "Cool Tone",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "shared",
+    "era": "cool",
+    "icon": "🧊",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 7
+      },
+      {
+        "type": "block",
+        "value": 4
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 10
+        },
+        {
+          "type": "block",
+          "value": 5
+        }
+      ]
+    }
+  },
+  "leave_space": {
+    "name": "Leave Space",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 0,
+    "pool": "shared",
+    "era": "cool",
+    "icon": "🌌",
+    "effects": [
+      {
+        "type": "nextEnergy",
+        "value": 1
+      },
+      {
+        "type": "draw",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "nextEnergy",
+          "value": 2
+        },
+        {
+          "type": "draw",
+          "value": 1
+        }
+      ]
+    }
+  },
+  "restraint": {
+    "name": "Restraint",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "era": "cool",
+    "icon": "🤐",
+    "effects": [
+      {
+        "type": "block",
+        "value": 10
+      },
+      {
+        "type": "apply",
+        "status": "flat",
+        "value": 1,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 14
+        },
+        {
+          "type": "apply",
+          "status": "flat",
+          "value": 1,
+          "target": "all"
+        }
+      ]
+    }
+  },
+  "modal_drone": {
+    "name": "Modal Drone",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "shared",
+    "era": "cool",
+    "icon": "🎐",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 4,
+        "target": "all"
+      },
+      {
+        "type": "apply",
+        "status": "earworm",
+        "value": 3,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 6,
+          "target": "all"
+        },
+        {
+          "type": "apply",
+          "status": "earworm",
+          "value": 4,
+          "target": "all"
+        }
+      ]
+    }
+  },
+  "third_stream": {
+    "name": "Third Stream",
+    "type": "power",
+    "rarity": "rare",
+    "cost": 3,
+    "pool": "shared",
+    "era": "cool",
+    "icon": "🌊",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "growth",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "cost": 2
+    }
+  },
+  "high_c": {
+    "name": "High C",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 2,
+    "pool": "trumpet",
+    "icon": "⬆️",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 15
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 20
+        }
+      ]
+    }
+  },
+  "plunger_growl": {
+    "name": "Plunger Growl",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "trumpet",
+    "icon": "🪠",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 5
+      },
+      {
+        "type": "apply",
+        "status": "flat",
+        "value": 2,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 7
+        },
+        {
+          "type": "apply",
+          "status": "flat",
+          "value": 3,
+          "target": "enemy"
+        }
+      ]
+    }
+  },
+  "lip_trill": {
+    "name": "Lip Trill",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "trumpet",
+    "icon": "👄",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 2,
+        "times": 4
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 3,
+          "times": 4
+        }
+      ]
+    }
+  },
+  "cutting_contest": {
+    "name": "Cutting Contest",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "trumpet",
+    "icon": "⚔️",
+    "effects": [
+      {
+        "type": "cond",
+        "if": {
+          "targetHas": "offbeat"
+        },
+        "then": [
+          {
+            "type": "energy",
+            "value": 1
+          },
+          {
+            "type": "draw",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "type": "damage",
+        "value": 9
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "cond",
+          "if": {
+            "targetHas": "offbeat"
+          },
+          "then": [
+            {
+              "type": "energy",
+              "value": 1
+            },
+            {
+              "type": "draw",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "type": "damage",
+          "value": 12
+        }
+      ]
+    }
+  },
+  "muted_solo": {
+    "name": "Muted Solo",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "trumpet",
+    "icon": "🔇",
+    "effects": [
+      {
+        "type": "block",
+        "value": 6
+      },
+      {
+        "type": "apply",
+        "status": "flat",
+        "value": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 9
+        },
+        {
+          "type": "apply",
+          "status": "flat",
+          "value": 2,
+          "target": "enemy"
+        }
+      ]
+    }
+  },
+  "fanfare": {
+    "name": "Fanfare",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "trumpet",
+    "icon": "🎉",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 5,
+        "target": "all"
+      },
+      {
+        "type": "apply",
+        "status": "offbeat",
+        "value": 1,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 8,
+          "target": "all"
+        },
+        {
+          "type": "apply",
+          "status": "offbeat",
+          "value": 1,
+          "target": "all"
+        }
+      ]
+    }
+  },
+  "stratosphere": {
+    "name": "Stratosphere",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 2,
+    "pool": "trumpet",
+    "icon": "🚀",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 10,
+        "swingMult": 3
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 12,
+          "swingMult": 5
+        }
+      ]
+    }
+  },
+  "showboat": {
+    "name": "Showboat",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 0,
+    "pool": "trumpet",
+    "icon": "🦚",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "swing",
+        "value": 2,
+        "target": "self"
+      },
+      {
+        "type": "apply",
+        "status": "offbeat",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "swing",
+          "value": 3,
+          "target": "self"
+        },
+        {
+          "type": "apply",
+          "status": "offbeat",
+          "value": 1,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "hot_chops": {
+    "name": "Hot Chops",
+    "type": "power",
+    "rarity": "rare",
+    "cost": 2,
+    "pool": "trumpet",
+    "icon": "🔥",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "crescendo",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "cost": 1
+    }
+  },
+  "altissimo": {
+    "name": "Altissimo",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "sax",
+    "icon": "🎷",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      },
+      {
+        "type": "tension",
+        "value": 2
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 8
+        },
+        {
+          "type": "tension",
+          "value": 3
+        }
+      ]
+    }
+  },
+  "squeal": {
+    "name": "Squeal",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 0,
+    "pool": "sax",
+    "icon": "🐷",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 3
+      },
+      {
+        "type": "tension",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 4
+        },
+        {
+          "type": "tension",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "earworm_melody": {
+    "name": "Earworm Melody",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "sax",
+    "icon": "🐛",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "earworm",
+        "value": 4,
+        "target": "enemy"
+      },
+      {
+        "type": "tension",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "earworm",
+          "value": 6,
+          "target": "enemy"
+        },
+        {
+          "type": "tension",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "smooth_phrase": {
+    "name": "Smooth Phrase",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "sax",
+    "icon": "🌊",
+    "effects": [
+      {
+        "type": "block",
+        "value": 5,
+        "bonusPer": {
+          "stat": "tension",
+          "value": 1
+        }
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 7,
+          "bonusPer": {
+            "stat": "tension",
+            "value": 2
+          }
+        }
+      ]
+    }
+  },
+  "circular_breathing": {
+    "name": "Circular Breathing",
+    "type": "power",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "sax",
+    "icon": "♻️",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "drive",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "drive",
+          "value": 2,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "sheets_of_sound": {
+    "name": "Sheets of Sound",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "sax",
+    "icon": "📜",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 2,
+        "target": "random",
+        "timesPer": "tension"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 3,
+          "target": "random",
+          "timesPer": "tension"
+        }
+      ]
+    }
+  },
+  "overblow": {
+    "name": "Overblow",
+    "type": "skill",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "sax",
+    "icon": "🎈",
+    "effects": [
+      {
+        "type": "doubleTension"
+      }
+    ],
+    "upgrade": {
+      "cost": 0
+    }
+  },
+  "honk_fest": {
+    "name": "Honk Fest",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 2,
+    "pool": "sax",
+    "icon": "🦢",
+    "effects": [
+      {
+        "type": "release",
+        "base": 6,
+        "per": 3,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "release",
+          "base": 8,
+          "per": 4,
+          "target": "all"
+        }
+      ]
+    }
+  },
+  "walk_the_bar": {
+    "name": "Walk the Bar",
+    "type": "attack",
+    "rarity": "rare",
+    "cost": 2,
+    "pool": "sax",
+    "icon": "🍸",
+    "effects": [
+      {
+        "type": "release",
+        "base": 10,
+        "per": 5
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "release",
+          "base": 14,
+          "per": 6
+        }
+      ]
+    },
+    "flavor": "Strut down the bar top, honking all the way."
+  },
+  "wailing_power": {
+    "name": "Wailing Power",
+    "type": "power",
+    "rarity": "rare",
+    "cost": 2,
+    "pool": "sax",
+    "icon": "🔔",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "dissonance",
+        "value": 2,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "dissonance",
+          "value": 3,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "shell_voicing": {
+    "name": "Shell Voicing",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 0,
+    "pool": "piano",
+    "chord": "ii",
+    "icon": "🐚",
+    "effects": [
+      {
+        "type": "block",
+        "value": 2
+      },
+      {
+        "type": "draw",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 4
+        },
+        {
+          "type": "draw",
+          "value": 1
+        }
+      ]
+    }
+  },
+  "altered_dominant": {
+    "name": "Altered Dominant",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "piano",
+    "chord": "V",
+    "icon": "😬",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 8
+      },
+      {
+        "type": "tension",
+        "value": 2
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 11
+        },
+        {
+          "type": "tension",
+          "value": 2
+        }
+      ]
+    }
+  },
+  "resolution": {
+    "name": "Resolution",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "piano",
+    "chord": "I",
+    "icon": "✅",
+    "effects": [
+      {
+        "type": "release",
+        "base": 5,
+        "per": 4
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "release",
+          "base": 8,
+          "per": 5
+        }
+      ]
+    }
+  },
+  "block_chords": {
+    "name": "Block Chords",
+    "type": "skill",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "piano",
+    "chord": "I",
+    "icon": "🧱",
+    "effects": [
+      {
+        "type": "block",
+        "value": 9
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "block",
+          "value": 12
+        }
+      ]
+    }
+  },
+  "stride_piano": {
+    "name": "Stride Piano",
+    "type": "attack",
+    "rarity": "common",
+    "cost": 1,
+    "pool": "piano",
+    "icon": "🦶",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 5
+      },
+      {
+        "type": "block",
+        "value": 5
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 7
+        },
+        {
+          "type": "block",
+          "value": 7
+        }
+      ]
+    }
+  },
+  "two_five_lick": {
+    "name": "Two-Five Lick",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "piano",
+    "chord": [
+      "ii",
+      "V"
+    ],
+    "icon": "✌️",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 9
+        }
+      ]
+    }
+  },
+  "comping": {
+    "name": "Comping",
+    "type": "power",
+    "rarity": "uncommon",
+    "cost": 1,
+    "pool": "piano",
+    "icon": "🎹",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "comping",
+        "value": 3,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "apply",
+          "status": "comping",
+          "value": 5,
+          "target": "self"
+        }
+      ]
+    }
+  },
+  "locked_hands": {
+    "name": "Locked Hands",
+    "type": "attack",
+    "rarity": "uncommon",
+    "cost": 2,
+    "pool": "piano",
+    "icon": "🤝",
+    "effects": [
+      {
+        "type": "damage",
+        "value": 6,
+        "times": 2
+      },
+      {
+        "type": "draw",
+        "value": 1
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 8,
+          "times": 2
+        },
+        {
+          "type": "draw",
+          "value": 1
+        }
+      ]
+    }
+  },
+  "reharmonize": {
+    "name": "Reharmonize",
+    "type": "power",
+    "rarity": "rare",
+    "cost": 2,
+    "pool": "piano",
+    "icon": "🔄",
+    "effects": [
+      {
+        "type": "apply",
+        "status": "reharm",
+        "value": 1,
+        "target": "self"
+      }
+    ],
+    "upgrade": {
+      "cost": 1
+    }
+  },
+  "echo_riff": {
+    "name": "Echo Riff",
+    "type": "attack",
+    "rarity": "special",
+    "cost": 0,
+    "pool": "none",
+    "icon": "🔉",
+    "fade": true,
+    "effects": [
+      {
+        "type": "damage",
+        "value": 4
+      }
+    ],
+    "upgrade": {
+      "effects": [
+        {
+          "type": "damage",
+          "value": 6
+        }
+      ]
+    }
+  },
+  "passing_ii": {
+    "name": "Passing ii",
+    "type": "skill",
+    "rarity": "special",
+    "cost": 0,
+    "pool": "none",
+    "chord": "ii",
+    "icon": "🎼",
+    "fade": true,
+    "effects": [
+      {
+        "type": "block",
+        "value": 2
+      }
+    ]
+  },
+  "passing_v": {
+    "name": "Passing V",
+    "type": "attack",
+    "rarity": "special",
+    "cost": 0,
+    "pool": "none",
+    "chord": "V",
+    "icon": "🎼",
+    "fade": true,
+    "effects": [
+      {
+        "type": "damage",
+        "value": 3
+      }
+    ]
+  },
+  "passing_i": {
+    "name": "Passing I",
+    "type": "skill",
+    "rarity": "special",
+    "cost": 0,
+    "pool": "none",
+    "chord": "I",
+    "icon": "🎼",
+    "fade": true,
+    "effects": [
+      {
+        "type": "block",
+        "value": 2
+      }
+    ]
+  },
+  "clam": {
+    "name": "Clam",
+    "type": "status",
+    "rarity": "special",
+    "cost": 0,
+    "pool": "none",
+    "icon": "🦪",
+    "unplayable": true,
+    "effects": [],
+    "flavor": "A wrong note. Everyone heard it."
+  },
+  "sour_note": {
+    "name": "Sour Note",
+    "type": "status",
+    "rarity": "special",
+    "cost": 1,
+    "pool": "none",
+    "icon": "🍋",
+    "fade": true,
+    "effects": [],
+    "flavor": "Play it to get it out of your system."
+  },
+  "stage_fright": {
+    "name": "Stage Fright",
+    "type": "status",
+    "rarity": "special",
+    "cost": 0,
+    "pool": "none",
+    "icon": "😰",
+    "unplayable": true,
+    "fleeting": true,
+    "effects": []
+  },
+  "writers_block": {
+    "name": "Writer's Block",
+    "type": "curse",
+    "rarity": "curse",
+    "cost": 0,
+    "pool": "none",
+    "icon": "🧱",
+    "unplayable": true,
+    "effects": [],
+    "flavor": "Nothing comes."
+  },
+  "bad_rep": {
+    "name": "Bad Rep",
+    "type": "curse",
+    "rarity": "curse",
+    "cost": 0,
+    "pool": "none",
+    "icon": "🗞️",
+    "unplayable": true,
+    "endTurnLoseHp": 2,
+    "effects": [],
+    "flavor": "Word gets around."
+  }
+}

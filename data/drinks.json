@@ -1,0 +1,12 @@
+{
+  "black_coffee": { "name": "Black Coffee", "icon": "☕", "desc": "Draw 3 cards.", "effects": [{ "type": "draw", "value": 3 }] },
+  "sweet_tea": { "name": "Sweet Tea", "icon": "🧋", "desc": "Heal 15 Soul.", "effects": [{ "type": "heal", "value": 15 }] },
+  "mint_julep": { "name": "Mint Julep", "icon": "🍹", "desc": "Gain 2 Swing.", "effects": [{ "type": "apply", "status": "swing", "value": 2, "target": "self" }] },
+  "hurricane": { "name": "Hurricane", "icon": "🌀", "desc": "Deal 10 damage to ALL enemies.", "effects": [{ "type": "damage", "value": 10, "target": "all" }] },
+  "espresso": { "name": "Espresso", "icon": "⚡", "desc": "Gain 2 Breath.", "effects": [{ "type": "energy", "value": 2 }] },
+  "iced_tea": { "name": "Iced Tea", "icon": "🧊", "desc": "Gain 12 Groove.", "effects": [{ "type": "block", "value": 12 }] },
+  "gin_fizz": { "name": "Gin Fizz", "icon": "🫧", "desc": "Apply 3 Off-Beat to an enemy.", "effects": [{ "type": "apply", "status": "offbeat", "value": 3, "target": "enemy" }] },
+  "snake_oil": { "name": "Snake Oil", "icon": "🐍", "desc": "Gain 5 Tension.", "effects": [{ "type": "tension", "value": 5 }] },
+  "honey_lemon": { "name": "Honey & Lemon", "icon": "🍯", "desc": "Gain 2 Cool.", "effects": [{ "type": "apply", "status": "cool", "value": 2, "target": "self" }] },
+  "chicory": { "name": "Chicory Brew", "icon": "🫖", "desc": "Apply 7 Earworm to an enemy.", "effects": [{ "type": "apply", "status": "earworm", "value": 7, "target": "enemy" }] }
+}

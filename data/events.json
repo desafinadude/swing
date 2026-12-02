@@ -1,0 +1,99 @@
+{
+  "crossroads": { "name": "The Crossroads", "icon": "🌙", "eras": ["dixie", "swing"],
+    "text": "Midnight. A dusty crossroads outside town. A tall man in an immaculate black suit leans on the signpost, tuning a guitar that has no strings. \"I can teach you to play like nobody alive,\" he smiles. \"Small fee.\"",
+    "choices": [
+      { "label": "Shake his hand", "desc": "Gain a random rare card. Gain the curse Bad Rep.", "effects": [{ "type": "addCard", "rarity": "rare" }, { "type": "addCard", "card": "bad_rep" }], "result": "His hand is cold as river water. Your fingers already itch with new licks." },
+      { "label": "Ask for cash instead", "desc": "Gain 90 Tips. Lose 8 max Soul.", "effects": [{ "type": "gold", "value": 90 }, { "type": "maxHp", "value": -8 }], "result": "He peels bills off a roll that never seems to shrink. You feel... lighter." },
+      { "label": "Walk away", "desc": "Nothing happens.", "effects": [], "result": "You don't look back. Behind you, someone laughs." }
+    ] },
+  "second_line": { "name": "Second Line Parade", "icon": "☂️", "eras": ["dixie"],
+    "text": "A brass band rounds the corner, a sea of dancers and twirling parasols behind them. The tuba player waves you in.",
+    "choices": [
+      { "label": "Join the parade", "desc": "Gain 45 Tips. Lose 7 Soul.", "effects": [{ "type": "gold", "value": 45 }, { "type": "loseHp", "value": 7 }], "result": "You blow until your lips go numb. The crowd stuffs bills in your bell." },
+      { "label": "Watch from a porch", "desc": "Heal 14 Soul.", "effects": [{ "type": "heal", "value": 14 }], "result": "Someone hands you a cold drink. The music washes over you." }
+    ] },
+  "riverboat": { "name": "Riverboat Card Game", "icon": "🃏", "eras": ["dixie", "swing"],
+    "text": "Below decks of a paddle steamer, a card game is in full swing. The dealer slides an empty chair your way.",
+    "choices": [
+      { "label": "Bet 30 Tips", "desc": "50%: win 75 Tips. 50%: lose your bet.", "require": { "gold": 30 }, "effects": [{ "type": "gold", "value": -30 }, { "type": "chance", "p": 0.5, "then": [{ "type": "gold", "value": 75 }], "thenText": "Full house! You rake in the pot.", "elseText": "The dealer smiles. Your money is gone." }] },
+      { "label": "Play for the band", "desc": "Gain a random drink.", "effects": [{ "type": "drink" }], "result": "The gamblers toss you a drink for the entertainment." },
+      { "label": "Leave", "desc": "Nothing happens.", "effects": [], "result": "You head back up to the deck and the cool river breeze." }
+    ] },
+  "voodoo_shop": { "name": "Voodoo Shop", "icon": "🕯️", "eras": ["dixie"],
+    "text": "Candles, bones, bottles of strange powder. The proprietor eyes your instrument case. \"Want some luck for that thing?\"",
+    "choices": [
+      { "label": "Buy a charm (60 Tips)", "desc": "Gain a random relic.", "require": { "gold": 60 }, "effects": [{ "type": "gold", "value": -60 }, { "type": "relic" }], "result": "She presses a small bundle into your palm. It's warm." },
+      { "label": "Get a reading", "desc": "Lose 5 Soul. Remove a card from your deck.", "effects": [{ "type": "loseHp", "value": 5 }, { "type": "removeCard", "count": 1 }], "result": "\"Let that one go,\" she says, pointing at a card." },
+      { "label": "Leave", "desc": "Nothing happens.", "effects": [], "result": "The bell above the door jingles as you go." }
+    ] },
+  "radio_broadcast": { "name": "Live Radio Broadcast", "icon": "📻", "eras": ["swing"],
+    "text": "The station's regular band is stuck in a snowstorm. The producer grabs your sleeve: \"You're on in thirty seconds. Coast to coast.\"",
+    "choices": [
+      { "label": "Play it hot", "desc": "Upgrade 2 random cards. Lose 6 Soul.", "effects": [{ "type": "upgradeRandom", "count": 2 }, { "type": "loseHp", "value": 6 }], "result": "Your hands shake, then fly. Letters pour in all week." },
+      { "label": "Play it safe", "desc": "Gain 35 Tips.", "effects": [{ "type": "gold", "value": 35 }], "result": "Pleasant. Professional. The check clears." }
+    ] },
+  "dance_marathon": { "name": "Dance Marathon", "icon": "🏃", "eras": ["swing"],
+    "text": "Hour 41 of the dance marathon. The band is falling asleep on their feet. The promoter offers double pay to anyone who can keep going.",
+    "choices": [
+      { "label": "Keep playing", "desc": "Lose 12 Soul. Gain 80 Tips.", "effects": [{ "type": "loseHp", "value": 12 }, { "type": "gold", "value": 80 }], "result": "Somewhere around hour 50 you start seeing colors. But you get paid." },
+      { "label": "Grab a cot", "desc": "Heal 10 Soul.", "effects": [{ "type": "heal", "value": 10 }], "result": "You sleep like a stone under the bandstand." }
+    ] },
+  "woodshed": { "name": "The Woodshed", "icon": "🪵", "eras": ["any"],
+    "text": "A quiet room, a metronome and nobody to bother you. Hours of practice could pay off.",
+    "choices": [
+      { "label": "Practice scales", "desc": "Lose 5 Soul. Upgrade a card.", "effects": [{ "type": "loseHp", "value": 5 }, { "type": "upgradeCard", "count": 1 }], "result": "Your fingers ache, but something clicks." },
+      { "label": "Learn a new tune", "desc": "Gain a random uncommon card.", "effects": [{ "type": "addCard", "rarity": "uncommon" }], "result": "You transcribe a solo off a scratched record until you've got it cold." },
+      { "label": "Take a nap", "desc": "Heal 8 Soul.", "effects": [{ "type": "heal", "value": 8 }], "result": "Practice can wait." }
+    ] },
+  "pawn_shop": { "name": "Pawn Shop", "icon": "🏪", "eras": ["bebop", "hardbop"],
+    "text": "Rent's due. The pawnbroker drums his fingers on the counter, eyeing your possessions.",
+    "choices": [
+      { "label": "Pawn a relic", "desc": "Lose a random relic. Gain 130 Tips.", "require": { "relics": 2 }, "effects": [{ "type": "loseRelic" }, { "type": "gold", "value": 130 }], "result": "He counts out the bills slowly. You try not to look at it on the shelf." },
+      { "label": "Buy a beat-up case (50 Tips)", "desc": "Gain a random relic.", "require": { "gold": 50 }, "effects": [{ "type": "gold", "value": -50 }, { "type": "relic" }], "result": "Inside the lining, you find something interesting." },
+      { "label": "Leave", "desc": "Nothing happens.", "effects": [], "result": "Rent can wait another day. Probably." }
+    ] },
+  "after_hours": { "name": "After-Hours Jam", "icon": "🌃", "eras": ["bebop"],
+    "text": "4am at a Harlem club. The house band is calling up players one by one, and the tempo is climbing. A shark in a sharp suit is already on the bandstand, waiting for you.",
+    "choices": [
+      { "label": "Sit in", "desc": "Fight an Elite. Win a relic.", "effects": [{ "type": "fight", "group": ["jam_shark"], "kind": "elite" }] },
+      { "label": "Just listen", "desc": "Remove a card from your deck.", "effects": [{ "type": "removeCard", "count": 1 }], "result": "You hear how much they leave out. You resolve to do the same." }
+    ] },
+  "recording_date": { "name": "Recording Date", "icon": "🎙️", "eras": ["hardbop", "bebop"],
+    "text": "A small label has studio time and a hole in the schedule. The engineer is tapping his watch.",
+    "choices": [
+      { "label": "Nail it in one take", "desc": "Upgrade a card.", "effects": [{ "type": "upgradeCard", "count": 1 }], "result": "First take, best take." },
+      { "label": "Do twelve takes", "desc": "Lose 10 Soul. Upgrade 3 random cards.", "effects": [{ "type": "loseHp", "value": 10 }, { "type": "upgradeRandom", "count": 3 }], "result": "By take twelve you hate the tune. It sounds incredible." },
+      { "label": "Take the session fee", "desc": "Gain 50 Tips.", "effects": [{ "type": "gold", "value": 50 }], "result": "Cash in hand. That's the business." }
+    ] },
+  "gospel_church": { "name": "Sunday Service", "icon": "⛪", "eras": ["hardbop"],
+    "text": "You wander into a little church. The organ is roaring, the choir is swaying, and the whole room is clapping on two and four.",
+    "choices": [
+      { "label": "Sing with the choir", "desc": "Heal 30 Soul.", "effects": [{ "type": "heal", "value": 30 }], "result": "You leave feeling lighter than you have in years." },
+      { "label": "Donate 40 Tips", "desc": "Remove a card. Gain 4 max Soul.", "require": { "gold": 40 }, "effects": [{ "type": "gold", "value": -40 }, { "type": "maxHp", "value": 4 }, { "type": "removeCard", "count": 1 }], "result": "The pastor shakes your hand with both of his." }
+    ] },
+  "beach_gig": { "name": "Beach Party", "icon": "🏖️", "eras": ["cool"],
+    "text": "Bonfires on the sand and a crowd of surfers who want something mellow. The sun is going down pink over the Pacific.",
+    "choices": [
+      { "label": "Play a set", "desc": "Gain 55 Tips and a random drink.", "effects": [{ "type": "gold", "value": 55 }, { "type": "drink" }], "result": "Soft, spacious, just right. They pass the hat twice." },
+      { "label": "Go for a swim", "desc": "Heal 20 Soul.", "effects": [{ "type": "heal", "value": 20 }], "result": "The cold water clears your head completely." }
+    ] },
+  "lost_chord": { "name": "The Lost Chord", "icon": "🎼", "eras": ["cool", "hardbop", "bebop"],
+    "text": "In a coffeehouse at dawn, you hear it: a chord so strange and beautiful it stops your heart. The pianist leaves before you can ask what it was.",
+    "choices": [
+      { "label": "Chase it", "desc": "Lose 7 max Soul. Gain a random rare card.", "effects": [{ "type": "maxHp", "value": -7 }, { "type": "addCard", "rarity": "rare" }], "result": "Weeks at the piano. You never find it exactly, but you find something." },
+      { "label": "Let it go", "desc": "Heal 10 Soul.", "effects": [{ "type": "heal", "value": 10 }], "result": "Some things are better as memories." }
+    ] },
+  "street_busker": { "name": "Street Busker", "icon": "🪕", "eras": ["any"],
+    "text": "An old busker plays on a corner with a hat full of pennies. He nods at your case. \"Swap a few licks, youngster?\"",
+    "choices": [
+      { "label": "Swap licks", "desc": "Gain a random common card. Upgrade it.", "effects": [{ "type": "addCard", "rarity": "common", "up": true }], "result": "He shows you a trick you'll use for the rest of your life." },
+      { "label": "Drop 15 Tips in his hat", "desc": "Heal 12 Soul.", "require": { "gold": 15 }, "effects": [{ "type": "gold", "value": -15 }, { "type": "heal", "value": 12 }], "result": "He tips his cap. You feel good about it." },
+      { "label": "Walk on", "desc": "Nothing happens.", "effects": [], "result": "His tune follows you down the block." }
+    ] },
+  "superfan": { "name": "Superfan", "icon": "🤩", "eras": ["any"],
+    "text": "A breathless fan clutching a stack of your flyers rushes up. \"I've been to every show! Can I give you something?\"",
+    "choices": [
+      { "label": "Accept the gift", "desc": "Gain a random drink and 20 Tips.", "effects": [{ "type": "drink" }, { "type": "gold", "value": 20 }], "result": "They also give you a slightly crushed sandwich." },
+      { "label": "Sign their horn case", "desc": "Gain 5 max Soul.", "effects": [{ "type": "maxHp", "value": 5 }], "result": "They nearly faint. Your ego is healthier than ever." }
+    ] }
+}

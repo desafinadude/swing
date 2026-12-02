@@ -1,0 +1,2316 @@
+{
+  "drunk_heckler": {
+    "name": "Drunk Heckler",
+    "hp": [
+      40,
+      44
+    ],
+    "icon": "🍺",
+    "pattern": "random",
+    "moves": {
+      "boo": {
+        "name": "Boo!",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 11
+          }
+        ]
+      },
+      "bottle": {
+        "name": "Throw Bottle",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 7
+          },
+          {
+            "type": "block",
+            "value": 5
+          }
+        ]
+      },
+      "courage": {
+        "name": "Liquid Courage",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 3,
+            "target": "self"
+          },
+          {
+            "type": "block",
+            "value": 6
+          }
+        ]
+      }
+    },
+    "artPrompt": "sloppy drunk heckler in a rumpled 1920s suit waving a bottle, cartoonish, warm speakeasy light"
+  },
+  "riverboat_gambler": {
+    "name": "Riverboat Gambler",
+    "hp": [
+      46,
+      50
+    ],
+    "icon": "🎲",
+    "pattern": "cycle",
+    "opening": "stakes",
+    "cycle": [
+      "deal"
+    ],
+    "moves": {
+      "stakes": {
+        "name": "Raise the Stakes",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "crescendo",
+            "value": 3,
+            "target": "self"
+          }
+        ]
+      },
+      "deal": {
+        "name": "Deal 'Em",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 6
+          }
+        ]
+      }
+    },
+    "artPrompt": "slick riverboat gambler with a waxed moustache shuffling cards, paddle steamer at night"
+  },
+  "mosquito": {
+    "name": "Bayou Mosquito",
+    "hp": [
+      11,
+      15
+    ],
+    "icon": "🦟",
+    "pattern": "random",
+    "moves": {
+      "bite": {
+        "name": "Bite",
+        "weight": 3,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 5
+          }
+        ]
+      },
+      "buzz": {
+        "name": "Buzz",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 1,
+            "target": "player"
+          }
+        ]
+      }
+    },
+    "artPrompt": "comically oversized bayou mosquito, humid swamp night, fireflies"
+  },
+  "parade_marshal": {
+    "name": "Parade Marshal",
+    "hp": [
+      52,
+      56
+    ],
+    "icon": "🎖️",
+    "pattern": "cycle",
+    "cycle": [
+      "whistle",
+      "baton",
+      "formation"
+    ],
+    "moves": {
+      "whistle": {
+        "name": "Shrill Whistle",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 7
+          },
+          {
+            "type": "apply",
+            "status": "offbeat",
+            "value": 1,
+            "target": "player"
+          }
+        ]
+      },
+      "baton": {
+        "name": "Baton Twirl",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 5,
+            "times": 2
+          }
+        ]
+      },
+      "formation": {
+        "name": "Fall In!",
+        "effects": [
+          {
+            "type": "block",
+            "value": 10
+          },
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 1,
+            "target": "self"
+          }
+        ]
+      }
+    },
+    "artPrompt": "pompous New Orleans parade grand marshal with sash and plumed hat, twirling a baton"
+  },
+  "brass_rival": {
+    "name": "Brass Band Rival",
+    "hp": [
+      36,
+      40
+    ],
+    "icon": "🎺",
+    "pattern": "random",
+    "moves": {
+      "toot": {
+        "name": "Toot",
+        "weight": 3,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 9
+          }
+        ]
+      },
+      "strut": {
+        "name": "Strut",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 1,
+            "target": "player"
+          },
+          {
+            "type": "block",
+            "value": 4
+          }
+        ]
+      }
+    },
+    "artPrompt": "cocky street brass band cornet player in a white cap, mid-strut, sunlit New Orleans street"
+  },
+  "swamp_gator": {
+    "name": "Swamp Gator",
+    "hp": [
+      54,
+      58
+    ],
+    "icon": "🐊",
+    "pattern": "cycle",
+    "cycle": [
+      "lurk",
+      "snap"
+    ],
+    "moves": {
+      "lurk": {
+        "name": "Lurk",
+        "effects": [
+          {
+            "type": "block",
+            "value": 10
+          },
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "self"
+          }
+        ]
+      },
+      "snap": {
+        "name": "Snap",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 12
+          }
+        ]
+      }
+    },
+    "artPrompt": "alligator in a tiny bowler hat lurking in bayou water, moonlight, whimsical"
+  },
+  "cutting_cornetist": {
+    "name": "Cutting Cornetist",
+    "hp": [
+      76,
+      80
+    ],
+    "icon": "📯",
+    "pattern": "random",
+    "opening": "bellow",
+    "moves": {
+      "bellow": {
+        "name": "Bellow",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "rowdy",
+            "value": 1,
+            "target": "self"
+          }
+        ]
+      },
+      "cut": {
+        "name": "Cut You Down",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 14
+          }
+        ]
+      },
+      "showboat": {
+        "name": "Showboat",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 6
+          },
+          {
+            "type": "apply",
+            "status": "offbeat",
+            "value": 2,
+            "target": "player"
+          }
+        ]
+      }
+    },
+    "artPrompt": "towering legendary cornet player blowing a fiery solo, sweat flying, red spotlight, intimidating"
+  },
+  "krewe_captain": {
+    "name": "Krewe Captain",
+    "hp": [
+      58,
+      62
+    ],
+    "icon": "🎭",
+    "pattern": "cycle",
+    "cycle": [
+      "throw",
+      "rally",
+      "throw",
+      "call"
+    ],
+    "moves": {
+      "throw": {
+        "name": "Throw Beads",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 4,
+            "times": 3
+          }
+        ]
+      },
+      "rally": {
+        "name": "Rally the Krewe",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "allies"
+          },
+          {
+            "type": "block",
+            "value": 6,
+            "target": "allies"
+          }
+        ]
+      },
+      "call": {
+        "name": "More Revelers!",
+        "requires": "summonRoom",
+        "effects": [
+          {
+            "type": "summon",
+            "enemies": [
+              "masked_reveler",
+              "masked_reveler_b"
+            ]
+          }
+        ]
+      }
+    },
+    "artPrompt": "Mardi Gras krewe captain on a float in a feathered mask and gold cape, purple green and gold"
+  },
+  "masked_reveler": {
+    "name": "Masked Reveler",
+    "hp": [
+      18,
+      22
+    ],
+    "icon": "🎉",
+    "minion": true,
+    "pattern": "random",
+    "moves": {
+      "dance": {
+        "name": "Wild Dance",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 5
+          }
+        ]
+      },
+      "toss": {
+        "name": "Toss Doubloons",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "shaky",
+            "value": 1,
+            "target": "player"
+          },
+          {
+            "type": "damage",
+            "value": 3
+          }
+        ]
+      }
+    },
+    "artPrompt": "Mardi Gras reveler in a sequined mask dancing wildly"
+  },
+  "masked_reveler_b": {
+    "name": "Feathered Reveler",
+    "hp": [
+      18,
+      22
+    ],
+    "icon": "🪶",
+    "minion": true,
+    "pattern": "random",
+    "moves": {
+      "dance": {
+        "name": "Wild Dance",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 5
+          }
+        ]
+      },
+      "toss": {
+        "name": "Toss Doubloons",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "shaky",
+            "value": 1,
+            "target": "player"
+          },
+          {
+            "type": "damage",
+            "value": 3
+          }
+        ]
+      }
+    },
+    "artPrompt": "Mardi Gras reveler in a giant feathered headdress"
+  },
+  "storyville_king": {
+    "name": "The Storyville King",
+    "hp": 160,
+    "icon": "👑",
+    "boss": true,
+    "pattern": "cycle",
+    "cycle": [
+      "hold_court",
+      "stomp",
+      "fanfare",
+      "crown"
+    ],
+    "moves": {
+      "hold_court": {
+        "name": "Hold Court",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "block",
+            "value": 6
+          }
+        ]
+      },
+      "stomp": {
+        "name": "Second Line Stomp",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 18
+          }
+        ]
+      },
+      "fanfare": {
+        "name": "Royal Fanfare",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 5,
+            "times": 3
+          },
+          {
+            "type": "addCard",
+            "card": "clam",
+            "to": "discard",
+            "count": 2
+          }
+        ]
+      },
+      "crown": {
+        "name": "Crown Me",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "self"
+          },
+          {
+            "type": "block",
+            "value": 8
+          }
+        ]
+      }
+    },
+    "artPrompt": "larger-than-life New Orleans jazz king in a gold crown and purple cape, holding a gleaming cornet like a scepter, Storyville neon, boss portrait"
+  },
+  "jitterbug": {
+    "name": "Jitterbug",
+    "hp": [
+      28,
+      32
+    ],
+    "icon": "💃",
+    "pattern": "random",
+    "moves": {
+      "spin": {
+        "name": "Spin",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 7
+          }
+        ]
+      },
+      "kick": {
+        "name": "Lindy Kick",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 4
+          },
+          {
+            "type": "apply",
+            "status": "shaky",
+            "value": 1,
+            "target": "player"
+          }
+        ]
+      },
+      "toss": {
+        "name": "Air Step",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "block",
+            "value": 6,
+            "target": "allies"
+          }
+        ]
+      }
+    },
+    "artPrompt": "energetic 1930s jitterbug dancer mid-swingout, polka dot dress, ballroom"
+  },
+  "jitterbug_b": {
+    "name": "Jitterbug Partner",
+    "hp": [
+      28,
+      32
+    ],
+    "icon": "🕺",
+    "pattern": "random",
+    "moves": {
+      "spin": {
+        "name": "Spin",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 7
+          }
+        ]
+      },
+      "kick": {
+        "name": "Lindy Kick",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 4
+          },
+          {
+            "type": "apply",
+            "status": "shaky",
+            "value": 1,
+            "target": "player"
+          }
+        ]
+      },
+      "toss": {
+        "name": "Air Step",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "block",
+            "value": 6,
+            "target": "allies"
+          }
+        ]
+      }
+    },
+    "artPrompt": "dapper 1930s lindy hopper in suspenders and two-tone shoes, ballroom"
+  },
+  "stuffy_critic": {
+    "name": "Stuffy Critic",
+    "hp": [
+      58,
+      62
+    ],
+    "icon": "🧐",
+    "pattern": "random",
+    "moves": {
+      "review": {
+        "name": "Scathing Review",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 6
+          },
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 2,
+            "target": "player"
+          }
+        ]
+      },
+      "yawn": {
+        "name": "Yawn",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "block",
+            "value": 12
+          }
+        ]
+      },
+      "pan": {
+        "name": "Pan It",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 14
+          }
+        ]
+      }
+    },
+    "artPrompt": "stuffy newspaper music critic with monocle and notepad, unimpressed, art deco"
+  },
+  "ballroom_bouncer": {
+    "name": "Ballroom Bouncer",
+    "hp": [
+      72,
+      78
+    ],
+    "icon": "🦍",
+    "pattern": "cycle",
+    "cycle": [
+      "arms",
+      "shove",
+      "shove"
+    ],
+    "moves": {
+      "arms": {
+        "name": "Arms Crossed",
+        "effects": [
+          {
+            "type": "block",
+            "value": 14
+          },
+          {
+            "type": "apply",
+            "status": "steady",
+            "value": 3,
+            "target": "self"
+          }
+        ]
+      },
+      "shove": {
+        "name": "Shove",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 13
+          }
+        ]
+      }
+    },
+    "artPrompt": "huge ballroom bouncer in a tuxedo with arms crossed, velvet rope, art deco ballroom"
+  },
+  "radio_static": {
+    "name": "Radio Static",
+    "hp": [
+      42,
+      46
+    ],
+    "icon": "📻",
+    "pattern": "cycle",
+    "cycle": [
+      "interfere",
+      "crackle",
+      "crackle"
+    ],
+    "moves": {
+      "interfere": {
+        "name": "Interference",
+        "effects": [
+          {
+            "type": "addCard",
+            "card": "sour_note",
+            "to": "discard",
+            "count": 2
+          },
+          {
+            "type": "block",
+            "value": 6
+          }
+        ]
+      },
+      "crackle": {
+        "name": "Crackle",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 10
+          }
+        ]
+      }
+    },
+    "artPrompt": "living 1930s cathedral radio crackling with angry static lightning, cartoonish"
+  },
+  "rival_sideman": {
+    "name": "Rival Sideman",
+    "hp": [
+      52,
+      56
+    ],
+    "icon": "🎻",
+    "pattern": "random",
+    "moves": {
+      "licks": {
+        "name": "Trade Licks",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 5,
+            "times": 2
+          }
+        ]
+      },
+      "upstage": {
+        "name": "Upstage",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "self"
+          },
+          {
+            "type": "block",
+            "value": 8
+          }
+        ]
+      }
+    },
+    "artPrompt": "smug big band sideman in a matching band jacket standing up for a solo"
+  },
+  "drum_champ": {
+    "name": "Drum Battle Champ",
+    "hp": [
+      108,
+      114
+    ],
+    "icon": "🥁",
+    "pattern": "cycle",
+    "cycle": [
+      "roll",
+      "paradiddle",
+      "crash"
+    ],
+    "moves": {
+      "roll": {
+        "name": "Tom Roll",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "self"
+          },
+          {
+            "type": "block",
+            "value": 10
+          }
+        ]
+      },
+      "paradiddle": {
+        "name": "Paradiddle",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 4,
+            "times": 4
+          }
+        ]
+      },
+      "crash": {
+        "name": "Crash Cymbal",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 18
+          },
+          {
+            "type": "apply",
+            "status": "offbeat",
+            "value": 1,
+            "target": "player"
+          }
+        ]
+      }
+    },
+    "artPrompt": "flamboyant swing era drummer behind a giant drum kit, sticks a blur, spotlight"
+  },
+  "the_crooner": {
+    "name": "The Crooner",
+    "hp": [
+      95,
+      100
+    ],
+    "icon": "🎙️",
+    "pattern": "cycle",
+    "cycle": [
+      "swoon",
+      "belt",
+      "ballad"
+    ],
+    "moves": {
+      "swoon": {
+        "name": "Make 'Em Swoon",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "apply",
+            "status": "shaky",
+            "value": 2,
+            "target": "player"
+          }
+        ]
+      },
+      "belt": {
+        "name": "Belt It Out",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 22
+          }
+        ]
+      },
+      "ballad": {
+        "name": "Ballad",
+        "effects": [
+          {
+            "type": "heal",
+            "value": 10
+          },
+          {
+            "type": "block",
+            "value": 10
+          }
+        ]
+      }
+    },
+    "artPrompt": "velvet-voiced crooner at a vintage ribbon microphone, slicked hair, adoring spotlight"
+  },
+  "sax_section": {
+    "name": "Sax Section",
+    "hp": [
+      26,
+      30
+    ],
+    "icon": "🎷",
+    "minion": true,
+    "pattern": "cycle",
+    "cycle": [
+      "blow",
+      "soli"
+    ],
+    "moves": {
+      "blow": {
+        "name": "Section Blow",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 7
+          }
+        ]
+      },
+      "soli": {
+        "name": "Sax Soli",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 3,
+            "times": 3
+          }
+        ]
+      }
+    },
+    "artPrompt": "row of five big band saxophonists behind matching music stands"
+  },
+  "brass_section": {
+    "name": "Brass Section",
+    "hp": [
+      26,
+      30
+    ],
+    "icon": "🎺",
+    "minion": true,
+    "pattern": "cycle",
+    "cycle": [
+      "hit",
+      "wall"
+    ],
+    "moves": {
+      "hit": {
+        "name": "Brass Hit",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 9
+          }
+        ]
+      },
+      "wall": {
+        "name": "Wall of Brass",
+        "effects": [
+          {
+            "type": "block",
+            "value": 6,
+            "target": "allies"
+          }
+        ]
+      }
+    },
+    "artPrompt": "row of big band trumpets and trombones raised high"
+  },
+  "the_bandleader": {
+    "name": "The Bandleader",
+    "hp": 200,
+    "icon": "🪄",
+    "boss": true,
+    "pattern": "cycle",
+    "opening": "count_off",
+    "cycle": [
+      "downbeat",
+      "key_change",
+      "shout",
+      "count_off"
+    ],
+    "moves": {
+      "count_off": {
+        "name": "Count Off",
+        "requires": "summonRoom",
+        "effects": [
+          {
+            "type": "summon",
+            "enemies": [
+              "sax_section",
+              "brass_section"
+            ]
+          }
+        ]
+      },
+      "downbeat": {
+        "name": "Downbeat",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 11
+          },
+          {
+            "type": "block",
+            "value": 8
+          }
+        ]
+      },
+      "key_change": {
+        "name": "Key Change",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "allies"
+          }
+        ]
+      },
+      "shout": {
+        "name": "Shout Chorus",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 6,
+            "times": 3
+          }
+        ]
+      }
+    },
+    "artPrompt": "imposing big band leader in white tuxedo raising a baton, full orchestra behind on tiered bandstand, art deco ballroom, boss portrait"
+  },
+  "moldy_fig": {
+    "name": "Moldy Fig",
+    "hp": [
+      68,
+      74
+    ],
+    "icon": "👴",
+    "pattern": "random",
+    "moves": {
+      "not_jazz": {
+        "name": "That's Not Jazz!",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 10
+          },
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 2,
+            "target": "player"
+          }
+        ]
+      },
+      "back_day": {
+        "name": "Back in My Day",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "block",
+            "value": 14
+          },
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "self"
+          }
+        ]
+      },
+      "grumble": {
+        "name": "Grumble",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 16
+          }
+        ]
+      }
+    },
+    "artPrompt": "grumpy old-school traditional jazz fan covering his ears at a bebop club, 1940s"
+  },
+  "club_owner": {
+    "name": "Club Owner",
+    "hp": [
+      74,
+      80
+    ],
+    "icon": "💼",
+    "pattern": "cycle",
+    "cycle": [
+      "dock",
+      "lock",
+      "last_call"
+    ],
+    "moves": {
+      "dock": {
+        "name": "Dock Your Pay",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 9
+          },
+          {
+            "type": "steal",
+            "value": 12
+          }
+        ]
+      },
+      "lock": {
+        "name": "Lock the Doors",
+        "effects": [
+          {
+            "type": "block",
+            "value": 16
+          }
+        ]
+      },
+      "last_call": {
+        "name": "Last Call",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 19
+          }
+        ]
+      }
+    },
+    "artPrompt": "shady 52nd Street nightclub owner in pinstripes counting cash, cigar smoke"
+  },
+  "insomniac": {
+    "name": "Insomniac",
+    "hp": [
+      62,
+      66
+    ],
+    "icon": "🥱",
+    "pattern": "random",
+    "moves": {
+      "hum": {
+        "name": "Hum Off-Key",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "earworm",
+            "value": 4,
+            "target": "player"
+          }
+        ]
+      },
+      "toss": {
+        "name": "Toss and Turn",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 12
+          }
+        ]
+      },
+      "coffee": {
+        "name": "Fifth Coffee",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 3,
+            "target": "self"
+          }
+        ]
+      }
+    },
+    "artPrompt": "bleary-eyed 4am jazz club regular clutching coffee, dark circles, neon"
+  },
+  "hep_cat": {
+    "name": "Hep Cat",
+    "hp": [
+      58,
+      62
+    ],
+    "icon": "🐈‍⬛",
+    "pattern": "random",
+    "statuses": {
+      "sass": 3
+    },
+    "moves": {
+      "jive": {
+        "name": "Jive Talk",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 8
+          },
+          {
+            "type": "apply",
+            "status": "offbeat",
+            "value": 1,
+            "target": "player"
+          }
+        ]
+      },
+      "swipe": {
+        "name": "Swipe",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 12
+          }
+        ]
+      }
+    },
+    "artPrompt": "anthropomorphic hep cat in a beret and goatee snapping fingers, 1940s nightclub"
+  },
+  "jam_shark": {
+    "name": "Minton's Jam Shark",
+    "hp": [
+      138,
+      144
+    ],
+    "icon": "🦈",
+    "pattern": "cycle",
+    "opening": "size_up",
+    "cycle": [
+      "burn",
+      "cut_off",
+      "burn"
+    ],
+    "moves": {
+      "size_up": {
+        "name": "Size You Up",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "poise",
+            "value": 2,
+            "target": "self"
+          },
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "self"
+          }
+        ]
+      },
+      "burn": {
+        "name": "Burn the Changes",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 6,
+            "times": 3
+          }
+        ]
+      },
+      "cut_off": {
+        "name": "Cut You Off",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 18
+          },
+          {
+            "type": "addCard",
+            "card": "stage_fright",
+            "to": "draw",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "artPrompt": "predatory after-hours jam session shark-like musician with gleaming saxophone, Harlem club 1940s"
+  },
+  "gatekeeper": {
+    "name": "The Gatekeeper",
+    "hp": [
+      148,
+      154
+    ],
+    "icon": "🚪",
+    "pattern": "cycle",
+    "cycle": [
+      "eye",
+      "slam",
+      "check"
+    ],
+    "statuses": {
+      "steady": 6
+    },
+    "moves": {
+      "eye": {
+        "name": "Give You the Eye",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "shaky",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 1,
+            "target": "player"
+          }
+        ]
+      },
+      "slam": {
+        "name": "Slam the Door",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 24
+          }
+        ]
+      },
+      "check": {
+        "name": "Check the List",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 10
+          },
+          {
+            "type": "block",
+            "value": 10
+          }
+        ]
+      }
+    },
+    "artPrompt": "enormous doorman blocking a basement club entrance on 52nd Street, neon sign, night"
+  },
+  "speed_demon": {
+    "name": "The Speed Demon",
+    "hp": 290,
+    "icon": "😈",
+    "boss": true,
+    "pattern": "cycle",
+    "cycle": [
+      "flurry",
+      "double",
+      "run",
+      "haze"
+    ],
+    "statuses": {
+      "breakneck": 6
+    },
+    "moves": {
+      "flurry": {
+        "name": "Flurry of Notes",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 4,
+            "times": 5
+          }
+        ]
+      },
+      "double": {
+        "name": "Double Time",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 3,
+            "target": "self"
+          },
+          {
+            "type": "block",
+            "value": 15
+          }
+        ]
+      },
+      "run": {
+        "name": "Cutting Run",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 24
+          },
+          {
+            "type": "apply",
+            "status": "offbeat",
+            "value": 2,
+            "target": "player"
+          }
+        ]
+      },
+      "haze": {
+        "name": "Chromatic Haze",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "addCard",
+            "card": "clam",
+            "to": "draw",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "artPrompt": "blurred demonic bebop virtuoso playing alto sax at impossible speed, notes streaming like fire, smoky 1940s club, boss portrait"
+  },
+  "record_exec": {
+    "name": "Record Exec",
+    "hp": [
+      80,
+      86
+    ],
+    "icon": "🤵",
+    "pattern": "cycle",
+    "cycle": [
+      "lowball",
+      "royalty",
+      "lawyer"
+    ],
+    "moves": {
+      "lowball": {
+        "name": "Lowball Contract",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "shaky",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 1,
+            "target": "player"
+          },
+          {
+            "type": "damage",
+            "value": 6
+          }
+        ]
+      },
+      "royalty": {
+        "name": "Royalty Cut",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 14
+          },
+          {
+            "type": "steal",
+            "value": 15
+          }
+        ]
+      },
+      "lawyer": {
+        "name": "Lawyer Up",
+        "effects": [
+          {
+            "type": "block",
+            "value": 20
+          }
+        ]
+      }
+    },
+    "artPrompt": "slick 1950s record executive behind a desk with a contract and fountain pen"
+  },
+  "hard_drummer": {
+    "name": "Hard-Swinging Drummer",
+    "hp": [
+      84,
+      90
+    ],
+    "icon": "🪘",
+    "pattern": "random",
+    "moves": {
+      "bomb": {
+        "name": "Drop a Bomb",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 20
+          }
+        ]
+      },
+      "ride": {
+        "name": "Ride Pattern",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 5,
+            "times": 3
+          }
+        ]
+      },
+      "press": {
+        "name": "Press Roll",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 3,
+            "target": "self"
+          }
+        ]
+      }
+    },
+    "artPrompt": "intense hard bop drummer sweating over a ride cymbal, bold 1950s graphic style"
+  },
+  "church_organist": {
+    "name": "Church Organist",
+    "hp": [
+      76,
+      82
+    ],
+    "icon": "⛪",
+    "pattern": "cycle",
+    "cycle": [
+      "hymn",
+      "swell",
+      "pedal"
+    ],
+    "moves": {
+      "hymn": {
+        "name": "Hymn",
+        "effects": [
+          {
+            "type": "heal",
+            "value": 12,
+            "target": "allies"
+          },
+          {
+            "type": "block",
+            "value": 8
+          }
+        ]
+      },
+      "swell": {
+        "name": "Swell Pedal",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 15
+          }
+        ]
+      },
+      "pedal": {
+        "name": "Pedal Tones",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 6,
+            "times": 2
+          },
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 1,
+            "target": "allies"
+          }
+        ]
+      }
+    },
+    "artPrompt": "soulful gospel organist at a Hammond organ in a small church, stained glass"
+  },
+  "choir_singer": {
+    "name": "Choir Singer",
+    "hp": [
+      40,
+      44
+    ],
+    "icon": "🎶",
+    "pattern": "random",
+    "moves": {
+      "amen": {
+        "name": "Amen!",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 9
+          }
+        ]
+      },
+      "clap": {
+        "name": "Handclaps",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 1,
+            "target": "allies"
+          }
+        ]
+      }
+    },
+    "artPrompt": "gospel choir singer in robes clapping and singing joyfully"
+  },
+  "funk_bassist": {
+    "name": "Funk Bassist",
+    "hp": [
+      92,
+      98
+    ],
+    "icon": "🎸",
+    "pattern": "cycle",
+    "cycle": [
+      "slap",
+      "pop",
+      "groove"
+    ],
+    "statuses": {
+      "steady": 4
+    },
+    "moves": {
+      "slap": {
+        "name": "Slap",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 16
+          }
+        ]
+      },
+      "pop": {
+        "name": "Pop",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 8,
+            "times": 2
+          }
+        ]
+      },
+      "groove": {
+        "name": "Deep Pocket",
+        "effects": [
+          {
+            "type": "block",
+            "value": 12
+          },
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "self"
+          }
+        ]
+      }
+    },
+    "artPrompt": "cool soul jazz bassist with an upright bass and dark sunglasses, 1950s bold graphic style"
+  },
+  "tenor_titan": {
+    "name": "Tenor Titan",
+    "hp": [
+      178,
+      186
+    ],
+    "icon": "🗿",
+    "pattern": "cycle",
+    "cycle": [
+      "breath",
+      "honk",
+      "squall"
+    ],
+    "moves": {
+      "breath": {
+        "name": "Deep Breath",
+        "effects": [
+          {
+            "type": "block",
+            "value": 20
+          },
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 3,
+            "target": "self"
+          }
+        ]
+      },
+      "honk": {
+        "name": "Titanic Honk",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 26
+          }
+        ]
+      },
+      "squall": {
+        "name": "Squall",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 6,
+            "times": 4
+          }
+        ]
+      }
+    },
+    "artPrompt": "colossal tenor saxophone titan with a massive sound wave, monumental, bold 1950s graphic style"
+  },
+  "the_producer": {
+    "name": "The Producer",
+    "hp": [
+      118,
+      124
+    ],
+    "icon": "🎚️",
+    "pattern": "cycle",
+    "cycle": [
+      "from_top",
+      "take_two",
+      "overdub"
+    ],
+    "moves": {
+      "from_top": {
+        "name": "From the Top",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "damage",
+            "value": 8
+          }
+        ]
+      },
+      "take_two": {
+        "name": "Take Two",
+        "effects": [
+          {
+            "type": "heal",
+            "value": 18,
+            "target": "allies"
+          }
+        ]
+      },
+      "overdub": {
+        "name": "Overdub",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "allies"
+          },
+          {
+            "type": "block",
+            "value": 12
+          }
+        ]
+      }
+    },
+    "artPrompt": "record producer in a studio control booth with headphones and mixing console"
+  },
+  "session_player": {
+    "name": "Session Player",
+    "hp": [
+      44,
+      48
+    ],
+    "icon": "🎧",
+    "pattern": "random",
+    "moves": {
+      "track": {
+        "name": "Lay Down a Track",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 12
+          }
+        ]
+      },
+      "double": {
+        "name": "Double-Track",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 5,
+            "times": 2
+          }
+        ]
+      }
+    },
+    "artPrompt": "professional studio session musician with headphones and a guitar"
+  },
+  "the_messenger": {
+    "name": "The Messenger",
+    "hp": 340,
+    "icon": "📨",
+    "boss": true,
+    "pattern": "cycle",
+    "opening": "crescendo",
+    "cycle": [
+      "bomb",
+      "shuffle",
+      "sermon"
+    ],
+    "moves": {
+      "crescendo": {
+        "name": "Press Roll Crescendo",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "crescendo",
+            "value": 2,
+            "target": "self"
+          },
+          {
+            "type": "block",
+            "value": 20
+          }
+        ]
+      },
+      "bomb": {
+        "name": "The Bomb",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 26
+          }
+        ]
+      },
+      "shuffle": {
+        "name": "Hard Shuffle",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 7,
+            "times": 4
+          }
+        ]
+      },
+      "sermon": {
+        "name": "Drum Sermon",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "offbeat",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "block",
+            "value": 15
+          }
+        ]
+      }
+    },
+    "artPrompt": "thunderous hard bop drummer preacher figure behind a drum kit, delivering a fiery sermon of rhythm, bold blue and orange 1950s graphic style, boss portrait"
+  },
+  "beat_poet": {
+    "name": "Beat Poet",
+    "hp": [
+      94,
+      100
+    ],
+    "icon": "📝",
+    "pattern": "cycle",
+    "cycle": [
+      "snap",
+      "recite",
+      "free_verse"
+    ],
+    "moves": {
+      "snap": {
+        "name": "Snap Fingers",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 9,
+            "times": 2
+          }
+        ]
+      },
+      "recite": {
+        "name": "Recite",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "shaky",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 2,
+            "target": "player"
+          }
+        ]
+      },
+      "free_verse": {
+        "name": "Free Verse",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 14
+          },
+          {
+            "type": "addCard",
+            "card": "stage_fright",
+            "to": "draw",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "artPrompt": "beatnik poet in a black turtleneck and beret reading on a coffeehouse stool, bongos"
+  },
+  "hipster_shades": {
+    "name": "Hipster in Shades",
+    "hp": [
+      96,
+      102
+    ],
+    "icon": "🕶️",
+    "pattern": "random",
+    "statuses": {
+      "aloof": 2
+    },
+    "moves": {
+      "unimpressed": {
+        "name": "Unimpressed",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "block",
+            "value": 18
+          }
+        ]
+      },
+      "sneer": {
+        "name": "Sneer",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 19
+          }
+        ]
+      }
+    },
+    "artPrompt": "ultra-cool 1950s hipster in dark sunglasses leaning against a wall, deadpan, pastel west coast palette"
+  },
+  "coast_critic": {
+    "name": "West Coast Critic",
+    "hp": [
+      106,
+      112
+    ],
+    "icon": "🖋️",
+    "pattern": "cycle",
+    "cycle": [
+      "too_cold",
+      "cerebral",
+      "applause"
+    ],
+    "moves": {
+      "too_cold": {
+        "name": "Too Cold",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 3,
+            "target": "player"
+          },
+          {
+            "type": "damage",
+            "value": 8
+          }
+        ]
+      },
+      "cerebral": {
+        "name": "Cerebral Takedown",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 24
+          }
+        ]
+      },
+      "applause": {
+        "name": "Polite Applause",
+        "effects": [
+          {
+            "type": "block",
+            "value": 15
+          },
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 3,
+            "target": "self"
+          }
+        ]
+      }
+    },
+    "artPrompt": "bespectacled intellectual jazz critic with a pipe and typewriter, pastel west coast palette"
+  },
+  "sea_fog": {
+    "name": "Sea Fog",
+    "hp": [
+      88,
+      94
+    ],
+    "icon": "🌫️",
+    "pattern": "cycle",
+    "cycle": [
+      "roll_in",
+      "chill",
+      "chill"
+    ],
+    "moves": {
+      "roll_in": {
+        "name": "Roll In",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "shaky",
+            "value": 3,
+            "target": "player"
+          },
+          {
+            "type": "block",
+            "value": 12
+          }
+        ]
+      },
+      "chill": {
+        "name": "Chill",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 16
+          }
+        ]
+      }
+    },
+    "artPrompt": "living bank of pacific sea fog with glowing eyes rolling over a beach pier at dusk"
+  },
+  "modal_sphinx": {
+    "name": "The Modal Sphinx",
+    "hp": [
+      226,
+      234
+    ],
+    "icon": "🦁",
+    "pattern": "cycle",
+    "cycle": [
+      "riddle",
+      "drone",
+      "gaze"
+    ],
+    "statuses": {
+      "poise": 3
+    },
+    "moves": {
+      "riddle": {
+        "name": "Riddle of Modes",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "apply",
+            "status": "offbeat",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "apply",
+            "status": "shaky",
+            "value": 2,
+            "target": "player"
+          }
+        ]
+      },
+      "drone": {
+        "name": "Endless Drone",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 13,
+            "times": 2
+          }
+        ]
+      },
+      "gaze": {
+        "name": "Dorian Gaze",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 32
+          }
+        ]
+      }
+    },
+    "artPrompt": "mystical sphinx made of sheet music and smoke, half-closed eyes, cool blue desert night"
+  },
+  "cool_drummer": {
+    "name": "Brushes Drummer",
+    "hp": [
+      68,
+      74
+    ],
+    "icon": "🖌️",
+    "pattern": "random",
+    "moves": {
+      "brush": {
+        "name": "Brush Sweep",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 11
+          }
+        ]
+      },
+      "lay_out": {
+        "name": "Lay Out",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "block",
+            "value": 10,
+            "target": "allies"
+          }
+        ]
+      }
+    },
+    "artPrompt": "relaxed cool jazz drummer playing with brushes, pastel palette"
+  },
+  "cool_bassist": {
+    "name": "Cool Bassist",
+    "hp": [
+      68,
+      74
+    ],
+    "icon": "🎻",
+    "pattern": "random",
+    "moves": {
+      "walk": {
+        "name": "Walk",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 9
+          },
+          {
+            "type": "block",
+            "value": 5
+          }
+        ]
+      },
+      "pedal": {
+        "name": "Pedal Point",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "shaky",
+            "value": 2,
+            "target": "player"
+          }
+        ]
+      }
+    },
+    "artPrompt": "laid-back west coast upright bassist, eyes closed, pastel palette"
+  },
+  "cool_pianist": {
+    "name": "Cool Pianist",
+    "hp": [
+      68,
+      74
+    ],
+    "icon": "🎹",
+    "pattern": "random",
+    "moves": {
+      "voicing": {
+        "name": "Open Voicing",
+        "weight": 2,
+        "effects": [
+          {
+            "type": "damage",
+            "value": 7
+          },
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 1,
+            "target": "player"
+          }
+        ]
+      },
+      "counter": {
+        "name": "Counterpoint",
+        "weight": 1,
+        "effects": [
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "allies"
+          }
+        ]
+      }
+    },
+    "artPrompt": "cerebral cool jazz pianist in horn-rimmed glasses, pastel palette"
+  },
+  "blue_ghost": {
+    "name": "The Blue Ghost",
+    "hp": 420,
+    "icon": "👻",
+    "boss": true,
+    "pattern": "cycle",
+    "cycle": [
+      "ghost_notes",
+      "fade_away",
+      "kind_blue",
+      "birth_cool",
+      "fade_away"
+    ],
+    "moves": {
+      "ghost_notes": {
+        "name": "Ghost Notes",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 7,
+            "times": 4
+          }
+        ]
+      },
+      "fade_away": {
+        "name": "Fade Away",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "veil",
+            "value": 1,
+            "target": "self"
+          },
+          {
+            "type": "apply",
+            "status": "swing",
+            "value": 2,
+            "target": "self"
+          }
+        ]
+      },
+      "kind_blue": {
+        "name": "Shade of Blue",
+        "effects": [
+          {
+            "type": "apply",
+            "status": "flat",
+            "value": 3,
+            "target": "player"
+          },
+          {
+            "type": "apply",
+            "status": "offbeat",
+            "value": 2,
+            "target": "player"
+          },
+          {
+            "type": "addCard",
+            "card": "stage_fright",
+            "to": "draw",
+            "count": 2
+          }
+        ]
+      },
+      "birth_cool": {
+        "name": "The Coolest Note",
+        "effects": [
+          {
+            "type": "damage",
+            "value": 40
+          }
+        ]
+      }
+    },
+    "artPrompt": "translucent spectral jazz trumpeter wreathed in cool blue smoke, playing a muted horn, back half-turned to the audience, haunting, boss portrait"
+  }
+}
