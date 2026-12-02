@@ -12,7 +12,7 @@ The game loads its JSON with `fetch()`, so it has to be served over HTTP rather 
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000. Runs autosave each time you return to the map, so **Continue** picks up where you left off.
+Then open http://localhost:8000, or play the live build at https://desafinadude.github.io/swing/. On a phone, use **Add to Home Screen** (Safari) or **Install app** (Chrome) to install it like an app; it then runs full-screen and plays offline. Runs autosave each time you return to the map, so **Continue** picks up where you left off.
 
 ## How it plays
 
@@ -43,6 +43,8 @@ js/rng.js           seeded RNG
 data/*.json         ALL content: cards, enemies, relics, drinks, events, eras, characters, statuses
 tools/sim.mjs       headless simulator: plays full runs with a bot (crash testing + balance)
 tools/art.mjs       art pipeline helper (see below)
+tools/make_icons.cjs renders the app icons from the trumpet collage (needs Playwright)
+manifest.webmanifest, sw.js   installable app + offline cache (network-first, so deploys show up right away)
 ```
 
 ## Content is data

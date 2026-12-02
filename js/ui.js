@@ -322,39 +322,47 @@ function showMap() {
   const isReach = (r, c) => reach.some(p => !p.boss && p.row === r && p.col === c);
   const bossReach = reach.some(p => p.boss);
   const visited = (r, c) => run.path.some(p => !p.boss && p.row === r && p.col === c);
-  const ROW_H = 92, PAD = 70;
-  const H = (R.ROWS + 1) * ROW_H + PAD * 2;
-  const xPct = c => 8 + c * (84 / (R.COLS - 1));
-  const yPx = r => H - PAD - r * ROW_H;
-  const bossY = PAD - 10;
+  const phone = window.innerWidth < 600;
+  const ROW_H = phone ? 84 : 96, PAD = phone ? 84 : 96;
+  const H = R.ROWS * ROW_H + PAD * 2;
+  const bossY = PAD - 30;
+  // deterministic wobble so the map feels hand-made rather than a grid
+  const wob = (r, c, k) => { const x = Math.sin((r * 12.9898 + c * 78.233 + (run.seed % 997) + k) * 43758.5453); return x - Math.floor(x) - 0.5; };
+  const span = phone ? 82 : 84, left = (100 - span) / 2;
+  const posOf = (r, c) => ({ x: left + c * (span / (R.COLS - 1)) + wob(r, c, 1) * (span / (R.COLS - 1)) * 0.32, y: H - PAD - r * ROW_H + wob(r, c, 2) * ROW_H * 0.3 });
+  const past = (r, c) => run.pos && !run.pos.boss && r <= run.pos.row && !visited(r, c);
   const era = D.eras[run.era];
   const bossDef = D.enemies[era.boss[0]];
   let lines = '';
   run.map.nodes.forEach((row, r) => row.forEach(n => {
     if (!n) return;
-    const targets = r === R.ROWS - 1 ? [{ x: 50, y: bossY }] : n.next.map(c => ({ x: xPct(c), y: yPx(r + 1) }));
+    const a = posOf(r, n.col);
+    const targets = r === R.ROWS - 1 ? [{ x: 50, y: bossY, walked: run.path.some(p => p.boss), c: null }] : n.next.map(c => ({ ...posOf(r + 1, c), walked: run.path.some(p => p.row === r + 1 && p.col === c), c }));
     targets.forEach(t => {
-      const walked = visited(r, n.col) && (r === R.ROWS - 1 ? run.path.some(p => p.boss) : run.path.some(p => p.row === r + 1 && p.col === Math.round((t.x - 8) / (84 / (R.COLS - 1)))));
-      lines += `<line x1="${xPct(n.col)}%" y1="${yPx(r)}" x2="${t.x}%" y2="${t.y}" class="${walked ? 'walked' : ''}"/>`;
+      const walked = visited(r, n.col) && t.walked;
+      const dead = past(r, n.col) || (t.c !== null && past(r + 1, t.c));
+      lines += `<line x1="${a.x}%" y1="${a.y}" x2="${t.x}%" y2="${t.y}" class="${walked ? 'walked' : dead ? 'dead' : ''}"/>`;
     });
   }));
   let nodes = '';
   run.map.nodes.forEach((row, r) => row.forEach(n => {
     if (!n) return;
     const info = NODE_INFO[n.type];
-    const cls = [isReach(r, n.col) ? 'reach' : '', visited(r, n.col) ? 'visited' : '', run.pos && !run.pos.boss && run.pos.row === r && run.pos.col === n.col ? 'current' : ''].join(' ');
-    nodes += `<button class="map-node t-${n.type} ${cls}" style="left:${xPct(n.col)}%;top:${yPx(r)}px" data-row="${r}" data-col="${n.col}" ${tip(`<b>${info.label}</b><br>${info.desc}`)}>${info.icon}</button>`;
+    const a = posOf(r, n.col);
+    const reachable = isReach(r, n.col);
+    const cls = [reachable ? 'reach' : '', visited(r, n.col) ? 'visited' : '', past(r, n.col) ? 'past' : '', run.pos && !run.pos.boss && run.pos.row === r && run.pos.col === n.col ? 'current' : ''].join(' ');
+    nodes += `<button class="map-node t-${n.type} ${cls}" style="left:${a.x}%;top:${a.y}px" data-row="${r}" data-col="${n.col}" ${tip(`<b>${info.label}</b><br>${info.desc}`)}><span class="node-icon">${info.icon}</span>${reachable ? `<span class="node-label">${info.label}</span>` : ''}</button>`;
   }));
-  nodes += `<button class="map-node boss ${bossReach ? 'reach' : ''}" style="left:50%;top:${bossY}px" data-boss="1" ${tip(`<b>Headliner: ${esc(bossDef.name)}</b><br>Defeat them to move on to the next era.`)}>${art(bossDef)}</button>`;
+  nodes += `<button class="map-node boss ${bossReach ? 'reach' : ''}" style="left:50%;top:${bossY}px" data-boss="1" ${tip(`<b>Headliner: ${esc(bossDef.name)}</b><br>Defeat them to move on to the next era.`)}>${art(bossDef)}<span class="node-label">${esc(bossDef.name)}</span></button>`;
 
   app().innerHTML = `${topbar()}
     <div class="map-screen">
       <div class="map-head"><h2>${esc(era.name)}</h2><span class="muted">${esc(era.subtitle)} · Pick your next stop</span></div>
       <div class="map-scroll"><div class="map" style="height:${H}px">
-        <svg class="map-lines" width="100%" height="${H}">${lines}</svg>
+        <svg class="map-lines" width="100%" height="${H}" stroke-linecap="round">${lines}</svg>
         ${nodes}
       </div></div>
-      <div class="map-legend">${Object.entries(NODE_INFO).map(([, v]) => `<span>${v.icon} ${v.label}</span>`).join('')}</div>
+      <div class="map-legend">${Object.entries(NODE_INFO).map(([k, v]) => `<span><i class="leg t-${k}">${v.icon}</i>${v.label}</span>`).join('')}</div>
     </div>`;
   bindTopbar();
   app().querySelectorAll('.map-node.reach').forEach(b => b.addEventListener('click', () => {
@@ -363,7 +371,7 @@ function showMap() {
   }));
   const sc = app().querySelector('.map-scroll');
   const cur = app().querySelector('.map-node.reach');
-  if (sc && cur) sc.scrollTop = Math.max(0, cur.offsetTop - sc.clientHeight * 0.6);
+  if (sc && cur) sc.scrollTop = Math.max(0, cur.offsetTop - sc.clientHeight * 0.62);
 }
 
 function enterNode(pos) {

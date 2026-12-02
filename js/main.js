@@ -19,3 +19,8 @@ async function boot() {
   }
 }
 boot();
+
+// Installable app + offline play
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(err => console.warn('SW registration failed', err)));
+}
