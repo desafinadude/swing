@@ -108,3 +108,27 @@ Slice them in with:
 ```bash
 python3 tools/slice_sheets.py --bg title=title.webp --bg dixie=dixie.webp --bg swing=swing.webp
 ```
+
+---
+
+## Sheet 4: Remaining enemies (6 × 4 contact sheet)
+
+The other 23 enemies, plus the stranger from the Crossroads event in the last cell. Same format as Sheet 3, so the two sheets sit together in fights. Several of these appear in pairs or groups, so give partners clearly different looks.
+
+> A contact sheet of 24 separate character portraits arranged in a precise grid of 6 columns × 4 rows, every cell exactly square and the same size, separated by thin uniform black gutters, no outer border. Each cell is one character, head and shoulders or three-quarter figure, centred, filling most of the cell, on a plain flat background that alternates between deep blue and warm cream paper. All characters are fictional, not likenesses of any real person. Expressive and a little exaggerated, like characters in a storybook, each instantly recognisable at small size. Same style across all 24. Reading left to right, top to bottom:
+>
+> Row 1 (New Orleans): (1) a comically oversized bayou mosquito with a long needle nose, wings made of torn translucent paper. (2) a pompous parade grand marshal with a sash, plumed hat and a raised baton. (3) a cocky street brass-band cornet player in a white cap, mid-strut. (4) a Mardi Gras reveller in a sequined half-mask, dancing wildly, throwing beads. (5) a different Mardi Gras reveller in a giant feathered headdress, laughing. (6) a 1930s jitterbug dancer, a woman in a polka-dot dress, mid-spin.
+>
+> Row 2 (the swing era): (7) her dance partner, a dapper man in suspenders and two-tone shoes, mid-kick. (8) a living 1930s cathedral-style radio with an angry face in its speaker grille, crackling with paper-lightning static. (9) a smug big-band sideman in a matching band jacket, standing up to take a violin solo. (10) a big-band saxophone section: four or five saxophonists in a row behind identical music stands. (11) a big-band brass section: trumpets and trombones raised high in a row. (12) a bleary-eyed 4am club regular with dark circles, clutching a coffee cup.
+>
+> Row 3 (bebop and hard bop): (13) a hep cat: an anthropomorphic black cat in a beret and goatee, snapping its fingers. (14) an intense hard-bop drummer, sweating over a ride cymbal. (15) a soulful gospel organist at an organ, head thrown back, stained glass behind. (16) a joyful gospel choir singer in robes, clapping. (17) a cool funk bassist with an upright bass and dark sunglasses. (18) a studio session guitarist with big headphones, calm and professional.
+>
+> Row 4 (west coast cool, and the Crossroads): (19) a bespectacled intellectual jazz critic with a pipe and a typewriter. (20) a living bank of pale sea fog with two glowing eyes, rolling in. (21) a relaxed cool-jazz drummer playing with wire brushes, eyes half closed. (22) a laid-back upright bassist with eyes closed, swaying. (23) a cerebral pianist in horn-rimmed glasses, hands poised above the keys. (24) a tall, mysterious stranger in an immaculate black suit and hat, half his face in shadow, holding a guitar with no strings, under a pale moon.
+>
+> [STYLE BLOCK]
+
+Slice it in with:
+
+```bash
+python3 tools/slice_sheets.py --enemies2 enemy_sheet_2.webp
+```

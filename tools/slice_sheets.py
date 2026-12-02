@@ -106,12 +106,15 @@ def apply_map(m):
         for eid, name in m.get(kind, {}).items():
             if eid not in data:
                 sys.exit(f'art-map: unknown {kind} entry {eid}')
-            if exists(path_fn(name)):
-                data[eid]['art'] = path_fn(name)
+            rel = f'assets/{name}.webp' if '/' in name else path_fn(name)
+            if exists(rel):
+                data[eid]['art'] = rel
         save(kind, data)
 
     enemies = load('enemies')
-    for eid in m.get('enemySheet', {}).get('cells', []):
+    for eid in m.get('enemySheet', {}).get('cells', []) + m.get('enemySheet2', {}).get('cells', []):
+        if eid == 'crossroads_stranger':
+            continue  # used by an event, not an enemy
         if eid not in enemies:
             sys.exit(f'art-map: unknown enemy {eid}')
         if exists(f'assets/enemies/{eid}.webp'):
@@ -137,6 +140,7 @@ def main():
     ap.add_argument('--cards')
     ap.add_argument('--icons')
     ap.add_argument('--enemies')
+    ap.add_argument('--enemies2')
     ap.add_argument('--bg', action='append', default=[], help='era_id=path (era backgrounds), or title=path')
     ap.add_argument('--map-only', action='store_true')
     a = ap.parse_args()
@@ -153,6 +157,9 @@ def main():
         if a.enemies:
             cols, rows = m['enemySheet']['grid']
             slice_sheet(a.enemies, cols, rows, m['enemySheet']['cells'], os.path.join(ROOT, 'assets', 'enemies'), inset=2, size=(256, 256))
+        if a.enemies2:
+            cols, rows = m['enemySheet2']['grid']
+            slice_sheet(a.enemies2, cols, rows, m['enemySheet2']['cells'], os.path.join(ROOT, 'assets', 'enemies'), inset=2, size=(256, 256))
         for spec in a.bg:
             name, path = spec.split('=', 1)
             os.makedirs(os.path.join(ROOT, 'assets', 'eras'), exist_ok=True)

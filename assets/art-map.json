@@ -88,6 +88,38 @@
       "hipster_shades"
     ]
   },
+  "enemySheet2": {
+    "grid": [
+      6,
+      4
+    ],
+    "cells": [
+      "mosquito",
+      "parade_marshal",
+      "brass_rival",
+      "masked_reveler",
+      "masked_reveler_b",
+      "jitterbug",
+      "jitterbug_b",
+      "radio_static",
+      "rival_sideman",
+      "sax_section",
+      "brass_section",
+      "insomniac",
+      "hep_cat",
+      "hard_drummer",
+      "church_organist",
+      "choir_singer",
+      "funk_bassist",
+      "session_player",
+      "coast_critic",
+      "sea_fog",
+      "cool_drummer",
+      "cool_bassist",
+      "cool_pianist",
+      "crossroads_stranger"
+    ]
+  },
   "cards": {
     "trumpet": [
       "riff",
@@ -245,7 +277,7 @@
     "second_line": "parade",
     "gospel_church": "church",
     "after_hours": "street",
-    "crossroads": "street",
+    "crossroads": "enemies/crossroads_stranger",
     "radio_broadcast": "singer",
     "recording_date": "singer",
     "dance_marathon": "dancers",
