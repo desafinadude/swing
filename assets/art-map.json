@@ -287,11 +287,5 @@
     "mint_julep": "cocktail",
     "gin_fizz": "cocktail"
   },
-  "eras": {
-    "dixie": "dixie",
-    "swing": "swing",
-    "bebop": "bebop",
-    "hardbop": "hardbop",
-    "cool": "cool"
-  }
+  "eras": {}
 }

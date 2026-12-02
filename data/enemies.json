@@ -49,7 +49,8 @@
         ]
       }
     },
-    "artPrompt": "sloppy drunk heckler in a rumpled 1920s suit waving a bottle, cartoonish, warm speakeasy light"
+    "artPrompt": "sloppy drunk heckler in a rumpled 1920s suit waving a bottle, cartoonish, warm speakeasy light",
+    "art": "assets/enemies/drunk_heckler.webp"
   },
   "riverboat_gambler": {
     "name": "Riverboat Gambler",
@@ -85,7 +86,8 @@
         ]
       }
     },
-    "artPrompt": "slick riverboat gambler with a waxed moustache shuffling cards, paddle steamer at night"
+    "artPrompt": "slick riverboat gambler with a waxed moustache shuffling cards, paddle steamer at night",
+    "art": "assets/enemies/riverboat_gambler.webp"
   },
   "mosquito": {
     "name": "Bayou Mosquito",
@@ -254,7 +256,8 @@
         ]
       }
     },
-    "artPrompt": "alligator in a tiny bowler hat lurking in bayou water, moonlight, whimsical"
+    "artPrompt": "alligator in a tiny bowler hat lurking in bayou water, moonlight, whimsical",
+    "art": "assets/enemies/swamp_gator.webp"
   },
   "cutting_cornetist": {
     "name": "Cutting Cornetist",
@@ -304,7 +307,8 @@
         ]
       }
     },
-    "artPrompt": "towering legendary cornet player blowing a fiery solo, sweat flying, red spotlight, intimidating"
+    "artPrompt": "towering legendary cornet player blowing a fiery solo, sweat flying, red spotlight, intimidating",
+    "art": "assets/enemies/cutting_cornetist.webp"
   },
   "krewe_captain": {
     "name": "Krewe Captain",
@@ -361,7 +365,8 @@
         ]
       }
     },
-    "artPrompt": "Mardi Gras krewe captain on a float in a feathered mask and gold cape, purple green and gold"
+    "artPrompt": "Mardi Gras krewe captain on a float in a feathered mask and gold cape, purple green and gold",
+    "art": "assets/enemies/krewe_captain.webp"
   },
   "masked_reveler": {
     "name": "Masked Reveler",
@@ -510,7 +515,8 @@
         ]
       }
     },
-    "artPrompt": "larger-than-life New Orleans jazz king in a gold crown and purple cape, holding a gleaming cornet like a scepter, Storyville neon, boss portrait"
+    "artPrompt": "larger-than-life New Orleans jazz king in a gold crown and purple cape, holding a gleaming cornet like a scepter, Storyville neon, boss portrait",
+    "art": "assets/enemies/storyville_king.webp"
   },
   "jitterbug": {
     "name": "Jitterbug",
@@ -656,7 +662,8 @@
         ]
       }
     },
-    "artPrompt": "stuffy newspaper music critic with monocle and notepad, unimpressed, art deco"
+    "artPrompt": "stuffy newspaper music critic with monocle and notepad, unimpressed, art deco",
+    "art": "assets/enemies/stuffy_critic.webp"
   },
   "ballroom_bouncer": {
     "name": "Ballroom Bouncer",
@@ -697,7 +704,8 @@
         ]
       }
     },
-    "artPrompt": "huge ballroom bouncer in a tuxedo with arms crossed, velvet rope, art deco ballroom"
+    "artPrompt": "huge ballroom bouncer in a tuxedo with arms crossed, velvet rope, art deco ballroom",
+    "art": "assets/enemies/ballroom_bouncer.webp"
   },
   "radio_static": {
     "name": "Radio Static",
@@ -834,7 +842,8 @@
         ]
       }
     },
-    "artPrompt": "flamboyant swing era drummer behind a giant drum kit, sticks a blur, spotlight"
+    "artPrompt": "flamboyant swing era drummer behind a giant drum kit, sticks a blur, spotlight",
+    "art": "assets/enemies/drum_champ.webp"
   },
   "the_crooner": {
     "name": "The Crooner",
@@ -890,7 +899,8 @@
         ]
       }
     },
-    "artPrompt": "velvet-voiced crooner at a vintage ribbon microphone, slicked hair, adoring spotlight"
+    "artPrompt": "velvet-voiced crooner at a vintage ribbon microphone, slicked hair, adoring spotlight",
+    "art": "assets/enemies/the_crooner.webp"
   },
   "sax_section": {
     "name": "Sax Section",
@@ -1026,7 +1036,8 @@
         ]
       }
     },
-    "artPrompt": "imposing big band leader in white tuxedo raising a baton, full orchestra behind on tiered bandstand, art deco ballroom, boss portrait"
+    "artPrompt": "imposing big band leader in white tuxedo raising a baton, full orchestra behind on tiered bandstand, art deco ballroom, boss portrait",
+    "art": "assets/enemies/the_bandleader.webp"
   },
   "moldy_fig": {
     "name": "Moldy Fig",
@@ -1080,7 +1091,8 @@
         ]
       }
     },
-    "artPrompt": "grumpy old-school traditional jazz fan covering his ears at a bebop club, 1940s"
+    "artPrompt": "grumpy old-school traditional jazz fan covering his ears at a bebop club, 1940s",
+    "art": "assets/enemies/moldy_fig.webp"
   },
   "club_owner": {
     "name": "Club Owner",
@@ -1128,7 +1140,8 @@
         ]
       }
     },
-    "artPrompt": "shady 52nd Street nightclub owner in pinstripes counting cash, cigar smoke"
+    "artPrompt": "shady 52nd Street nightclub owner in pinstripes counting cash, cigar smoke",
+    "art": "assets/enemies/club_owner.webp"
   },
   "insomniac": {
     "name": "Insomniac",
@@ -1275,7 +1288,8 @@
         ]
       }
     },
-    "artPrompt": "predatory after-hours jam session shark-like musician with gleaming saxophone, Harlem club 1940s"
+    "artPrompt": "predatory after-hours jam session shark-like musician with gleaming saxophone, Harlem club 1940s",
+    "art": "assets/enemies/jam_shark.webp"
   },
   "gatekeeper": {
     "name": "The Gatekeeper",
@@ -1334,7 +1348,8 @@
         ]
       }
     },
-    "artPrompt": "enormous doorman blocking a basement club entrance on 52nd Street, neon sign, night"
+    "artPrompt": "enormous doorman blocking a basement club entrance on 52nd Street, neon sign, night",
+    "art": "assets/enemies/gatekeeper.webp"
   },
   "speed_demon": {
     "name": "The Speed Demon",
@@ -1410,7 +1425,8 @@
         ]
       }
     },
-    "artPrompt": "blurred demonic bebop virtuoso playing alto sax at impossible speed, notes streaming like fire, smoky 1940s club, boss portrait"
+    "artPrompt": "blurred demonic bebop virtuoso playing alto sax at impossible speed, notes streaming like fire, smoky 1940s club, boss portrait",
+    "art": "assets/enemies/speed_demon.webp"
   },
   "record_exec": {
     "name": "Record Exec",
@@ -1470,7 +1486,8 @@
         ]
       }
     },
-    "artPrompt": "slick 1950s record executive behind a desk with a contract and fountain pen"
+    "artPrompt": "slick 1950s record executive behind a desk with a contract and fountain pen",
+    "art": "assets/enemies/record_exec.webp"
   },
   "hard_drummer": {
     "name": "Hard-Swinging Drummer",
@@ -1710,7 +1727,8 @@
         ]
       }
     },
-    "artPrompt": "colossal tenor saxophone titan with a massive sound wave, monumental, bold 1950s graphic style"
+    "artPrompt": "colossal tenor saxophone titan with a massive sound wave, monumental, bold 1950s graphic style",
+    "art": "assets/enemies/tenor_titan.webp"
   },
   "the_producer": {
     "name": "The Producer",
@@ -1767,7 +1785,8 @@
         ]
       }
     },
-    "artPrompt": "record producer in a studio control booth with headphones and mixing console"
+    "artPrompt": "record producer in a studio control booth with headphones and mixing console",
+    "art": "assets/enemies/the_producer.webp"
   },
   "session_player": {
     "name": "Session Player",
@@ -1871,7 +1890,8 @@
         ]
       }
     },
-    "artPrompt": "thunderous hard bop drummer preacher figure behind a drum kit, delivering a fiery sermon of rhythm, bold blue and orange 1950s graphic style, boss portrait"
+    "artPrompt": "thunderous hard bop drummer preacher figure behind a drum kit, delivering a fiery sermon of rhythm, bold blue and orange 1950s graphic style, boss portrait",
+    "art": "assets/enemies/the_messenger.webp"
   },
   "beat_poet": {
     "name": "Beat Poet",
@@ -1930,7 +1950,8 @@
         ]
       }
     },
-    "artPrompt": "beatnik poet in a black turtleneck and beret reading on a coffeehouse stool, bongos"
+    "artPrompt": "beatnik poet in a black turtleneck and beret reading on a coffeehouse stool, bongos",
+    "art": "assets/enemies/beat_poet.webp"
   },
   "hipster_shades": {
     "name": "Hipster in Shades",
@@ -1965,7 +1986,8 @@
         ]
       }
     },
-    "artPrompt": "ultra-cool 1950s hipster in dark sunglasses leaning against a wall, deadpan, pastel west coast palette"
+    "artPrompt": "ultra-cool 1950s hipster in dark sunglasses leaning against a wall, deadpan, pastel west coast palette",
+    "art": "assets/enemies/hipster_shades.webp"
   },
   "coast_critic": {
     "name": "West Coast Critic",
@@ -2124,7 +2146,8 @@
         ]
       }
     },
-    "artPrompt": "mystical sphinx made of sheet music and smoke, half-closed eyes, cool blue desert night"
+    "artPrompt": "mystical sphinx made of sheet music and smoke, half-closed eyes, cool blue desert night",
+    "art": "assets/enemies/modal_sphinx.webp"
   },
   "cool_drummer": {
     "name": "Brushes Drummer",
@@ -2311,6 +2334,7 @@
         ]
       }
     },
-    "artPrompt": "translucent spectral jazz trumpeter wreathed in cool blue smoke, playing a muted horn, back half-turned to the audience, haunting, boss portrait"
+    "artPrompt": "translucent spectral jazz trumpeter wreathed in cool blue smoke, playing a muted horn, back half-turned to the audience, haunting, boss portrait",
+    "art": "assets/enemies/blue_ghost.webp"
   }
 }

@@ -183,7 +183,7 @@
     "boss": [
       "speed_demon"
     ],
-    "art": "assets/eras/bebop.webp",
+    "art": "",
     "artPrompt": "cramped smoky basement jazz club on 52nd Street at 3am, neon signs, purple and magenta haze, painterly"
   },
   {
@@ -246,7 +246,7 @@
     "boss": [
       "the_messenger"
     ],
-    "art": "assets/eras/hardbop.webp",
+    "art": "",
     "artPrompt": "late 1950s New York recording studio and city skyline, bold blue and orange geometric graphic style"
   },
   {
@@ -304,7 +304,7 @@
     "boss": [
       "blue_ghost"
     ],
-    "art": "assets/eras/cool.webp",
+    "art": "",
     "artPrompt": "1950s California beach pier at twilight, pastel teal and coral sky, sea fog, coffeehouse lights, cool and spacious, painterly"
   }
 ]
