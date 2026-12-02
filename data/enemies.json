@@ -121,7 +121,8 @@
         ]
       }
     },
-    "artPrompt": "comically oversized bayou mosquito, humid swamp night, fireflies"
+    "artPrompt": "comically oversized bayou mosquito, humid swamp night, fireflies",
+    "art": "assets/enemies/mosquito.webp"
   },
   "parade_marshal": {
     "name": "Parade Marshal",
@@ -178,7 +179,8 @@
         ]
       }
     },
-    "artPrompt": "pompous New Orleans parade grand marshal with sash and plumed hat, twirling a baton"
+    "artPrompt": "pompous New Orleans parade grand marshal with sash and plumed hat, twirling a baton",
+    "art": "assets/enemies/parade_marshal.webp"
   },
   "brass_rival": {
     "name": "Brass Band Rival",
@@ -216,7 +218,8 @@
         ]
       }
     },
-    "artPrompt": "cocky street brass band cornet player in a white cap, mid-strut, sunlit New Orleans street"
+    "artPrompt": "cocky street brass band cornet player in a white cap, mid-strut, sunlit New Orleans street",
+    "art": "assets/enemies/brass_rival.webp"
   },
   "swamp_gator": {
     "name": "Swamp Gator",
@@ -405,7 +408,8 @@
         ]
       }
     },
-    "artPrompt": "Mardi Gras reveler in a sequined mask dancing wildly"
+    "artPrompt": "Mardi Gras reveler in a sequined mask dancing wildly",
+    "art": "assets/enemies/masked_reveler.webp"
   },
   "masked_reveler_b": {
     "name": "Feathered Reveler",
@@ -444,7 +448,8 @@
         ]
       }
     },
-    "artPrompt": "Mardi Gras reveler in a giant feathered headdress"
+    "artPrompt": "Mardi Gras reveler in a giant feathered headdress",
+    "art": "assets/enemies/masked_reveler_b.webp"
   },
   "storyville_king": {
     "name": "The Storyville King",
@@ -565,7 +570,8 @@
         ]
       }
     },
-    "artPrompt": "energetic 1930s jitterbug dancer mid-swingout, polka dot dress, ballroom"
+    "artPrompt": "energetic 1930s jitterbug dancer mid-swingout, polka dot dress, ballroom",
+    "art": "assets/enemies/jitterbug.webp"
   },
   "jitterbug_b": {
     "name": "Jitterbug Partner",
@@ -614,7 +620,8 @@
         ]
       }
     },
-    "artPrompt": "dapper 1930s lindy hopper in suspenders and two-tone shoes, ballroom"
+    "artPrompt": "dapper 1930s lindy hopper in suspenders and two-tone shoes, ballroom",
+    "art": "assets/enemies/jitterbug_b.webp"
   },
   "stuffy_critic": {
     "name": "Stuffy Critic",
@@ -746,7 +753,8 @@
         ]
       }
     },
-    "artPrompt": "living 1930s cathedral radio crackling with angry static lightning, cartoonish"
+    "artPrompt": "living 1930s cathedral radio crackling with angry static lightning, cartoonish",
+    "art": "assets/enemies/radio_static.webp"
   },
   "rival_sideman": {
     "name": "Rival Sideman",
@@ -785,7 +793,8 @@
         ]
       }
     },
-    "artPrompt": "smug big band sideman in a matching band jacket standing up for a solo"
+    "artPrompt": "smug big band sideman in a matching band jacket standing up for a solo",
+    "art": "assets/enemies/rival_sideman.webp"
   },
   "drum_champ": {
     "name": "Drum Battle Champ",
@@ -936,7 +945,8 @@
         ]
       }
     },
-    "artPrompt": "row of five big band saxophonists behind matching music stands"
+    "artPrompt": "row of five big band saxophonists behind matching music stands",
+    "art": "assets/enemies/sax_section.webp"
   },
   "brass_section": {
     "name": "Brass Section",
@@ -972,7 +982,8 @@
         ]
       }
     },
-    "artPrompt": "row of big band trumpets and trombones raised high"
+    "artPrompt": "row of big band trumpets and trombones raised high",
+    "art": "assets/enemies/brass_section.webp"
   },
   "the_bandleader": {
     "name": "The Bandleader",
@@ -1187,7 +1198,8 @@
         ]
       }
     },
-    "artPrompt": "bleary-eyed 4am jazz club regular clutching coffee, dark circles, neon"
+    "artPrompt": "bleary-eyed 4am jazz club regular clutching coffee, dark circles, neon",
+    "art": "assets/enemies/insomniac.webp"
   },
   "hep_cat": {
     "name": "Hep Cat",
@@ -1228,7 +1240,8 @@
         ]
       }
     },
-    "artPrompt": "anthropomorphic hep cat in a beret and goatee snapping fingers, 1940s nightclub"
+    "artPrompt": "anthropomorphic hep cat in a beret and goatee snapping fingers, 1940s nightclub",
+    "art": "assets/enemies/hep_cat.webp"
   },
   "jam_shark": {
     "name": "Minton's Jam Shark",
@@ -1532,7 +1545,8 @@
         ]
       }
     },
-    "artPrompt": "intense hard bop drummer sweating over a ride cymbal, bold 1950s graphic style"
+    "artPrompt": "intense hard bop drummer sweating over a ride cymbal, bold 1950s graphic style",
+    "art": "assets/enemies/hard_drummer.webp"
   },
   "church_organist": {
     "name": "Church Organist",
@@ -1588,7 +1602,8 @@
         ]
       }
     },
-    "artPrompt": "soulful gospel organist at a Hammond organ in a small church, stained glass"
+    "artPrompt": "soulful gospel organist at a Hammond organ in a small church, stained glass",
+    "art": "assets/enemies/church_organist.webp"
   },
   "choir_singer": {
     "name": "Choir Singer",
@@ -1622,7 +1637,8 @@
         ]
       }
     },
-    "artPrompt": "gospel choir singer in robes clapping and singing joyfully"
+    "artPrompt": "gospel choir singer in robes clapping and singing joyfully",
+    "art": "assets/enemies/choir_singer.webp"
   },
   "funk_bassist": {
     "name": "Funk Bassist",
@@ -1676,7 +1692,8 @@
         ]
       }
     },
-    "artPrompt": "cool soul jazz bassist with an upright bass and dark sunglasses, 1950s bold graphic style"
+    "artPrompt": "cool soul jazz bassist with an upright bass and dark sunglasses, 1950s bold graphic style",
+    "art": "assets/enemies/funk_bassist.webp"
   },
   "tenor_titan": {
     "name": "Tenor Titan",
@@ -1819,7 +1836,8 @@
         ]
       }
     },
-    "artPrompt": "professional studio session musician with headphones and a guitar"
+    "artPrompt": "professional studio session musician with headphones and a guitar",
+    "art": "assets/enemies/session_player.webp"
   },
   "the_messenger": {
     "name": "The Messenger",
@@ -2043,7 +2061,8 @@
         ]
       }
     },
-    "artPrompt": "bespectacled intellectual jazz critic with a pipe and typewriter, pastel west coast palette"
+    "artPrompt": "bespectacled intellectual jazz critic with a pipe and typewriter, pastel west coast palette",
+    "art": "assets/enemies/coast_critic.webp"
   },
   "sea_fog": {
     "name": "Sea Fog",
@@ -2084,7 +2103,8 @@
         ]
       }
     },
-    "artPrompt": "living bank of pacific sea fog with glowing eyes rolling over a beach pier at dusk"
+    "artPrompt": "living bank of pacific sea fog with glowing eyes rolling over a beach pier at dusk",
+    "art": "assets/enemies/sea_fog.webp"
   },
   "modal_sphinx": {
     "name": "The Modal Sphinx",
@@ -2180,7 +2200,8 @@
         ]
       }
     },
-    "artPrompt": "relaxed cool jazz drummer playing with brushes, pastel palette"
+    "artPrompt": "relaxed cool jazz drummer playing with brushes, pastel palette",
+    "art": "assets/enemies/cool_drummer.webp"
   },
   "cool_bassist": {
     "name": "Cool Bassist",
@@ -2218,7 +2239,8 @@
         ]
       }
     },
-    "artPrompt": "laid-back west coast upright bassist, eyes closed, pastel palette"
+    "artPrompt": "laid-back west coast upright bassist, eyes closed, pastel palette",
+    "art": "assets/enemies/cool_bassist.webp"
   },
   "cool_pianist": {
     "name": "Cool Pianist",
@@ -2258,7 +2280,8 @@
         ]
       }
     },
-    "artPrompt": "cerebral cool jazz pianist in horn-rimmed glasses, pastel palette"
+    "artPrompt": "cerebral cool jazz pianist in horn-rimmed glasses, pastel palette",
+    "art": "assets/enemies/cool_pianist.webp"
   },
   "blue_ghost": {
     "name": "The Blue Ghost",

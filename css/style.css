@@ -732,3 +732,4 @@ button:disabled { cursor: not-allowed; }
 /* keep names/bars above the portrait frame's drop shadow */
 .entity .ename, .entity .hpbar, .entity .statuses { position: relative; z-index: 1; }
 .entity .figure { margin-bottom: 4px; }
+.event-art .art-img.big { object-position: center 22%; }
