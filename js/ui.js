@@ -1,13 +1,15 @@
 // All rendering + interaction. Plain DOM, re-rendered per state change.
 import { Combat } from './combat.js';
-import { cardDef, canUpgrade, needsTarget, describeCard, describeOps, keywordsFor, GLOSSARY, chordsOf } from './cards.js';
+import { cardDef, canUpgrade, needsTarget, describeCard, describeOps, keywordsFor, GLOSSARY, chordsOf, TERMS, chipify } from './cards.js';
+import { playMusic, stopMusic, toggleMusic, musicEnabled } from './music.js';
 import * as R from './run.js';
 import { sfx, chord, setKey, toggleMute, isMuted, unlockAudio } from './audio.js';
 
 let D = null;          // game data
 let run = null;        // current run
 let combat = null;     // current combat
-const ui = { selected: null, drinkSlot: null, busy: false, fx: [], kind: null, deadShown: new Set() };
+const ui = { selected: null, drinkSlot: null, busy: false, fx: [], kind: null, deadShown: new Set(), preview: null };
+const TOUCH = window.matchMedia('(hover: none)').matches;
 
 const app = () => document.getElementById('app');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -27,11 +29,11 @@ const NODE_INFO = {
 // ---------- helpers ----------
 export function art(obj, cls = '') {
   const icon = obj?.icon || '❔';
-  if (obj?.art) return `<img class="art-img ${cls}" src="${esc(obj.art)}" alt="" data-fallback="${esc(icon)}">`;
+  if (obj?.art) return `<img class="art-img ${obj.art.includes('/cut/') ? 'cut' : ''} ${cls}" src="${esc(obj.art)}" alt="" data-fallback="${esc(icon)}">`;
   return `<span class="emoji ${cls}">${icon}</span>`;
 }
 
-function setTheme(eraIdx, artOverride) {
+function setTheme(eraIdx, artOverride, musicId) {
   const era = D.eras[Math.min(eraIdx, D.eras.length - 1)];
   const root = document.documentElement.style;
   root.setProperty('--bg1', era.colors.bg1);
@@ -43,6 +45,8 @@ function setTheme(eraIdx, artOverride) {
   const art = artOverride !== undefined ? artOverride : era.art;
   root.setProperty('--bg-img', art ? `url("${new URL(art, location.href).href}")` : 'none');
   setKey(era.key);
+  if (musicId) playMusic(musicId, D.theme?.title?.music || '');
+  else playMusic(era.id, era.music || '');
 }
 
 function toast(msg) {
@@ -53,6 +57,14 @@ function toast(msg) {
   setTimeout(() => t.remove(), 1800);
 }
 
+const TYPE_ICON = { attack: '🗡️', skill: '🛡️', power: '✦', status: '✖', curse: '☠' };
+const TYPE_HELP = {
+  attack: 'Attack: deals damage.',
+  skill: 'Skill: defends, draws or sets things up.',
+  power: 'Power: play it once and it keeps working for the rest of the gig.',
+  status: 'Status: junk that clogs your hand. Usually unplayable.',
+  curse: 'Curse: a lasting problem in your deck.',
+};
 function rarityLabel(r) { return { starter: 'Starter', common: 'Common', uncommon: 'Uncommon', rare: 'Rare', special: 'Special', curse: 'Curse' }[r] || r; }
 
 export function cardHTML(inst, opts = {}) {
@@ -76,8 +88,8 @@ export function cardHTML(inst, opts = {}) {
     ${chords.length ? `<div class="chord-badge">${chords.join('·')}</div>` : ''}
     <div class="cname">${esc(d.name)}</div>
     <div class="cart">${art(d)}</div>
-    <div class="ctype">${typeName} · ${rarityLabel(d.rarity)}</div>
-    <div class="ctext">${describeCard(d, D, mods)}</div>
+    <div class="ctype ty-${d.type}">${TYPE_ICON[d.type] || ''} ${typeName}<i class="gem g-${d.rarity}" title="${rarityLabel(d.rarity)}"></i></div>
+    <div class="ctext"><span>${describeCard(d, D, mods)}</span></div>
   </div>`;
 }
 
@@ -102,7 +114,9 @@ function topbar() {
     <div class="tb-group">
       <span class="tb-relics">${run.relics.map(r => `<span class="relic" data-relic="${r}" ${tip(relicTip(r))}>${art(D.relics[r])}</span>`).join('')}</span>
       <button class="tb-btn" id="tb-deck" ${tip('View your deck')}>🂠 ${run.deck.length}</button>
-      <button class="tb-btn" id="tb-mute" ${tip('Sound on/off')}>${isMuted() ? '🔇' : '🔊'}</button>
+      ${combat && !combat.over ? `<button class="tb-btn" id="tb-help" ${tip('What does everything mean?')}>?</button>` : ''}
+      <button class="tb-btn ${musicEnabled() ? '' : 'off'}" id="tb-music" ${tip('Music on/off')}>🎵</button>
+      <button class="tb-btn" id="tb-mute" ${tip('All sound on/off')}>${isMuted() ? '🔇' : '🔊'}</button>
       <button class="tb-btn" id="tb-menu" ${tip('Menu')}>☰</button>
     </div>
   </div>`;
@@ -113,6 +127,8 @@ function bindTopbar() {
   root.querySelector('#tb-deck')?.addEventListener('click', () => showDeck());
   root.querySelector('#tb-mute')?.addEventListener('click', e => { toggleMute(); e.currentTarget.textContent = isMuted() ? '🔇' : '🔊'; });
   root.querySelector('#tb-menu')?.addEventListener('click', () => showMenu());
+  root.querySelector('#tb-music')?.addEventListener('click', e => { e.currentTarget.classList.toggle('off', !toggleMusic()); });
+  root.querySelector('#tb-help')?.addEventListener('click', () => showCoach());
   root.querySelectorAll('[data-drink]').forEach(b => b.addEventListener('click', () => drinkMenu(+b.dataset.drink, b)));
 }
 
@@ -249,7 +265,7 @@ export function init(data) {
 function showTitle() {
   currentScreen = showTitle;
   combat = null;
-  setTheme(0, D.theme?.title?.art || null);
+  setTheme(0, D.theme?.title?.art || null, 'title');
   const saved = R.loadRun();
   const valid = saved && D.characters[saved.character] && saved.map;
   app().innerHTML = `<div class="title-screen">
@@ -262,7 +278,9 @@ function showTitle() {
       <button class="btn big ${valid ? 'ghost' : ''}" id="new">New Run</button>
       <button class="btn ghost" id="help">How to Play</button>
     </div>
+    <button class="corner-btn ${musicEnabled() ? '' : 'off'}" id="title-music" ${tip('Music on/off')}>🎵</button>
   </div>`;
+  app().querySelector('#title-music').addEventListener('click', e => { e.currentTarget.classList.toggle('off', !toggleMusic()); });
   app().querySelector('#new').addEventListener('click', () => { sfx.click(); if (!valid || confirm('Start a new run? Your saved run will be lost.')) showCharSelect(); });
   app().querySelector('#help').addEventListener('click', showHelp);
   app().querySelector('#continue')?.addEventListener('click', () => { run = saved; sfx.click(); showMap(); });
@@ -270,7 +288,7 @@ function showTitle() {
 
 function showCharSelect() {
   currentScreen = showCharSelect;
-  setTheme(0, D.theme?.title?.art || null);
+  setTheme(0, D.theme?.title?.art || null, 'title');
   const chars = Object.entries(D.characters);
   app().innerHTML = `<div class="screen char-select">
     <h1>Choose Your Instrument</h1>
@@ -314,6 +332,7 @@ function showEraIntro() {
 // ---------- map ----------
 function showMap() {
   currentScreen = showMap;
+  document.querySelector('.coach')?.remove();
   combat = null;
   setTheme(run.era);
   run.path = run.path || [];
@@ -398,11 +417,16 @@ function startCombat(group, kind) {
   ui.busy = false;
   ui.fx = [];
   ui.deadShown = new Set();
+  ui.preview = null;
+  document.querySelector('.coach')?.remove();
   combat = new Combat({ run, data: D, rng: R.rngFor(run), group, kind });
   combat.on(ev => ui.fx.push(ev));
   combat.start();
   currentScreen = renderCombat;
   renderCombat();
+  let seenCoach = true;
+  try { seenCoach = localStorage.getItem('swing-coach') === '1'; } catch (e) { /* ignore */ }
+  if (!seenCoach && kind === 'gig') setTimeout(() => showCoach(), 900);
   if (kind === 'boss') banner(D.enemies[group[0]].name, 'boss-banner');
   else if (kind === 'elite') banner('Cutting Contest!', 'elite-banner');
   flushFx();
@@ -467,9 +491,10 @@ function renderCombat() {
       </div>
     </div>
     <div class="progression" ${tip('<b>ii → V → I</b><br>' + GLOSSARY.Turnaround)}>${prog}${c.st(p, 'tension') ? `<span class="tension-pill">⚡${c.st(p, 'tension')} Tension</span>` : ''}</div>
+    ${ui.preview ? previewHTML() : ''}
     <div class="bottom">
       <div class="left-stack">
-        <div class="energy" ${tip('<b>Breath</b><br>' + GLOSSARY.Breath)}><b>${p.energy}</b><small>/${c.baseEnergy()}</small></div>
+        <div class="energy" ${tip('<b>Breath</b><br>' + GLOSSARY.Breath)}><b>${p.energy}</b><small>/${c.baseEnergy()}</small><span class="orb-label">Breath</span></div>
         <button class="pile" id="pile-draw" ${tip('Draw pile')}>🂠<i>${c.drawPile.length}</i></button>
       </div>
       <div class="hand">${handHTML}</div>
@@ -494,6 +519,8 @@ function renderCombat() {
   root.querySelector('#pile-exhaust')?.addEventListener('click', () => showDeck(c.exhaustPile, 'Faded'));
   root.querySelector('.combat').addEventListener('contextmenu', e => { e.preventDefault(); cancelTargeting(); });
   root.querySelector('.stage').addEventListener('click', e => { if (!e.target.closest('[data-enemy]')) cancelTargeting(); });
+  root.querySelector('#pv-play')?.addEventListener('click', e => { e.stopPropagation(); doPlay(ui.preview, null); });
+  root.querySelector('#pv-cancel')?.addEventListener('click', e => { e.stopPropagation(); cancelTargeting(); });
 }
 
 // Fan the hand out to fit the space actually available.
@@ -517,7 +544,31 @@ function layoutHand() {
 window.addEventListener('resize', () => { if (currentScreen === renderCombat) layoutHand(); });
 
 function cancelTargeting() {
-  if (ui.selected || ui.drinkSlot !== null) { ui.selected = null; ui.drinkSlot = null; renderCombat(); }
+  if (ui.selected || ui.drinkSlot !== null || ui.preview) { ui.selected = null; ui.drinkSlot = null; ui.preview = null; renderCombat(); }
+}
+
+function keywordRows(def) {
+  const kws = keywordsFor(def, D);
+  const rows = [`<div class="kw-row"><b>${TYPE_ICON[def.type] || ''} ${TYPE_HELP[def.type] || ''}</b></div>`];
+  kws.keys.forEach(k => rows.push(`<div class="kw-row">${chipify(k, D)} ${chipify(GLOSSARY[k], D)}</div>`));
+  kws.statuses.filter(id => !kws.keys.includes(D.statuses[id].name)).forEach(id => { const st = D.statuses[id]; rows.push(`<div class="kw-row">${chipify(st.name, D)} ${esc(st.desc.replaceAll('{n}', 'X'))}</div>`); });
+  if (def.flavor) rows.push(`<div class="kw-row flavor">“${esc(def.flavor)}”</div>`);
+  return rows.join('');
+}
+
+function previewHTML() {
+  const inst = combat.hand.find(c => c.uid === ui.preview);
+  if (!inst) { ui.preview = null; return ''; }
+  const def = cardDef(D, inst);
+  const playable = combat.canPlay(inst) && !ui.busy;
+  const multi = needsTarget(def) && combat.alive().length > 1;
+  const action = !playable ? `<div class="pv-hint bad">${def.unplayable ? 'This card can’t be played.' : 'Not enough 💨 Breath.'}</div>`
+    : multi ? '<div class="pv-hint">👆 Tap an enemy to play it</div>'
+    : '<button class="btn pv-play" id="pv-play">Play</button>';
+  return `<div class="card-preview">
+    <div class="pv-card">${cardHTML(inst, { combat: true, cls: 'big' })}</div>
+    <div class="pv-info">${keywordRows(def)}<div class="pv-actions">${action}<button class="btn ghost small" id="pv-cancel">Cancel</button></div></div>
+  </div>`;
 }
 
 function onCardClick(uid, el) {
@@ -526,6 +577,14 @@ function onCardClick(uid, el) {
   if (!inst) return;
   ui.drinkSlot = null;
   const def = cardDef(D, inst);
+  if (TOUCH && ui.preview !== uid) {
+    // first tap on a phone: show the card big, with its keywords explained
+    ui.preview = uid;
+    ui.selected = combat.canPlay(inst) && needsTarget(def) && combat.alive().length > 1 ? uid : null;
+    sfx.click();
+    renderCombat();
+    return;
+  }
   if (!combat.canPlay(inst)) {
     sfx.error();
     el?.classList.add('shake');
@@ -534,6 +593,7 @@ function onCardClick(uid, el) {
     return;
   }
   if (needsTarget(def) && combat.alive().length > 1) {
+    if (TOUCH) { ui.selected = uid; toast('👆 Tap an enemy to play it'); renderCombat(); return; }
     ui.selected = ui.selected === uid ? null : uid;
     renderCombat();
     return;
@@ -550,6 +610,7 @@ function onEnemyClick(euid) {
 function doPlay(uid, targetUid) {
   const ok = combat.playCard(uid, targetUid);
   ui.selected = null;
+  ui.preview = null;
   if (!ok) sfx.error();
   afterAction();
 }
@@ -565,6 +626,7 @@ async function endTurn() {
   ui.busy = true;
   ui.selected = null;
   ui.drinkSlot = null;
+  ui.preview = null;
   combat.endPlayerTurn();
   renderCombat(); flushFx();
   if (combat.over) return onCombatOver();
@@ -927,6 +989,7 @@ function summaryHTML() {
 function showGameOver() {
   currentScreen = showGameOver;
   R.clearRun();
+  stopMusic();
   const killers = combat ? combat.enemies.map(e => e.name).join(' & ') : 'the crowd';
   app().innerHTML = `<div class="screen end-screen">
     <div class="scene-icon">${art(D.characters[run.character])}💔</div>
@@ -944,6 +1007,7 @@ function showGameOver() {
 function showVictory() {
   currentScreen = showVictory;
   combat = null;
+  playMusic('swing');
   app().innerHTML = `<div class="screen end-screen victory">
     <div class="notes-bg">${'♪♫♩♬'.repeat(8).split('').map((n, i) => `<span style="--i:${i}">${n}</span>`).join('')}</div>
     <div class="scene-icon">🏆</div>
@@ -995,4 +1059,52 @@ function installDebug() {
     era(i) { run.era = i; run.pos = null; run.map = R.generateMap(R.rngFor(run)); run.path = []; showEraIntro(); },
   };
   console.info('swingDebug ready: swingDebug.fight([...]), .boss(era), .screen("shop"), .event(id), .win(), .gold(), .card(id), .relic(id), .era(i)');
+}
+
+// ---------- "what does everything mean?" tour ----------
+// Dims the fight and points at one part of the real interface at a time, like a labelled diagram.
+function showCoach() {
+  if (currentScreen !== renderCombat || !combat) return;
+  try { localStorage.setItem('swing-coach', '1'); } catch (e) { /* ignore */ }
+  document.querySelector('.coach')?.remove();
+  const root = app();
+  const pick = sel => root.querySelector(sel);
+  const handCards = root.querySelectorAll('.hand .card');
+  const steps = [
+    [pick('.entity.enemy:not(.dead):not(.dying) .intent'), 'Intent', 'What this enemy will do on its turn. 🗡️ means it attacks for that much damage. Plan around it.'],
+    [pick('.entity.enemy:not(.dead):not(.dying) .figure'), 'Enemies', 'Bring every enemy’s bar to zero to win the gig.'],
+    [pick('.entity.player .hpbar'), '❤️ Soul', 'Your health. It carries over between gigs, so guard it.'],
+    [pick('.entity.player .hpbar'), '🛡️ Groove', 'Your block. It shows up here in blue and soaks up hits before your Soul does. It drains at the start of your next turn.'],
+    [pick('.entity .statuses .status'), 'Effects', 'Buffs and debuffs like ⚡ Tension, 🎷 Swing or 💫 Off-Beat. Tap or hover one to see what it does.'],
+    [pick('.energy'), '💨 Breath', 'Spend it to play cards. Each card’s cost is in its top-left circle. Refills every turn.'],
+    [handCards[handCards.length - 1], 'Your hand', TOUCH ? 'Tap a card to read it big, with every keyword explained. Tap again to play it.' : 'Hover a card to read it. Click to play it.'],
+    [pick('.progression'), '🎼 ii → V → I', 'Chord cards are marked ii, V or I. Play them in that order for a 🔄 Turnaround: damage to everyone plus a free Breath.'],
+    [pick('#end-turn'), 'End turn', 'When you are done, the enemies act. Then you draw 5 fresh cards.'],
+    [pick('#tb-help'), 'Need a reminder?', 'Tap ? any time to see this again.'],
+  ].filter(s => s[0]);
+  const o = document.createElement('div');
+  o.className = 'coach';
+  document.body.appendChild(o);
+  let i = 0;
+  const show = () => {
+    if (i >= steps.length) { o.remove(); return; }
+    const [el, title, text] = steps[i];
+    const r = el.getBoundingClientRect();
+    const W = window.innerWidth, H = window.innerHeight;
+    const boxW = Math.min(300, W - 32);
+    const cx = r.left + r.width / 2;
+    const below = r.top + r.height / 2 < H / 2;
+    const x = Math.max(16, Math.min(W - boxW - 16, cx - boxW / 2));
+    const lx = Math.max(x + 18, Math.min(x + boxW - 18, cx));
+    o.innerHTML = `<div class="coach-ring" style="left:${r.left - 6}px;top:${r.top - 6}px;width:${r.width + 12}px;height:${r.height + 12}px"></div>
+      <div class="coach-label" style="left:${x}px;width:${boxW}px;${below ? `top:${r.bottom + 26}px` : `bottom:${H - r.top + 26}px`}">
+        <span class="coach-arrow ${below ? 'up' : 'down'}" style="left:${lx - x - 9}px"></span>
+        <b>${title}</b><span>${text}</span>
+        <div class="coach-nav"><small>${i + 1} / ${steps.length}</small>
+          <button class="btn small ghost" data-skip>Skip</button><button class="btn small" data-next>${i === steps.length - 1 ? 'Got it' : 'Next'}</button></div>
+      </div>`;
+    o.querySelector('[data-skip]').addEventListener('click', e => { e.stopPropagation(); o.remove(); });
+  };
+  o.addEventListener('click', () => { i++; show(); });
+  show();
 }

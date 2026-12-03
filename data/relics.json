@@ -12,7 +12,7 @@
         "target": "self"
       }
     ],
-    "art": "assets/icons/mouthpiece.webp"
+    "art": "assets/icons/cut/mouthpiece.webp"
   },
   "lucky_reed": {
     "name": "Lucky Reed",
@@ -25,14 +25,14 @@
         "value": 3
       }
     ],
-    "art": "assets/icons/reed.webp"
+    "art": "assets/icons/cut/reed.webp"
   },
   "fake_book": {
     "name": "Fake Book",
     "icon": "📒",
     "rarity": "starter",
     "desc": "Turnarounds also grant 6 Groove.",
-    "art": "assets/icons/notebook.webp"
+    "art": "assets/icons/cut/notebook.webp"
   },
   "porkpie_hat": {
     "name": "Porkpie Hat",
@@ -45,21 +45,21 @@
         "value": 8
       }
     ],
-    "art": "assets/icons/porkpie.webp"
+    "art": "assets/icons/cut/porkpie.webp"
   },
   "diner_coffee": {
     "name": "Late-Night Coffee",
     "icon": "☕",
     "rarity": "common",
     "desc": "Heal 6 Soul after each gig.",
-    "art": "assets/icons/coffee.webp"
+    "art": "assets/icons/cut/coffee.webp"
   },
   "tip_jar": {
     "name": "Tip Jar",
     "icon": "🫙",
     "rarity": "common",
     "desc": "Gain 12 extra Tips after each gig.",
-    "art": "assets/icons/tipjar.webp"
+    "art": "assets/icons/cut/tipjar.webp"
   },
   "sharp_suit": {
     "name": "Sharp Suit",
@@ -74,7 +74,7 @@
         "target": "all"
       }
     ],
-    "art": "assets/icons/suit.webp"
+    "art": "assets/icons/cut/suit.webp"
   },
   "valve_oil": {
     "name": "Valve Oil",
@@ -87,7 +87,7 @@
         "value": 10
       }
     ],
-    "art": "assets/icons/oilcan.webp"
+    "art": "assets/icons/cut/oilcan.webp"
   },
   "sheet_music": {
     "name": "Sheet Music",
@@ -109,14 +109,14 @@
         "target": "all"
       }
     ],
-    "art": "assets/icons/smoke.webp"
+    "art": "assets/icons/cut/smoke.webp"
   },
   "union_card": {
     "name": "Musicians' Union Card",
     "icon": "🪪",
     "rarity": "common",
     "desc": "Everything in the Record Shop is 20% cheaper.",
-    "art": "assets/icons/card.webp"
+    "art": "assets/icons/cut/card.webp"
   },
   "hip_flask": {
     "name": "Hip Flask",
@@ -129,49 +129,49 @@
         "value": 1
       }
     ],
-    "art": "assets/icons/flask.webp"
+    "art": "assets/icons/cut/flask.webp"
   },
   "metronome": {
     "name": "Metronome",
     "icon": "⏲️",
     "rarity": "uncommon",
     "desc": "Every 3rd turn, gain 1 extra Breath.",
-    "art": "assets/icons/metronome.webp"
+    "art": "assets/icons/cut/metronome.webp"
   },
   "real_book": {
     "name": "The Real Book",
     "icon": "📕",
     "rarity": "uncommon",
     "desc": "Turnarounds deal 8 additional damage.",
-    "art": "assets/icons/redbook.webp"
+    "art": "assets/icons/cut/redbook.webp"
   },
   "tuning_fork": {
     "name": "Tuning Fork",
     "icon": "🍴",
     "rarity": "uncommon",
     "desc": "At the start of each turn, gain 1 Tension.",
-    "art": "assets/icons/tuningfork.webp"
+    "art": "assets/icons/cut/tuningfork.webp"
   },
   "wah_mute": {
     "name": "Wah-Wah Mute",
     "icon": "🪣",
     "rarity": "uncommon",
     "desc": "The first Attack you play each turn applies 1 Flat.",
-    "art": "assets/icons/mute.webp"
+    "art": "assets/icons/cut/mute.webp"
   },
   "ride_cymbal": {
     "name": "Ride Cymbal",
     "icon": "🔔",
     "rarity": "uncommon",
     "desc": "Every 3rd Attack you play in a turn grants 1 Swing.",
-    "art": "assets/icons/cymbal.webp"
+    "art": "assets/icons/cut/cymbal.webp"
   },
   "brushes": {
     "name": "Brushes",
     "icon": "🖌️",
     "rarity": "uncommon",
     "desc": "Every 3rd Skill you play in a turn grants 1 Cool.",
-    "art": "assets/icons/brushes.webp"
+    "art": "assets/icons/cut/brushes.webp"
   },
   "gris_gris": {
     "name": "Gris-Gris Bag",
@@ -194,14 +194,14 @@
         ]
       }
     ],
-    "art": "assets/icons/charmbag.webp"
+    "art": "assets/icons/cut/charmbag.webp"
   },
   "stage_lamp": {
     "name": "Stage Lamp",
     "icon": "💡",
     "rarity": "uncommon",
     "desc": "Resting at a Jam Session heals 15 more Soul.",
-    "art": "assets/icons/lamp.webp"
+    "art": "assets/icons/cut/lamp.webp"
   },
   "second_wind": {
     "name": "Second Wind",
@@ -234,7 +234,7 @@
         "target": "self"
       }
     ],
-    "art": "assets/icons/fedora.webp"
+    "art": "assets/icons/cut/fedora.webp"
   },
   "golden_reed": {
     "name": "Golden Reed",
@@ -248,7 +248,7 @@
     "rarity": "boss",
     "energy": 1,
     "desc": "+1 Breath each turn. Gigs pay half Tips.",
-    "art": "assets/icons/vinyl.webp"
+    "art": "assets/icons/cut/vinyl.webp"
   },
   "gold_record": {
     "name": "Gold Record",
@@ -264,7 +264,7 @@
         "count": 2
       }
     ],
-    "art": "assets/icons/goldvinyl.webp"
+    "art": "assets/icons/cut/goldvinyl.webp"
   },
   "steinway": {
     "name": "Concert Grand",

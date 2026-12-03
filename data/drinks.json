@@ -9,7 +9,7 @@
         "value": 3
       }
     ],
-    "art": "assets/icons/coffee.webp"
+    "art": "assets/icons/cut/coffee.webp"
   },
   "sweet_tea": {
     "name": "Sweet Tea",
@@ -34,7 +34,7 @@
         "target": "self"
       }
     ],
-    "art": "assets/icons/cocktail.webp"
+    "art": "assets/icons/cut/cocktail.webp"
   },
   "hurricane": {
     "name": "Hurricane",
@@ -58,7 +58,7 @@
         "value": 2
       }
     ],
-    "art": "assets/icons/coffee.webp"
+    "art": "assets/icons/cut/coffee.webp"
   },
   "iced_tea": {
     "name": "Iced Tea",
@@ -83,7 +83,7 @@
         "target": "enemy"
       }
     ],
-    "art": "assets/icons/cocktail.webp"
+    "art": "assets/icons/cut/cocktail.webp"
   },
   "snake_oil": {
     "name": "Snake Oil",

@@ -1,9 +1,9 @@
 // Service worker: network-first so new deploys show up immediately,
 // with a cache fallback so the game also plays offline once it has been loaded.
-const CACHE = 'swing-v1';
+const CACHE = 'swing-v2';
 const CORE = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
-  'js/main.js', 'js/ui.js', 'js/combat.js', 'js/run.js', 'js/cards.js', 'js/audio.js', 'js/rng.js',
+  'js/main.js', 'js/ui.js', 'js/music.js', 'js/combat.js', 'js/run.js', 'js/cards.js', 'js/audio.js', 'js/rng.js',
   'data/cards.json', 'data/enemies.json', 'data/relics.json', 'data/drinks.json', 'data/events.json',
   'data/eras.json', 'data/characters.json', 'data/statuses.json', 'data/theme.json',
   'assets/icons/app/icon-192.png',

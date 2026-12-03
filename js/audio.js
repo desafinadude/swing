@@ -19,12 +19,23 @@ function ensure() {
   return ctx;
 }
 
-export function unlockAudio() { const c = ensure(); if (c && c.state === 'suspended') c.resume(); }
+const unlockListeners = [];
+export function onUnlock(fn) { unlockListeners.push(fn); }
+export function unlockAudio() {
+  const c = ensure();
+  if (c && c.state === 'suspended') c.resume();
+  unlockListeners.splice(0).forEach(fn => fn());
+}
+// Shared context + output for the music engine (music has its own bus under master).
+export function audioOut() { return { ctx: ensure(), master }; }
 export function setKey(semitones) { keyOffset = semitones || 0; }
 export function isMuted() { return muted; }
+const muteListeners = [];
+export function onMuteChange(fn) { muteListeners.push(fn); }
 export function toggleMute() {
   muted = !muted;
   try { localStorage.setItem('swing-muted', muted ? '1' : '0'); } catch (e) { /* ignore */ }
+  muteListeners.forEach(fn => fn(muted));
   return muted;
 }
 

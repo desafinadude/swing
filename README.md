@@ -39,6 +39,7 @@ js/combat.js        combat engine (pure logic, no DOM)
 js/run.js           map generation, rewards, shop, events, save/load (no DOM)
 js/cards.js         card helpers + rules text generated from effect data
 js/audio.js         tiny WebAudio synth (chords, hits, stingers)
+js/music.js         background music: per-era MP3s if set, otherwise a generated placeholder groove
 js/rng.js           seeded RNG
 data/*.json         ALL content: cards, enemies, relics, drinks, events, eras, characters, statuses
 tools/sim.mjs       headless simulator: plays full runs with a bot (crash testing + balance)
@@ -86,7 +87,13 @@ python3 tools/slice_sheets.py --cards card_sheet.webp --icons icon_sheet.webp --
 python3 tools/slice_sheets.py --map-only   # after editing assets/art-map.json
 ```
 
+Characters, enemies, relics and drinks are then turned into collage cutouts (transparent background, torn paper edge) with `tools/cutout.py` (needs `pip install "rembg[cpu]"`). It skips any image where background removal clearly failed, so those keep their framed version.
+
 Era backgrounds are matched by era id (`dixie`, `swing`, `bebop`, `hardbop`, `cool`). Anything without an image keeps its emoji.
+
+## Music
+
+Each era plays a generated placeholder groove (two-beat Dixieland, four-on-the-floor swing, fast bebop, minor-blues hard bop, brushed modal cool). To use real tracks, see `assets/music/README.md`: drop in MP3s and set `"music"` on each era in `data/eras.json`.
 
 ## Dev tools
 

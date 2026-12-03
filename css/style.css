@@ -371,7 +371,7 @@ button:disabled { cursor: not-allowed; }
 }
 .cart .art-img { width: 100%; height: 100%; object-fit: cover; }
 .ctype { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.6; }
-.ctext { margin-top: 4px; line-height: 1.25; flex: 1; display: flex; align-items: center; justify-content: center; flex-direction: column; }
+.ctext { margin-top: 4px; line-height: 1.3; flex: 1; display: flex; align-items: center; justify-content: center; }
 .ctext .kw { font-weight: 700; }
 .ctext b.buffed { color: #1d8a33; }
 .ctext b.nerfed { color: #b82b2b; }
@@ -830,3 +830,176 @@ button:disabled { cursor: not-allowed; }
 
 /* notches and home indicators when installed full-screen */
 #app { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); box-sizing: border-box; }
+
+/* =========================================================
+   Cutout art: figures and objects with a torn paper edge
+   ========================================================= */
+.art-img.cut {
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  object-fit: contain !important;
+  transform: none;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.55));
+}
+.entity .figure .art-img.cut.big { width: 140px; height: 150px; object-position: bottom; }
+.entity.boss .figure .art-img.cut.big { width: 200px; height: 210px; }
+.entity.player .figure .art-img.cut.big { width: 150px; height: 140px; transform: scaleX(-1); }  /* face the enemies */
+.entity.enemy .figure .art-img.cut.big { transform: none; }
+.entity.hit .figure .art-img.cut { filter: drop-shadow(0 6px 8px rgba(0,0,0,.55)) brightness(1.8) sepia(1) hue-rotate(-40deg); }
+.char-art .art-img.cut { width: 190px; height: 150px; }
+.relic .art-img.cut, .tb-char .art-img.cut { padding: 2px; }
+.relic-tile .art-img.cut.big, .boss-relic .art-img.cut.big, .loot .art-img.cut.big { background: none; }
+.drink .art-img.cut, .reward .art-img.cut { padding: 1px; }
+@media (max-width: 900px), (max-height: 700px) {
+  .entity .figure .art-img.cut.big { width: 100px; height: 108px; }
+  .entity.boss .figure .art-img.cut.big { width: 140px; height: 150px; }
+  .entity.player .figure .art-img.cut.big { width: 110px; height: 100px; }
+}
+@media (max-width: 600px) and (orientation: portrait) {
+  .entity .figure .art-img.cut.big { width: 100px; height: 108px; }
+  .entity.boss .figure .art-img.cut.big { width: 170px; height: 180px; }
+  .entity.player .figure .art-img.cut.big { width: 120px; height: 110px; }
+}
+@media (max-height: 500px) {
+  .entity .figure .art-img.cut.big { width: 58px; height: 62px; }
+  .entity.boss .figure .art-img.cut.big { width: 72px; height: 76px; }
+  .entity.player .figure .art-img.cut.big { width: 64px; height: 58px; }
+}
+
+/* =========================================================
+   Card clarity: numbers, keyword chips, type ribbon
+   ========================================================= */
+.ctext .n { font-weight: 800; font-size: 1.12em; }
+.ctext .n-dmg { color: #b8322b; }
+.ctext .n-blk { color: #2b62a8; }
+.ctext .n.buffed { color: #1d8a33; }
+.ctext .n.nerfed { color: #b82b2b; text-decoration: underline; }
+.chip {
+  display: inline-block;
+  white-space: nowrap;
+  font-weight: 700;
+  border-radius: 4px;
+  padding: 0 3px;
+  margin: 0 1px;
+  line-height: 1.35;
+  background: rgba(42, 29, 18, 0.1);
+}
+.chip.c-blk { background: #d6e5f7; color: #1f4f8e; }
+.chip.c-dmg { background: #f6d7cf; color: #9c2a1e; }
+.chip.c-breath { background: #f5e9c4; color: #7a5300; }
+.chip.c-soul { background: #f6d7d7; color: #9c1e2a; }
+.chip.c-chord { background: #2a1d12; color: #ffd56b; }
+.chip.c-meta { background: #e3dccd; color: #4a3d2c; }
+.chip.c-buff { background: #dcefd9; color: #23692f; }
+.chip.c-debuff { background: #ecd9ef; color: #6a2c7a; }
+.ctext .kw-note { display: block; margin-top: 3px; font-size: 0.86em; font-style: italic; color: #8a5a00; }
+.ctype {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 1;
+  color: #fff;
+  padding: 1px 8px;
+  border-radius: 999px;
+  margin-top: -2px;
+}
+.ctype.ty-attack { background: var(--atk); }
+.ctype.ty-skill { background: var(--skl); }
+.ctype.ty-power { background: var(--pow); color: #2b1600; }
+.ctype.ty-status, .ctype.ty-curse { background: #555; }
+.gem { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #ddd; box-shadow: 0 0 0 1px rgba(0,0,0,.3); }
+.gem.g-uncommon { background: #7cc4ff; }
+.gem.g-rare { background: #ffd23f; }
+.gem.g-starter, .gem.g-special { background: #bbb; }
+.gem.g-curse { background: #b06bd1; }
+@media (max-width: 600px) { .ctype { display: inline-flex; font-size: 7.5px; padding: 0 5px; } }
+@media (max-height: 500px) { .ctype { display: none; } }
+
+/* Breath orb caption */
+.energy { position: relative; flex-direction: column; line-height: 1; }
+.orb-label { position: absolute; bottom: -16px; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); text-shadow: 0 1px 2px #000; }
+
+/* =========================================================
+   Tap-to-preview (phones)
+   ========================================================= */
+.card-preview {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: calc(var(--card-h) + 26px);
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 0 10px;
+  pointer-events: none;
+  animation: pv-in 0.15s ease-out;
+}
+@keyframes pv-in { from { opacity: 0; transform: translateY(10px); } }
+.card-preview > * { pointer-events: auto; }
+.pv-card .card.big { --card-w: 170px; --card-h: 250px; width: 170px; height: 250px; font-size: 13px; cursor: default; box-shadow: 0 10px 30px rgba(0,0,0,.7); }
+.pv-card .card.big .cname { font-size: 15px; }
+.pv-card .card.big .cart { height: 92px; }
+.pv-card .card.big .ctype { display: inline-flex; font-size: 9.5px; }
+.pv-info {
+  width: min(210px, calc(100vw - 210px));
+  max-height: 250px;
+  overflow-y: auto;
+  background: rgba(14, 9, 6, 0.95);
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: 12px;
+  line-height: 1.35;
+  text-align: left;
+}
+.kw-row { margin-bottom: 6px; }
+.kw-row .chip { font-size: 11px; }
+.kw-row.flavor { font-style: italic; color: var(--muted); }
+.pv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-top: 6px; }
+.pv-actions .btn { margin: 0; }
+.pv-play { padding: 8px 22px; }
+.pv-hint { font-weight: 700; color: var(--accent); font-size: 12px; width: 100%; }
+.pv-hint.bad { color: var(--bad); }
+
+/* =========================================================
+   "?" tour: labelled-diagram help, one spot at a time
+   ========================================================= */
+.coach { position: fixed; inset: 0; z-index: 900; }
+.coach-ring {
+  position: absolute;
+  border: 3px solid var(--accent);
+  border-radius: 12px;
+  box-shadow: 0 0 0 9999px rgba(5, 3, 2, 0.74), 0 0 22px var(--accent);  /* the spotlight hole */
+  pointer-events: none;
+  transition: all 0.25s ease;
+}
+.coach-label {
+  position: absolute;
+  background: #f1e5c9;
+  color: #2a1d12;
+  border-radius: 8px;
+  padding: 10px 12px 8px;
+  font-size: 14px;
+  line-height: 1.38;
+  box-shadow: 4px 5px 0 rgba(0,0,0,.5);
+  animation: pv-in .2s ease-out;
+}
+.coach-label b { display: block; font-size: 16px; margin-bottom: 2px; }
+.coach-arrow { position: absolute; width: 0; height: 0; border: 9px solid transparent; }
+.coach-arrow.up { top: -18px; border-bottom-color: #f1e5c9; }
+.coach-arrow.down { bottom: -18px; border-top-color: #f1e5c9; }
+.coach-nav { display: flex; align-items: center; justify-content: flex-end; gap: 6px; margin-top: 8px; }
+.coach-nav small { margin-right: auto; opacity: .6; }
+.coach-nav .btn { margin: 0; }
+.coach-nav .btn.ghost { color: #2a1d12; border-color: rgba(42,29,18,.3); }
+
+/* music buttons */
+.tb-btn.off, .corner-btn.off { opacity: 0.4; text-decoration: line-through; }
+#tb-help { font-weight: 800; min-width: 34px; }
+.corner-btn { position: absolute; top: calc(12px + env(safe-area-inset-top)); right: 12px; background: rgba(0,0,0,.4); border: 1px solid var(--line); border-radius: 50%; width: 42px; height: 42px; font-size: 18px; }

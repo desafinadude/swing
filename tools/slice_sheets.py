@@ -87,6 +87,12 @@ def apply_map(m):
     def exists(rel):
         return os.path.exists(os.path.join(ROOT, rel))
 
+    def prefer_cut(rel):
+        # assets/x/name.webp -> assets/x/cut/name.webp when tools/cutout.py produced one
+        d, f = rel.rsplit('/', 1)
+        cut = f'{d}/cut/{f}'
+        return cut if exists(cut) else rel
+
     cards = load('cards')
     seen = set()
     for name, ids in m['cards'].items():
@@ -108,7 +114,7 @@ def apply_map(m):
                 sys.exit(f'art-map: unknown {kind} entry {eid}')
             rel = f'assets/{name}.webp' if '/' in name else path_fn(name)
             if exists(rel):
-                data[eid]['art'] = rel
+                data[eid]['art'] = prefer_cut(rel) if kind != 'events' else rel
         save(kind, data)
 
     enemies = load('enemies')
@@ -118,7 +124,7 @@ def apply_map(m):
         if eid not in enemies:
             sys.exit(f'art-map: unknown enemy {eid}')
         if exists(f'assets/enemies/{eid}.webp'):
-            enemies[eid]['art'] = f'assets/enemies/{eid}.webp'
+            enemies[eid]['art'] = prefer_cut(f'assets/enemies/{eid}.webp')
     save('enemies', enemies)
 
     theme = load('theme')
