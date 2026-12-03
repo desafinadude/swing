@@ -91,6 +91,12 @@ Characters, enemies, relics and drinks are then turned into collage cutouts (tra
 
 Era backgrounds are matched by era id (`dixie`, `swing`, `bebop`, `hardbop`, `cool`). Anything without an image keeps its emoji.
 
+## Look and feel
+
+The design system is Blue Note / Swiss modernism: one condensed grotesque (Archivo), flat colour blocks, hard edges, and every image shown as a duotone (greyscale photo tinted with one flat colour), which keeps mixed art consistent. Each era sets five colours in `data/eras.json` → `palette` (`bg`, `fg`, `c1`, `c2`, `c3`, plus `light` for pale backgrounds); the title screen's palette lives in `data/theme.json`.
+
+Speech-bubble banter (status reactions, taunts, death lines, boss intros) lives in `data/banter.json`: edit or add lines freely.
+
 ## Music
 
 Each era plays a generated placeholder groove (two-beat Dixieland, four-on-the-floor swing, fast bebop, minor-blues hard bop, brushed modal cool). To use real tracks, see `assets/music/README.md`: drop in MP3s and set `"music"` on each era in `data/eras.json`.

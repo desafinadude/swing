@@ -1,6 +1,6 @@
 import { init } from './ui.js';
 
-const FILES = ['cards', 'enemies', 'relics', 'drinks', 'events', 'eras', 'characters', 'statuses', 'theme'];
+const FILES = ['cards', 'enemies', 'relics', 'drinks', 'events', 'eras', 'characters', 'statuses', 'theme', 'banter'];
 
 async function boot() {
   try {

@@ -65,7 +65,15 @@
     ],
     "art": "",
     "artPrompt": "1920s New Orleans street at dusk, wrought iron balconies, gas lamps, brass band parade, warm sepia and gold, painterly",
-    "music": ""
+    "music": "",
+    "palette": {
+      "bg": "#efe4cf",
+      "fg": "#1d1712",
+      "c1": "#c8452c",
+      "c2": "#e8a33a",
+      "c3": "#24364c",
+      "light": true
+    }
   },
   {
     "id": "swing",
@@ -126,7 +134,15 @@
     ],
     "art": "",
     "artPrompt": "grand art deco ballroom in the 1930s, tiered big band bandstand, couples swing dancing, burgundy and gold, painterly",
-    "music": ""
+    "music": "",
+    "palette": {
+      "bg": "#2b0f18",
+      "fg": "#f6ead5",
+      "c1": "#dca73c",
+      "c2": "#b52a40",
+      "c3": "#f6ead5",
+      "light": false
+    }
   },
   {
     "id": "bebop",
@@ -187,7 +203,15 @@
     ],
     "art": "",
     "artPrompt": "cramped smoky basement jazz club on 52nd Street at 3am, neon signs, purple and magenta haze, painterly",
-    "music": ""
+    "music": "",
+    "palette": {
+      "bg": "#121015",
+      "fg": "#f4f0ea",
+      "c1": "#ff3d7f",
+      "c2": "#f6d32b",
+      "c3": "#6b6bff",
+      "light": false
+    }
   },
   {
     "id": "hardbop",
@@ -251,7 +275,15 @@
     ],
     "art": "",
     "artPrompt": "late 1950s New York recording studio and city skyline, bold blue and orange geometric graphic style",
-    "music": ""
+    "music": "",
+    "palette": {
+      "bg": "#0c3ea8",
+      "fg": "#ffffff",
+      "c1": "#ff8a1f",
+      "c2": "#ffd21f",
+      "c3": "#0a0a0a",
+      "light": false
+    }
   },
   {
     "id": "cool",
@@ -310,6 +342,14 @@
     ],
     "art": "",
     "artPrompt": "1950s California beach pier at twilight, pastel teal and coral sky, sea fog, coffeehouse lights, cool and spacious, painterly",
-    "music": ""
+    "music": "",
+    "palette": {
+      "bg": "#dde6e5",
+      "fg": "#10232b",
+      "c1": "#2a8d9b",
+      "c2": "#e8674d",
+      "c3": "#10232b",
+      "light": true
+    }
   }
 ]

@@ -44,7 +44,7 @@
       "wail"
     ],
     "description": "Builds Tension phrase by phrase, then lets it all out in one screaming Release.",
-    "art": "assets/cards/motifs/cut/sax.webp",
+    "art": "assets/cards/motifs/sax.webp",
     "artPrompt": "tenor saxophonist leaning back mid-wail, smoke curling, red and amber club lights, painterly jazz poster style"
   },
   "piano": {
@@ -69,7 +69,7 @@
       "cmaj7"
     ],
     "description": "Master of changes. Chains ii → V → I chord cards into devastating Turnarounds.",
-    "art": "assets/cards/motifs/cut/piano.webp",
+    "art": "assets/cards/motifs/piano.webp",
     "artPrompt": "jazz pianist in a fedora hunched over a grand piano, hands blurred over the keys, cool blue spotlight, painterly jazz poster style"
   }
 }

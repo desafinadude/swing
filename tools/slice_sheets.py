@@ -91,7 +91,7 @@ def apply_map(m):
         # assets/x/name.webp -> assets/x/cut/name.webp when tools/cutout.py produced one
         d, f = rel.rsplit('/', 1)
         cut = f'{d}/cut/{f}'
-        return cut if exists(cut) else rel
+        return cut if m.get('useCutouts', True) and exists(cut) else rel
 
     cards = load('cards')
     seen = set()

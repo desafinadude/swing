@@ -1,6 +1,14 @@
 {
   "title": {
     "art": "",
-    "music": ""
+    "music": "",
+    "palette": {
+      "bg": "#0c3ea8",
+      "fg": "#ffffff",
+      "c1": "#ff8a1f",
+      "c2": "#ffd21f",
+      "c3": "#0a0a0a",
+      "light": false
+    }
   }
 }

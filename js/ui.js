@@ -8,7 +8,7 @@ import { sfx, chord, setKey, toggleMute, isMuted, unlockAudio } from './audio.js
 let D = null;          // game data
 let run = null;        // current run
 let combat = null;     // current combat
-const ui = { selected: null, drinkSlot: null, busy: false, fx: [], kind: null, deadShown: new Set(), preview: null };
+const ui = { selected: null, drinkSlot: null, busy: false, fx: [], kind: null, deadShown: new Set(), preview: null, handSeen: new Set(), said: {} };
 const TOUCH = window.matchMedia('(hover: none)').matches;
 
 const app = () => document.getElementById('app');
@@ -29,21 +29,27 @@ const NODE_INFO = {
 // ---------- helpers ----------
 export function art(obj, cls = '') {
   const icon = obj?.icon || '❔';
-  if (obj?.art) return `<img class="art-img ${obj.art.includes('/cut/') ? 'cut' : ''} ${cls}" src="${esc(obj.art)}" alt="" data-fallback="${esc(icon)}">`;
-  return `<span class="emoji ${cls}">${icon}</span>`;
+  if (obj?.art) return `<span class="art has-img ${cls}"><img class="art-img" src="${esc(obj.art)}" alt="" data-fallback="${esc(icon)}"></span>`;
+  return `<span class="art ${cls}"><span class="emoji">${icon}</span></span>`;
 }
 
 function setTheme(eraIdx, artOverride, musicId) {
-  const era = D.eras[Math.min(eraIdx, D.eras.length - 1)];
+  const idx = Math.min(eraIdx, D.eras.length - 1);
+  const era = D.eras[idx];
+  const isTitle = musicId === 'title';
+  const pal = (isTitle && D.theme?.title?.palette) || era.palette;
   const root = document.documentElement.style;
-  root.setProperty('--bg1', era.colors.bg1);
-  root.setProperty('--bg2', era.colors.bg2);
-  root.setProperty('--accent', era.colors.accent);
-  root.setProperty('--ink', era.colors.ink);
-  document.body.dataset.era = era.id;
+  ['bg', 'fg', 'c1', 'c2', 'c3'].forEach(k => root.setProperty('--' + k, pal[k]));
+  document.body.dataset.era = isTitle ? 'title' : era.id;
+  document.body.classList.toggle('light', !!pal.light);
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.content = pal.bg;
   // resolve against the page: url() inside a CSS variable would resolve relative to css/
   const art = artOverride !== undefined ? artOverride : era.art;
   root.setProperty('--bg-img', art ? `url("${new URL(art, location.href).href}")` : 'none');
+  const deco = document.getElementById('bgdeco');
+  if (deco) deco.innerHTML = isTitle ? '<span class="deco-circle"></span>'
+    : `<span class="deco-circle"></span><span class="deco-num">0${idx + 1}</span><span class="deco-name">${esc(era.name.replace(/^The /, ''))}</span>`;
   setKey(era.key);
   if (musicId) playMusic(musicId, D.theme?.title?.music || '');
   else playMusic(era.id, era.music || '');
@@ -83,7 +89,7 @@ export function cardHTML(inst, opts = {}) {
     .concat(kws.statuses.map(s => `<b>${D.statuses[s].name}</b>: ${D.statuses[s].desc.replaceAll('{n}', 'X')}`));
   if (d.flavor) tipParts.push(`<i>${esc(d.flavor)}</i>`);
   const typeName = d.type.charAt(0).toUpperCase() + d.type.slice(1);
-  return `<div class="card t-${d.type} r-${d.rarity} ${d.upgraded ? 'upgraded' : ''} ${opts.cls || ''}" data-uid="${inst.uid}" ${opts.style ? `style="${opts.style}"` : ''} ${tipParts.length ? tip(tipParts.join('<br>')) : ''}>
+  return `<div class="card t-${d.type} r-${d.rarity} ${d.upgraded ? 'upgraded' : ''} ${chords.length ? 'has-chord' : ''} ${opts.cls || ''}" data-uid="${inst.uid}" ${opts.style ? `style="${opts.style}"` : ''} ${tipParts.length ? tip(tipParts.join('<br>')) : ''}>
     ${d.unplayable ? '' : `<div class="cost ${costCls}">${cost}</div>`}
     ${chords.length ? `<div class="chord-badge">${chords.join('·')}</div>` : ''}
     <div class="cname">${esc(d.name)}</div>
@@ -249,7 +255,8 @@ export function init(data) {
     const img = e.target;
     if (img.tagName === 'IMG' && img.dataset.fallback !== undefined) {
       const s = document.createElement('span');
-      s.className = 'emoji ' + img.className.replace('art-img', '');
+      s.className = 'emoji';
+      img.parentElement?.classList.remove('has-img');
       s.textContent = img.dataset.fallback;
       img.replaceWith(s);
     }
@@ -269,10 +276,12 @@ function showTitle() {
   const saved = R.loadRun();
   const valid = saved && D.characters[saved.character] && saved.map;
   app().innerHTML = `<div class="title-screen">
-    <div class="notes-bg">${'♪♫♩♬'.repeat(6).split('').map((n, i) => `<span style="--i:${i}">${n}</span>`).join('')}</div>
-    <h1 class="logo">Swing</h1>
-    <p class="tagline">A jazz roguelite deckbuilder</p>
-    <p class="eras-line">Dixieland · Swing · Bebop · Hard Bop · Cool</p>
+    <div class="sleeve">
+      <div class="sleeve-top"><span>Swing Records</span><span>Vol. 1</span></div>
+      <h1 class="logo"><span>Sw</span><span>ing</span></h1>
+      <p class="tagline">A jazz roguelite deckbuilder</p>
+      <ol class="sleeve-eras">${D.eras.map((e, i) => `<li style="--c:${e.palette.c1}"><b>0${i + 1}</b>${esc(e.name.replace(/^The /, ''))}<small>${esc(e.subtitle)}</small></li>`).join('')}</ol>
+    </div>
     <div class="menu-col">
       ${valid ? `<button class="btn big" id="continue">Continue <small>${esc(D.characters[saved.character].instrument)} · ${esc(D.eras[saved.era].name)}</small></button>` : ''}
       <button class="btn big ${valid ? 'ghost' : ''}" id="new">New Run</button>
@@ -418,7 +427,10 @@ function startCombat(group, kind) {
   ui.fx = [];
   ui.deadShown = new Set();
   ui.preview = null;
+  ui.handSeen = new Set();
+  ui.said = {};
   document.querySelector('.coach')?.remove();
+  setTheme(run.era);
   combat = new Combat({ run, data: D, rng: R.rngFor(run), group, kind });
   combat.on(ev => ui.fx.push(ev));
   combat.start();
@@ -427,7 +439,11 @@ function startCombat(group, kind) {
   let seenCoach = true;
   try { seenCoach = localStorage.getItem('swing-coach') === '1'; } catch (e) { /* ignore */ }
   if (!seenCoach && kind === 'gig') setTimeout(() => showCoach(), 900);
-  if (kind === 'boss') banner(D.enemies[group[0]].name, 'boss-banner');
+  if (kind === 'boss') {
+    banner(D.enemies[group[0]].name, 'boss-banner');
+    const line = D.banter?.boss?.[group[0]];
+    if (line) setTimeout(() => say(combat.enemies[0]?.uid, line, true), 1300);
+  }
   else if (kind === 'elite') banner('Cutting Contest!', 'elite-banner');
   flushFx();
 }
@@ -470,44 +486,49 @@ function renderCombat() {
     return cardHTML(inst, { combat: true, cls: `in-hand ${playable ? 'playable' : 'unplayable'} ${ui.selected === inst.uid ? 'selected' : ''}`, style: `z-index:${i + 1}` }).replace('class="card', `data-key="${i + 1}" class="card`);
   }).join('');
   const prog = ['ii', 'V', 'I'].map((s, i) => `<span class="prog-step ${c.progression.length > i ? 'lit' : ''} ${c.progression.length === i ? 'next' : ''}">${s}</span>`).join('<span class="prog-arrow">→</span>');
+  const anyPlayable = c.hand.some(h => c.canPlay(h));
   app().innerHTML = `${topbar()}
   <div class="combat ${targeting ? 'targeting' : ''} ${ui.busy ? 'busy' : ''}">
     <div class="stage">
-      <div class="side player-side">
-        <div class="entity player" data-target="player">
-          <div class="figure">${art(ch, 'big')}</div>
-          ${hpBar(p)}
-          <div class="statuses">${statusesHTML(p)}</div>
-        </div>
-      </div>
-      <div class="side enemy-side">
+      <div class="enemy-row n${c.enemies.filter(e => !e.dead || !ui.deadShown.has(e.uid)).length}">
         ${c.enemies.map(e => `<div class="entity enemy ${e.dead ? (ui.deadShown.has(e.uid) ? 'dead' : 'dying') : ''} ${e.def.boss ? 'boss' : ''}" data-target="${e.uid}" data-enemy="${e.uid}">
             ${e.dead ? '' : intentHTML(e)}
-            <div class="figure">${art(e.def, e.def.boss ? 'big boss' : 'big')}</div>
+            <div class="figure">${art(e.def, 'cover')}</div>
             <div class="ename">${esc(e.name)}</div>
             ${hpBar(e)}
             <div class="statuses">${statusesHTML(e)}</div>
           </div>`).join('')}
       </div>
     </div>
-    <div class="progression" ${tip('<b>ii → V → I</b><br>' + GLOSSARY.Turnaround)}>${prog}${c.st(p, 'tension') ? `<span class="tension-pill">⚡${c.st(p, 'tension')} Tension</span>` : ''}</div>
-    ${ui.preview ? previewHTML() : ''}
-    <div class="bottom">
-      <div class="left-stack">
-        <div class="energy" ${tip('<b>Breath</b><br>' + GLOSSARY.Breath)}><b>${p.energy}</b><small>/${c.baseEnergy()}</small><span class="orb-label">Breath</span></div>
-        <button class="pile" id="pile-draw" ${tip('Draw pile')}>🂠<i>${c.drawPile.length}</i></button>
-      </div>
+    <div class="hand-zone">
+      <div class="progression" ${tip('<b>ii → V → I</b><br>' + GLOSSARY.Turnaround)}>${prog}${c.st(p, 'tension') ? `<span class="tension-pill">⚡${c.st(p, 'tension')}</span>` : ''}</div>
+      ${ui.preview ? previewHTML() : ''}
       <div class="hand">${handHTML}</div>
-      <div class="right-stack">
-        <button class="btn end-turn" id="end-turn" ${ui.busy || c.phase !== 'player' ? 'disabled' : ''}>${ui.busy ? 'Enemy Turn…' : 'End Turn'}</button>
-        <div class="piles-row">
-          <button class="pile" id="pile-discard" ${tip('Discard pile')}>🗑️<i>${c.discardPile.length}</i></button>
-          ${c.exhaustPile.length ? `<button class="pile" id="pile-exhaust" ${tip('Faded cards')}>💨<i>${c.exhaustPile.length}</i></button>` : ''}
+    </div>
+    <div class="dash">
+      <div class="dash-player" data-target="player">
+        <div class="dash-portrait">${art(ch, 'portrait')}</div>
+        <div class="dash-vitals">
+          <div class="dash-name">${esc(ch.instrument)}</div>
+          ${hpBar(p)}
+          <div class="statuses">${statusesHTML(p)}</div>
         </div>
       </div>
+      <div class="energy" ${tip('<b>Breath</b><br>' + GLOSSARY.Breath)}><b>${p.energy}</b><small>/${c.baseEnergy()}</small><span class="orb-label">Breath</span></div>
+      <div class="dash-piles">
+        <button class="pile" id="pile-draw" ${tip('Draw pile')}><span>Draw</span><i>${c.drawPile.length}</i></button>
+        <button class="pile" id="pile-discard" ${tip('Discard pile')}><span>Used</span><i>${c.discardPile.length}</i></button>
+        ${c.exhaustPile.length ? `<button class="pile" id="pile-exhaust" ${tip('Faded cards')}><span>Faded</span><i>${c.exhaustPile.length}</i></button>` : ''}
+      </div>
+      <button class="btn end-turn ${!ui.busy && !anyPlayable && c.phase === 'player' ? 'pulse' : ''}" id="end-turn" ${ui.busy || c.phase !== 'player' ? 'disabled' : ''}>${ui.busy ? 'Their turn' : 'End turn'}</button>
     </div>
   </div>`;
   c.enemies.forEach(e => { if (e.dead) ui.deadShown.add(e.uid); });
+  let drawn = 0;
+  app().querySelectorAll('.hand .card').forEach(el => {
+    const uid = +el.dataset.uid;
+    if (!ui.handSeen.has(uid)) { el.classList.add('drawn'); el.style.animationDelay = `${drawn++ * 0.07}s`; ui.handSeen.add(uid); }
+  });
   layoutHand();
   bindTopbar();
   const root = app();
@@ -532,7 +553,7 @@ function layoutHand() {
   if (!n) return;
   const W = hand.clientWidth;
   const cw = cards[0].offsetWidth;
-  const spread = n > 1 ? Math.min(cw * 0.8, Math.max(12, (W - cw) / (n - 1))) : 0;
+  const spread = n > 1 ? Math.min(cw * 0.8, Math.max(12, (W - cw - Math.max(28, cw * 0.55)) / (n - 1))) : 0;
   const tilt = Math.min(3.5, 24 / n);
   cards.forEach((el, i) => {
     const off = i - (n - 1) / 2;
@@ -608,11 +629,30 @@ function onEnemyClick(euid) {
 }
 
 function doPlay(uid, targetUid) {
+  const cardEl = app().querySelector(`.hand .card[data-uid="${uid}"]`) || app().querySelector('.pv-card .card');
+  const from = cardEl?.getBoundingClientRect();
+  const ghost = cardEl?.cloneNode(true);
   const ok = combat.playCard(uid, targetUid);
+  if (ok && ghost && from) flyCard(ghost, from, targetUid);
   ui.selected = null;
   ui.preview = null;
   if (!ok) sfx.error();
   afterAction();
+}
+
+function flyCard(ghost, from, targetUid) {
+  const tEl = targetUid ? targetEl(targetUid) : null;
+  const to = tEl ? tEl.getBoundingClientRect() : { left: window.innerWidth / 2 - 40, top: window.innerHeight * 0.3, width: 80, height: 80 };
+  ghost.className = ghost.className.replace(/in-hand|playable|selected|big/g, '') + ' card-ghost';
+  Object.assign(ghost.style, { left: from.left + 'px', top: from.top + 'px', width: from.width + 'px', height: from.height + 'px', transform: 'none' });
+  document.body.appendChild(ghost);
+  const dx = to.left + to.width / 2 - (from.left + from.width / 2);
+  const dy = to.top + to.height / 2 - (from.top + from.height / 2);
+  ghost.animate([
+    { transform: 'translate(0,0) rotate(0) scale(1)', opacity: 1 },
+    { transform: `translate(${dx * 0.55}px, ${dy * 0.55 - 40}px) rotate(${dx > 0 ? 8 : -8}deg) scale(0.8)`, opacity: 1, offset: 0.6 },
+    { transform: `translate(${dx}px, ${dy}px) rotate(${dx > 0 ? 14 : -14}deg) scale(0.25)`, opacity: 0 },
+  ], { duration: 420, easing: 'cubic-bezier(.3,.7,.4,1)' }).onfinish = () => ghost.remove();
 }
 
 function afterAction() {
@@ -627,6 +667,8 @@ async function endTurn() {
   ui.selected = null;
   ui.drinkSlot = null;
   ui.preview = null;
+  app().querySelectorAll('.hand .card').forEach((el, i) => { el.style.animationDelay = `${i * 0.03}s`; el.classList.add('discarding'); });
+  await sleep(260);
   combat.endPlayerTurn();
   renderCombat(); flushFx();
   if (combat.over) return onCombatOver();
@@ -674,6 +716,38 @@ function floater(t, text, cls, idx = 0) {
   setTimeout(() => f.remove(), 1500);
 }
 
+// Speech bubbles: a little banter so the bandstand feels alive.
+function say(target, text, force = false) {
+  if (!text || !target) return;
+  const now = performance.now();
+  if (!force && (now - (ui.said[target] || 0) < 2200 || now - (ui.said._any || 0) < 700)) return;
+  ui.said[target] = ui.said._any = now;
+  const el = target === 'player' ? app().querySelector('.dash-portrait') : targetEl(target);
+  if (!el) return;
+  const r = el.getBoundingClientRect();
+  const b = document.createElement('div');
+  const below = target !== 'player' && r.top < 140;
+  b.className = `speech ${target === 'player' ? 'from-player' : ''} ${below ? 'below' : ''}`;
+  b.textContent = text;
+  document.body.appendChild(b);
+  const bw = b.offsetWidth;
+  b.style.left = Math.max(8, Math.min(window.innerWidth - bw - 8, r.left + r.width / 2 - bw / 2 + (target === 'player' ? bw / 2 - 20 : 0))) + 'px';
+  b.style.top = (below ? r.bottom + 10 : r.top - b.offsetHeight - 10) + 'px';
+  setTimeout(() => b.classList.add('out'), 1900);
+  setTimeout(() => b.remove(), 2300);
+}
+function banter(target, lines, chance = 0.7) {
+  if (!lines || !lines.length || Math.random() > chance) return;
+  say(target, lines[Math.floor(Math.random() * lines.length)]);
+}
+function shake(kind = '') {
+  const a = app();
+  a.classList.remove('shake', 'shake-big');
+  void a.offsetWidth;
+  a.classList.add(kind === 'big' ? 'shake-big' : 'shake');
+  setTimeout(() => a.classList.remove('shake', 'shake-big'), 450);
+}
+
 function banner(text, cls = '') {
   const b = document.createElement('div');
   b.className = 'banner ' + cls;
@@ -696,14 +770,19 @@ function flushFx() {
         break;
       case 'chord': chord(ev.chord); break;
       case 'turnaround':
+        shake('big');
+        app().querySelector('.stage')?.classList.add('flash');
+        banter('player', D.banter?.turnaround, 0.9);
         banner(`Turnaround!<small>${ev.tension ? `${ev.tension} Tension resolved · ` : ''}${ev.damage} to all</small>`, 'turnaround-banner');
         sfx.turnaround();
         break;
-      case 'release': if (ev.tension) floater('player', `Release ×${ev.tension}`, 'f-release', idx('player')); sfx.release(); break;
+      case 'release': if (ev.tension) floater('player', `Release ×${ev.tension}`, 'f-release', idx('player')); if (ev.tension >= 3) banter('player', D.banter?.release, 0.7); sfx.release(); break;
       case 'hit': {
         const el = targetEl(ev.target);
         if (ev.amount > 0) {
           floater(ev.target, `-${ev.amount}`, ev.target === 'player' ? 'f-hurt' : 'f-dmg', idx(ev.target));
+          if (ev.target === 'player' && ev.amount >= 10) { shake(ev.amount >= 20 ? 'big' : ''); if (ev.amount >= 12) banter('player', D.banter?.playerHurt, 0.6); }
+          else if (ev.amount >= 18) shake();
           el?.classList.add('hit');
           if (!hitSound) { ev.target === 'player' ? sfx.hurt() : sfx.hit(); hitSound = true; }
         } else if (ev.blocked > 0) {
@@ -717,12 +796,21 @@ function flushFx() {
       case 'status': {
         const s = D.statuses[ev.id];
         if (ev.shrugged) floater(ev.target, `Poise! (${D.statuses[ev.shrugged].name} blocked)`, 'f-status', idx(ev.target));
-        else if (ev.amount > 0 && s && ev.id !== 'tension') floater(ev.target, `${s.icon} ${s.name}${ev.amount > 1 ? ' +' + ev.amount : ''}`, `f-status s-${s.type}`, idx(ev.target));
+        else if (ev.amount > 0 && s && ev.id !== 'tension') {
+          floater(ev.target, `${s.icon} ${s.name}${ev.amount > 1 ? ' +' + ev.amount : ''}`, `f-status s-${s.type}`, idx(ev.target));
+          const lines = ev.target === 'player' ? D.banter?.playerStatus?.[ev.id] : D.banter?.status?.[ev.id];
+          banter(ev.target, lines, 0.75);
+        }
         break;
       }
       case 'enemyMove': {
         const el = targetEl(ev.enemy);
         if (el) {
+          const enemy = combat.enemies.find(x => x.uid === ev.enemy);
+          if (enemy?.intent?.effects?.some(o => o.type === 'damage') && D.banter?.taunt) {
+            const era = D.eras[run.era].id;
+            banter(ev.enemy, [...(D.banter.taunt.any || []), ...(D.banter.taunt[era] || [])], 0.22);
+          }
           el.classList.add('acting');
           const b = document.createElement('div');
           b.className = 'move-bubble';
@@ -731,7 +819,7 @@ function flushFx() {
         }
         break;
       }
-      case 'death': sfx.death(); break;
+      case 'death': sfx.death(); banter(ev.target, D.banter?.enemyDeath, 0.8); break;
       case 'steal': floater('player', `-${ev.amount}💰`, 'f-hurt', idx('player')); break;
       case 'relic': floater('player', `${D.relics[ev.id].icon} ${D.relics[ev.id].name}`, 'f-status', idx('player')); break;
       case 'encore': floater('player', '👏 Encore!', 'f-status', idx('player')); break;
@@ -748,6 +836,7 @@ function onCombatOver() {
   setTimeout(() => {
     if (won) {
       sfx.victory();
+      banter('player', D.banter?.win, 1);
       run.stats[ui.kind === 'boss' ? 'bosses' : ui.kind === 'elite' ? 'elites' : 'gigs']++;
       if (run.relics.includes('diner_coffee')) R.healRun(run, 6);
       showRewards(ui.kind);
@@ -1073,8 +1162,8 @@ function showCoach() {
   const steps = [
     [pick('.entity.enemy:not(.dead):not(.dying) .intent'), 'Intent', 'What this enemy will do on its turn. 🗡️ means it attacks for that much damage. Plan around it.'],
     [pick('.entity.enemy:not(.dead):not(.dying) .figure'), 'Enemies', 'Bring every enemy’s bar to zero to win the gig.'],
-    [pick('.entity.player .hpbar'), '❤️ Soul', 'Your health. It carries over between gigs, so guard it.'],
-    [pick('.entity.player .hpbar'), '🛡️ Groove', 'Your block. It shows up here in blue and soaks up hits before your Soul does. It drains at the start of your next turn.'],
+    [pick('.dash-player .hpbar'), '❤️ Soul', 'Your health. It carries over between gigs, so guard it.'],
+    [pick('.dash-player .hpbar'), '🛡️ Groove', 'Your block. It shows up here in blue and soaks up hits before your Soul does. It drains at the start of your next turn.'],
     [pick('.entity .statuses .status'), 'Effects', 'Buffs and debuffs like ⚡ Tension, 🎷 Swing or 💫 Off-Beat. Tap or hover one to see what it does.'],
     [pick('.energy'), '💨 Breath', 'Spend it to play cards. Each card’s cost is in its top-left circle. Refills every turn.'],
     [handCards[handCards.length - 1], 'Your hand', TOUCH ? 'Tap a card to read it big, with every keyword explained. Tap again to play it.' : 'Hover a card to read it. Click to play it.'],

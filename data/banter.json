@@ -1,0 +1,36 @@
+{
+  "_comment": "Speech-bubble lines. 'status' = said over an enemy when you apply it; 'playerStatus' = said over you. Edit freely.",
+  "status": {
+    "flat": ["Ah man! This cat is flat!", "Somebody tune this cat!", "Flat as a pancake, daddy-o.", "Clam city!", "That note died on the way out."],
+    "offbeat": ["Whoa, I lost the one!", "Where's the downbeat?!", "He's rushing!", "Who moved the beat?", "Count it, man, count it!"],
+    "shaky": ["My knees are knockin'!", "Butterflies, man.", "Can't keep it steady!"],
+    "earworm": ["That tune won't quit!", "Get it outta my head!", "Hummin' it in my sleep..."],
+    "tension": []
+  },
+  "playerStatus": {
+    "flat": ["My chops are shot!", "Hit a clam...", "Lips gone numb."],
+    "offbeat": ["I lost the one!", "Wait, where are we?", "Turned around, man!"],
+    "shaky": ["Nerves, nerves...", "Hands won't stop shakin'."],
+    "earworm": ["Not THAT tune again..."]
+  },
+  "enemyDeath": ["I'm outta here!", "You win, daddy-o.", "Crazy, man... crazy...", "Dig it. I'm done.", "Somebody call me a cab.", "Fine, fine, you can swing."],
+  "playerHurt": ["Ouch! Sour note!", "That one stung!", "Man, that's cold!", "Easy, easy!", "Tough room tonight."],
+  "turnaround": ["Now we're cookin'!", "Resolve that!", "Back home, baby!", "Two-five-one, done!"],
+  "release": ["Let it all out!", "WAAAIL!", "Here it comes!"],
+  "taunt": {
+    "any": ["Hey, square!", "Is that all you got?", "Strictly from Squaresville.", "You call that swingin'?", "Go back to the woodshed!"],
+    "dixie": ["Too slow for N'Awlins!", "My grandma blows harder!"],
+    "swing": ["Can't you count to four?", "The band's got no room for you!"],
+    "bebop": ["Too slow, man!", "You can't keep up with these changes!"],
+    "hardbop": ["Where's the soul, man?", "That ain't hard, that's soft!"],
+    "cool": ["Too much, man. Too much.", "Relax. You're trying too hard."]
+  },
+  "boss": {
+    "storyville_king": "Kneel before the King of Storyville!",
+    "the_bandleader": "Gentlemen... from the top!",
+    "speed_demon": "Keep up if you can, kid!",
+    "the_messenger": "Can I get an amen?!",
+    "blue_ghost": "...shhh. Listen to the space."
+  },
+  "win": ["That's a wrap!", "Encore!", "They loved it!"]
+}

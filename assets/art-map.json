@@ -1,5 +1,6 @@
 {
   "_comment": "Which sliced image each entity uses. Edit freely, then run: python3 tools/slice_sheets.py --map-only",
+  "useCutouts": false,
   "cardSheet": {
     "grid": [
       4,
